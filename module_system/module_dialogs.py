@@ -137,7 +137,7 @@ dialogs = [
 
   [trp_ramun_the_slave_trader|plyr, 'ramun_introduce_9', [], 'Me? ', 'ramun_introduce_10', []],
 
-  [trp_ramun_the_slave_trader, 'ramun_introduce_10', [], "Why not? If you intend to set foot outside this town, you're going to cross swords with someone sooner or later. And, God willing, you'll come out on top. Why not make some extra money off the whole thing? Take them alive, bring them back to me, and I'll pay you fifty denars for each head. Don't much care who they are or where they come from.", 'ramun_introduce_11', []],
+  [trp_ramun_the_slave_trader, 'ramun_introduce_10', [], "Why not? If you intend to set foot outside this town, you're going to cross swords with someone sooner or later. And, God willing, you'll come out on top. Why not make some extra money off the whole thing? Take them alive, bring them back to me, and I'll pay you fifty pence for each head. Don't much care who they are or where they come from.", 'ramun_introduce_11', []],
 
   [trp_ramun_the_slave_trader|plyr, 'ramun_introduce_11', [], "Hmm. I'll think about it.", 'ramun_introduce_12', []],
 
@@ -450,7 +450,7 @@ dialogs = [
 
   [anyone|plyr, 'pretender_quit_rebel_confirm_4', [], 'Let me think about this some more.', 'supported_pretender_pretalk', []],
 
-  [anyone, 'pretender_quit_rebel', [], 'So be it. Then my cause is lost. There is only one thing to do for me now. I will go from Calradia and never come back.', 'close_window', [
+  [anyone, 'pretender_quit_rebel', [], 'So be it. Then my cause is lost. There is only one thing to do for me now. I will go from Glasgow and never come back.', 'close_window', [
       (troop_get_slot, ':var_0', '$g_talk_troop', 14),
       (try_for_range, ':var_1', 'trp_kingdom_1_lord', 'trp_knight_1_1_wife'),
         (neg|eq, '$supported_pretender', ':var_1'),
@@ -1664,7 +1664,7 @@ dialogs = [
       (quest_get_slot, ':var_1', 'qst_incriminate_loyal_commander', 2),
       (str_store_troop_name, 3, ':var_1'),
       (quest_get_slot, reg5, 'qst_incriminate_loyal_commander', 22),
-    ], "Hah! Our little plot against {s3} worked perfectly, {playername}. The fool has lost one of his most valuable retainers, and we are one step closer to bringing him to his knees. Here, this purse contains {reg5} denars, and I wish you to have it. You deserve every copper. And, need I remind you, there could be much more to come if you've a mind to earn it...", 'lord_generic_mission_completed', [
+    ], "Hah! Our little plot against {s3} worked perfectly, {playername}. The fool has lost one of his most valuable retainers, and we are one step closer to bringing him to his knees. Here, this purse contains {reg5} pence, and I wish you to have it. You deserve every copper. And, need I remind you, there could be much more to come if you've a mind to earn it...", 'lord_generic_mission_completed', [
       (call_script, 'script_end_quest', 'qst_incriminate_loyal_commander'),
       (call_script, 'script_change_player_relation_with_troop', '$g_talk_troop', 5),
       (call_script, 'script_change_player_honor', -10),
@@ -1735,12 +1735,12 @@ dialogs = [
       (quest_get_slot, ':var_2', 'qst_collect_debt', 10),
       (store_div, reg3, ':var_2', 5),
       (store_sub, reg4, ':var_2', reg3),
-    ], "I'm told that you've collected the money owed me from {s7}. Good, it's past time I had it back. I believe I promised to give you one-fifth of it all, eh? Well, that makes {reg3} denars, so if you give me my share -- that's {reg4} denars -- you can keep the rest.", 'lord_collect_debt_completed', []],
+    ], "I'm told that you've collected the money owed me from {s7}. Good, it's past time I had it back. I believe I promised to give you one-fifth of it all, eh? Well, that makes {reg3} pence, so if you give me my share -- that's {reg4} pence -- you can keep the rest.", 'lord_collect_debt_completed', []],
 
   [anyone|plyr, 'lord_collect_debt_completed', [
       (store_troop_gold, ':var_0', 'trp_player'),
       (ge, ':var_0', reg4),
-    ], 'Of course, {s65}. {reg4} denars, all here.', 'lord_collect_debt_pay', []],
+    ], 'Of course, {s65}. {reg4} pence, all here.', 'lord_collect_debt_pay', []],
 
   [anyone, 'lord_collect_debt_pay', [], "I must admit I'm impressed, {playername}. I had lost hope of ever getting this money back. Please accept my sincere thanks.", 'lord_pretalk', [
       (troop_remove_gold, 'trp_player', reg4),
@@ -1751,7 +1751,7 @@ dialogs = [
 
   [anyone|plyr, 'lord_collect_debt_completed', [], "I am afraid I don't have the money with me sir.", 'lord_collect_debt_no_pay', []],
 
-  [anyone, 'lord_collect_debt_no_pay', [], "Is this a joke? I know full well that {s7} gave you the money, and I want every denar owed to me, {sir/madam}. As far as I'm concerned, I hold you personally in my debt until I see that silver.", 'close_window', [
+  [anyone, 'lord_collect_debt_no_pay', [], "Is this a joke? I know full well that {s7} gave you the money, and I want every penny owed to me, {sir/madam}. As far as I'm concerned, I hold you personally in my debt until I see that silver.", 'close_window', [
       (call_script, 'script_change_debt_to_troop', '$g_talk_troop', reg4),
       (call_script, 'script_end_quest', 'qst_collect_debt'),
       (call_script, 'script_objectionable_action', 4, 'str_squander_money'),
@@ -1926,7 +1926,7 @@ dialogs = [
       (store_partner_quest, ':var_0'),
       (eq, ':var_0', 'qst_deal_with_bandits_at_lords_village'),
       (check_quest_succeeded, 'qst_deal_with_bandits_at_lords_village'),
-    ], '{playername}, I was told that you have crushed the bandits at my village of {s5}. Please know that I am most grateful to you for that. Please, let me pay the expenses of your campaign. Here, I hope these {reg14} denars will be adequate.', 'lord_deal_with_bandits_completed', [
+    ], '{playername}, I was told that you have crushed the bandits at my village of {s5}. Please know that I am most grateful to you for that. Please, let me pay the expenses of your campaign. Here, I hope these {reg14} pence will be adequate.', 'lord_deal_with_bandits_completed', [
       (call_script, 'script_change_player_relation_with_troop', '$g_talk_troop', 3),
       (store_character_level, ':var_0', 'trp_player'),
       (store_mul, ':var_1', ':var_0', 20),
@@ -2103,13 +2103,13 @@ dialogs = [
       (troop_get_slot, ':var_0', '$g_talk_troop', 21),
       (gt, ':var_0', 0),
       (assign, reg1, ':var_0'),
-    ], 'I think you owe me {reg1} denars, {playername}. Do you intend to pay your debt anytime soon?', 'lord_pay_debt_2', []],
+    ], 'I think you owe me {reg1} pence, {playername}. Do you intend to pay your debt anytime soon?', 'lord_pay_debt_2', []],
 
   [anyone|plyr, 'lord_pay_debt_2', [
       (troop_get_slot, ':var_0', '$g_talk_troop', 21),
       (store_troop_gold, ':var_1', 'trp_player'),
       (neg|gt, ':var_0', ':var_1'),
-    ], 'That is why I came, {s65}. Here it is, every denar I owe you.', 'lord_pay_debt_3_1', [
+    ], 'That is why I came, {s65}. Here it is, every penny I owe you.', 'lord_pay_debt_3_1', [
       (troop_get_slot, ':var_0', '$g_talk_troop', 21),
       (troop_remove_gold, 'trp_player', ':var_0'),
       (troop_set_slot, '$g_talk_troop', 21, 0),
@@ -2154,15 +2154,15 @@ dialogs = [
       (assign, reg6, reg0),
       (val_div, reg6, 2),
       (assign, '$temp', reg6),
-    ], 'I heard that you have captured our enemy {s3} and he is with you at the moment. I can pay you {reg6} denars for him if you want to get rid of him. You can wait for his family to pay his ransom of course, but there is no telling how long that will take, eh?', 'lord_buy_prisoner', []],
+    ], 'I heard that you have captured our enemy {s3} and he is with you at the moment. I can pay you {reg6} pence for him if you want to get rid of him. You can wait for his family to pay his ransom of course, but there is no telling how long that will take, eh?', 'lord_buy_prisoner', []],
 
-  [anyone|plyr, 'lord_buy_prisoner', [], "I accept your offer. I'll leave {s3} to you for {reg6} denars.", 'lord_buy_prisoner_accept', []],
+  [anyone|plyr, 'lord_buy_prisoner', [], "I accept your offer. I'll leave {s3} to you for {reg6} pence.", 'lord_buy_prisoner_accept', []],
 
   [anyone|plyr, 'lord_buy_prisoner', [], "I fear I can't accept your offer.", 'lord_buy_prisoner_deny', [
       (assign, '$g_ransom_offer_rejected', 1),
     ]],
 
-  [anyone, 'lord_buy_prisoner_accept', [], "Excellent! Here's your {reg6} denars. I'll send some men to take him to our prison with due haste.", 'lord_pretalk', [
+  [anyone, 'lord_buy_prisoner_accept', [], "Excellent! Here's your {reg6} pence. I'll send some men to take him to our prison with due haste.", 'lord_pretalk', [
       (remove_troops_from_prisoners, '$prisoner_lord_to_buy', 1),
       (call_script, 'script_troop_add_gold', 'trp_player', '$temp'),
       (party_add_prisoners, '$g_encountered_party', '$prisoner_lord_to_buy', 1),
@@ -2226,7 +2226,7 @@ dialogs = [
       (quest_get_slot, ':var_0', 'qst_collect_debt', 6),
       (str_store_troop_name, 8, ':var_0'),
       (quest_get_slot, reg10, 'qst_collect_debt', 10),
-    ], 'My debt to {s8} has long been overdue and was a source of great discomfort to me. Thank you for accepting to take the money to him. Please give him these {reg10} denars and thank him on my behalf.', 'close_window', [
+    ], 'My debt to {s8} has long been overdue and was a source of great discomfort to me. Thank you for accepting to take the money to him. Please give him these {reg10} pence and thank him on my behalf.', 'close_window', [
       (call_script, 'script_troop_add_gold', 'trp_player', reg10),
       (quest_set_slot, 'qst_collect_debt', 11, 1),
       (call_script, 'script_succeed_quest', 'qst_collect_debt'),
@@ -2559,18 +2559,18 @@ dialogs = [
         (assign, ':var_0', 1),
       (try_end),
       (eq, ':var_0', 1),
-    ], '{playername}, you are a {lord/lady} without a master, holding lands in your name, without having allegience to any kingdom. As long as that continues, no king in Calradia would accept a lasting peace with you.', 'lord_pretalk', []],
+    ], '{playername}, you are a {lord/lady} without a master, holding lands in your name, without having allegience to any kingdom. As long as that continues, no king in Glasgow would accept a lasting peace with you.', 'lord_pretalk', []],
 
   [anyone, 'lord_ask_pardon', [
       (store_sub, ':var_0', 4, '$g_talk_troop_faction_relation'),
       (val_mul, ':var_0', ':var_0'),
       (store_mul, reg16, ':var_0', 10),
-    ], "Hmm. I could use my considerable influence to arrange a pardon for you, {playername}, but there are some who see you as an enemy and will not be satisfied unless you pay tribute. All in all, you'd need to bring no less than {reg16} denars to make any friends in {s4}.", 'lord_ask_pardon_2', []],
+    ], "Hmm. I could use my considerable influence to arrange a pardon for you, {playername}, but there are some who see you as an enemy and will not be satisfied unless you pay tribute. All in all, you'd need to bring no less than {reg16} pence to make any friends in {s4}.", 'lord_ask_pardon_2', []],
 
   [anyone|plyr, 'lord_ask_pardon_2', [
       (store_troop_gold, ':var_0', 'trp_player'),
       (ge, ':var_0', reg16),
-    ], 'I have the money here. {reg16} denars.', 'lord_ask_pardon_tribue_accept', []],
+    ], 'I have the money here. {reg16} pence.', 'lord_ask_pardon_tribue_accept', []],
 
   [anyone|plyr, 'lord_ask_pardon_2', [], 'I fear I cannot pay that much.', 'lord_ask_pardon_tribue_deny', []],
 
@@ -2602,7 +2602,7 @@ dialogs = [
 
   [anyone, 'lord_pay_mercenary', [
       (assign, reg8, '$mercenary_service_accumulated_pay'),
-    ], 'Hmm, let me see... According to my ledgers, we owe you {reg8} denars for your work. Here you are.', 'lord_pay_mercenary_2', [
+    ], 'Hmm, let me see... According to my ledgers, we owe you {reg8} pence for your work. Here you are.', 'lord_pay_mercenary_2', [
       (troop_add_gold, 'trp_player', '$mercenary_service_accumulated_pay'),
       (assign, '$mercenary_service_accumulated_pay', 0),
     ]],
@@ -3563,7 +3563,7 @@ dialogs = [
       (val_mul, reg6, reg6),
       (val_mul, reg6, 1000),
       (gt, reg6, 0),
-    ], "I would be glad to fight at your side, my friend, but there is a problem... The thing is, I've found myself in a bit of debt that I must repay very soon. {reg6} denars altogether, and I am honour-bound to return every coin. Unless you've got {reg6} denars with you that you can spare, I've to keep my mind on getting this weight off my neck.", 'knight_offer_join_2', []],
+    ], "I would be glad to fight at your side, my friend, but there is a problem... The thing is, I've found myself in a bit of debt that I must repay very soon. {reg6} pence altogether, and I am honour-bound to return every coin. Unless you've got {reg6} pence with you that you can spare, I've to keep my mind on getting this weight off my neck.", 'knight_offer_join_2', []],
 
   [anyone, 'knight_offer_join', [
       (gt, reg6, 100000),
@@ -3575,7 +3575,7 @@ dialogs = [
       (gt, reg6, 0),
       (store_troop_gold, ':var_0', 'trp_player'),
       (gt, ':var_0', reg6),
-    ], "Here, take it, all {reg6} denars you need. 'Tis only money.", 'knight_offer_join_accept', [
+    ], "Here, take it, all {reg6} pence you need. 'Tis only money.", 'knight_offer_join_accept', [
       (troop_remove_gold, 'trp_player', reg6),
     ]],
 
@@ -3913,7 +3913,7 @@ dialogs = [
       (str_store_faction_name, 13, ':var_2'),
     ], "Oh, indeed. I've captured a lord from {s13} for you.", 'capture_enemy_hero_thank', []],
 
-  [anyone, 'capture_enemy_hero_thank', [], "Many thanks, my friend. He will serve very well for a bargain. You've done a fine work here. Please accept these {reg5} denars for your help.", 'capture_enemy_hero_thank_2', [
+  [anyone, 'capture_enemy_hero_thank', [], "Many thanks, my friend. He will serve very well for a bargain. You've done a fine work here. Please accept these {reg5} pence for your help.", 'capture_enemy_hero_thank_2', [
       (quest_get_slot, ':var_0', 'qst_capture_enemy_hero', 2),
       (quest_get_slot, ':var_1', 'qst_capture_enemy_hero', 3),
       (party_remove_prisoners, 'p_main_party', ':var_0', 1),
@@ -3976,7 +3976,7 @@ dialogs = [
       (assign, reg19, ':var_1'),
       (quest_get_slot, ':var_4', 'qst_collect_taxes', 1),
       (str_store_party_name, 3, ':var_4'),
-    ], 'Here are all the taxes from {s3}. It comes up to {reg19} denars.', 'lord_collect_taxes_success', []],
+    ], 'Here are all the taxes from {s3}. It comes up to {reg19} pence.', 'lord_collect_taxes_success', []],
 
   [anyone|plyr, 'lord_active_mission_2', [
       (neg|troop_slot_ge, '$g_talk_troop', 8, 0),
@@ -3992,7 +3992,7 @@ dialogs = [
       (assign, reg19, ':var_1'),
       (quest_get_slot, ':var_4', 'qst_collect_taxes', 1),
       (str_store_party_name, 3, ':var_4'),
-    ], 'Here are the taxes from {s3}. It comes up to {reg19} denars.', 'lord_collect_taxes_half_success', []],
+    ], 'Here are the taxes from {s3}. It comes up to {reg19} pence.', 'lord_collect_taxes_half_success', []],
 
   [anyone|plyr, 'lord_active_mission_2', [
       (neg|troop_slot_ge, '$g_talk_troop', 8, 0),
@@ -4005,7 +4005,7 @@ dialogs = [
       (assign, reg19, ':var_1'),
       (quest_get_slot, ':var_3', 'qst_collect_taxes', 1),
       (str_store_party_name, 3, ':var_3'),
-    ], 'Unfortunately, a revolt broke up while I was collecting the taxes. I could only collect {reg19} denars.', 'lord_collect_taxes_fail', []],
+    ], 'Unfortunately, a revolt broke up while I was collecting the taxes. I could only collect {reg19} pence.', 'lord_collect_taxes_fail', []],
 
   [anyone, 'lord_collect_taxes_success', [
       (quest_get_slot, ':var_0', 'qst_collect_taxes', 22),
@@ -4013,7 +4013,7 @@ dialogs = [
       (val_div, ':var_1', 10),
       (assign, reg20, ':var_1'),
       (store_sub, reg21, ':var_0', ':var_1'),
-    ], 'Well done, {playername}, very well done indeed! You were truly the right {man/person} for the job. I promised you a fifth of the taxes, so that amounts to {reg21} denars. If you give me {reg20} denars, you may keep the difference. A good result for everyone, eh?', 'lord_pretalk', [
+    ], 'Well done, {playername}, very well done indeed! You were truly the right {man/person} for the job. I promised you a fifth of the taxes, so that amounts to {reg21} pence. If you give me {reg20} pence, you may keep the difference. A good result for everyone, eh?', 'lord_pretalk', [
       (troop_remove_gold, 'trp_player', reg20),
       (quest_set_slot, 'qst_collect_taxes', 22, 0),
       (call_script, 'script_change_player_relation_with_troop', '$g_talk_troop', 4),
@@ -4025,13 +4025,13 @@ dialogs = [
       (val_mul, ':var_0', 95),
       (val_div, ':var_0', 100),
       (assign, reg20, ':var_0'),
-    ], "What?! Is this some scheme of yours, {playername}? That's less than half the taxes I'm owed! You have let them get away with murder as well as my money. What a farce! You can forget the money I promised you, I'm taking {reg20} denars from what you collected, and you're lucky I'm leaving you a few coins for honour's sake.", 'lord_pretalk', [
+    ], "What?! Is this some scheme of yours, {playername}? That's less than half the taxes I'm owed! You have let them get away with murder as well as my money. What a farce! You can forget the money I promised you, I'm taking {reg20} pence from what you collected, and you're lucky I'm leaving you a few coins for honour's sake.", 'lord_pretalk', [
       (troop_remove_gold, 'trp_player', reg20),
       (quest_set_slot, 'qst_collect_taxes', 22, 0),
       (call_script, 'script_end_quest', 'qst_collect_taxes'),
     ]],
 
-  [anyone, 'lord_collect_taxes_fail', [], "God, what a bloody mess you've gotten us into, {playername}.This could turn very ugly if I do not take immediate action.I certainly hope you're not here expecting to be paid for failure.Hand over my {reg19} denars, if you please, and end our business together.", 'lord_pretalk', [
+  [anyone, 'lord_collect_taxes_fail', [], "God, what a bloody mess you've gotten us into, {playername}.This could turn very ugly if I do not take immediate action.I certainly hope you're not here expecting to be paid for failure.Hand over my {reg19} pence, if you please, and end our business together.", 'lord_pretalk', [
       (call_script, 'script_change_player_relation_with_troop', '$g_talk_troop', -1),
       (quest_get_slot, ':var_0', 'qst_collect_taxes', 22),
       (troop_remove_gold, 'trp_player', ':var_0'),
@@ -4056,7 +4056,7 @@ dialogs = [
       (check_quest_failed, 'qst_hunt_down_fugitive'),
     ], "I'm afraid he got away.", 'lord_hunt_down_fugitive_fail', []],
 
-  [anyone, 'lord_hunt_down_fugitive_success', [], "And we'll all be a lot better off without him! Thank you, {playername}, for removing this long-festering thorn from my side. 'Tis good to know you can be trusted to handle things with an appropriate level of tactfulness. A bounty I promised, and a bounty you shall have. 300 denars and not a copper less!", 'lord_hunt_down_fugitive_success_2', [
+  [anyone, 'lord_hunt_down_fugitive_success', [], "And we'll all be a lot better off without him! Thank you, {playername}, for removing this long-festering thorn from my side. 'Tis good to know you can be trusted to handle things with an appropriate level of tactfulness. A bounty I promised, and a bounty you shall have. 300 pence and not a copper less!", 'lord_hunt_down_fugitive_success_2', [
       (add_xp_as_reward, 300),
     ]],
 
@@ -4357,7 +4357,7 @@ dialogs = [
 
   [anyone, 'lord_mercenary_elaborate_pay', [
       (assign, reg12, '$temp'),
-    ], "I can offer you a contract for three months. At the end of those three, it can be extended month by month. An initial sum of {reg12} denars will be paid to you to seal the contract. After that, you'll receive wages from {s10} each week, according to the number and quality of the soldiers in your company. You still have your rights to battlefield loot and salvage, as well as any prisoners you capture. War can be very profitable at times...", 'lord_mercenary_elaborate_1', [
+    ], "I can offer you a contract for three months. At the end of those three, it can be extended month by month. An initial sum of {reg12} pence will be paid to you to seal the contract. After that, you'll receive wages from {s10} each week, according to the number and quality of the soldiers in your company. You still have your rights to battlefield loot and salvage, as well as any prisoners you capture. War can be very profitable at times...", 'lord_mercenary_elaborate_1', [
       (faction_get_slot, ':var_0', '$g_talk_troop_faction', 10),
       (str_store_troop_name, 10, ':var_0'),
     ]],
@@ -4586,7 +4586,7 @@ dialogs = [
 
   [anyone, 'lord_tell_mission', [
       (eq, '$random_quest_no', 'qst_hunt_down_fugitive'),
-    ], "I have something you could help with, an issue with the lawless villain known as {s4}.  He murdered one of my men and has been on the run from his judgment ever since. I can't let him get away with avoiding justice, so I've put a bounty of 300 denars on his head. Friends of the murdered man reckon that this assassin may have taken refuge with his kinsmen at {s3}. You might be able to hunt him down and give him what he deserves, and claim the bounty for yourself.", 'lord_mission_hunt_down_fugitive_told', [
+    ], "I have something you could help with, an issue with the lawless villain known as {s4}.  He murdered one of my men and has been on the run from his judgment ever since. I can't let him get away with avoiding justice, so I've put a bounty of 300 pence on his head. Friends of the murdered man reckon that this assassin may have taken refuge with his kinsmen at {s3}. You might be able to hunt him down and give him what he deserves, and claim the bounty for yourself.", 'lord_mission_hunt_down_fugitive_told', [
       (quest_get_slot, ':var_0', '$random_quest_no', 1),
       (quest_get_slot, ':var_1', '$random_quest_no', 13),
       (str_store_troop_name_link, 9, '$g_talk_troop'),
@@ -4863,7 +4863,7 @@ dialogs = [
 
   [anyone, 'lord_tell_mission', [
       (eq, '$random_quest_no', 'qst_collect_debt'),
-    ], "Some time ago, I loaned out a considerable sum of money to {s3}. {reg4} denars, to be precise. He was supposed to pay it back within a month but I haven't received a copper from him since. That was months ago. If you could collect the debt from him on my behalf, I would be grateful indeed. I would even let you keep one fifth of the money for your trouble. What do you say?", 'lord_tell_mission_collect_debt', [
+    ], "Some time ago, I loaned out a considerable sum of money to {s3}. {reg4} pence, to be precise. He was supposed to pay it back within a month but I haven't received a copper from him since. That was months ago. If you could collect the debt from him on my behalf, I would be grateful indeed. I would even let you keep one fifth of the money for your trouble. What do you say?", 'lord_tell_mission_collect_debt', [
       (quest_get_slot, ':var_0', '$random_quest_no', 2),
       (quest_get_slot, ':var_1', '$random_quest_no', 1),
       (quest_get_slot, reg4, '$random_quest_no', 10),
@@ -4871,7 +4871,7 @@ dialogs = [
       (str_store_troop_name_link, 3, ':var_0'),
       (str_store_party_name_link, 4, ':var_1'),
       (setup_quest_text, '$random_quest_no'),
-      (str_store_string, 2, '@{s9} asked you to collect the debt of {reg4} denars {s3} owes to him. {s3} was at {s4} when you were given this quest.'),
+      (str_store_string, 2, '@{s9} asked you to collect the debt of {reg4} pence {s3} owes to him. {s3} was at {s4} when you were given this quest.'),
     ]],
 
   [anyone|plyr, 'lord_tell_mission_collect_debt', [], 'Do you know where I can find {s3}, {s65}?', 'lord_tell_mission_collect_debt_2', []],
@@ -4936,7 +4936,7 @@ dialogs = [
 
   [anyone|plyr, 'lord_tell_mission_incriminate_commander_10', [], "No, I'll not sacrifice one of my chosen men.", 'lord_tell_mission_incriminate_commander_rejected', []],
 
-  [anyone, 'lord_tell_mission_incriminate_commander_fin', [], "I can't tell you how pleased I am to hear that, {playername}. You are removing one of the greatest obstacles in my path. Here is the letter, as well as 300 denars for your expenses. Remember, there'll be more once you succeed. Much, much more...", 'lord_pretalk', [
+  [anyone, 'lord_tell_mission_incriminate_commander_fin', [], "I can't tell you how pleased I am to hear that, {playername}. You are removing one of the greatest obstacles in my path. Here is the letter, as well as 300 pence for your expenses. Remember, there'll be more once you succeed. Much, much more...", 'lord_pretalk', [
       (quest_get_slot, ':var_0', 'qst_incriminate_loyal_commander', 2),
       (quest_get_slot, ':var_1', 'qst_incriminate_loyal_commander', 4),
       (quest_get_slot, ':var_2', 'qst_incriminate_loyal_commander', 1),
@@ -5340,13 +5340,13 @@ dialogs = [
       (assign, reg11, '$lady_restore_cost_2'),
       (assign, reg12, '$lady_restore_cost_3'),
       (troop_get_type, reg4, '$troop_to_restore_relations_with'),
-    ], 'You can improve your relation with {s10} by sending {reg4?her:him} a gift worth {reg10} denars. But if you can afford spending {reg11} denars on the gift, it would make a good impression on {reg4?her:him}. And if you can go up to {reg12} denars, that would really help smooth things out.', 'lady_restore_relation_4', []],
+    ], 'You can improve your relation with {s10} by sending {reg4?her:him} a gift worth {reg10} pence. But if you can afford spending {reg11} pence on the gift, it would make a good impression on {reg4?her:him}. And if you can go up to {reg12} pence, that would really help smooth things out.', 'lady_restore_relation_4', []],
 
   [anyone|plyr, 'lady_restore_relation_4', [
       (store_troop_gold, ':var_0', 'trp_player'),
       (ge, ':var_0', '$lady_restore_cost_1'),
       (assign, reg10, '$lady_restore_cost_1'),
-    ], 'I think a gift of {reg10} denars will do.', 'lady_restore_relation_5', [
+    ], 'I think a gift of {reg10} pence will do.', 'lady_restore_relation_5', [
       (assign, '$temp', 1),
       (assign, '$temp_2', '$lady_restore_cost_1'),
     ]],
@@ -5355,7 +5355,7 @@ dialogs = [
       (store_troop_gold, ':var_0', 'trp_player'),
       (ge, ':var_0', '$lady_restore_cost_2'),
       (assign, reg11, '$lady_restore_cost_2'),
-    ], 'Maybe I can afford {reg11} denars.', 'lady_restore_relation_5', [
+    ], 'Maybe I can afford {reg11} pence.', 'lady_restore_relation_5', [
       (assign, '$temp', 2),
       (assign, '$temp_2', '$lady_restore_cost_2'),
     ]],
@@ -5364,7 +5364,7 @@ dialogs = [
       (store_troop_gold, ':var_0', 'trp_player'),
       (ge, ':var_0', '$lady_restore_cost_3'),
       (assign, reg12, '$lady_restore_cost_3'),
-    ], 'In that case, I am ready to spend {reg12} denars.', 'lady_restore_relation_5', [
+    ], 'In that case, I am ready to spend {reg12} pence.', 'lady_restore_relation_5', [
       (assign, '$temp', 3),
       (assign, '$temp_2', '$lady_restore_cost_3'),
     ]],
@@ -5394,7 +5394,7 @@ dialogs = [
 
   [anyone|plyr, 'convince_options', [
       (assign, reg8, '$convince_value'),
-    ], "Then I'll make it worth your while. ({reg8} denars)", 'convince_bribe', []],
+    ], "Then I'll make it worth your while. ({reg8} pence)", 'convince_bribe', []],
 
   [anyone|plyr, 'convince_options', [
       (store_div, '$convince_relation_penalty', '$convince_value', 300),
@@ -5406,7 +5406,7 @@ dialogs = [
 
   [anyone|plyr, 'convince_options', [], 'Never mind.', 'lord_pretalk', []],
 
-  [anyone, 'convince_bribe', [], "Mmm, a generous gift to my coffers would certainly help matters... {reg8} denars should do it. If you agree, then I'll go with your suggestion.", 'convince_bribe_verify', []],
+  [anyone, 'convince_bribe', [], "Mmm, a generous gift to my coffers would certainly help matters... {reg8} pence should do it. If you agree, then I'll go with your suggestion.", 'convince_bribe_verify', []],
 
   [anyone|plyr, 'convince_bribe_verify', [
       (store_troop_gold, ':var_0', 'trp_player'),
@@ -5416,7 +5416,7 @@ dialogs = [
   [anyone|plyr, 'convince_bribe_verify', [
       (store_troop_gold, ':var_0', 'trp_player'),
       (ge, ':var_0', '$convince_value'),
-    ], 'Very well, please accept these {reg8} denars as a token of my gratitude.', 'convince_bribe_goon', []],
+    ], 'Very well, please accept these {reg8} pence as a token of my gratitude.', 'convince_bribe_goon', []],
 
   [anyone|plyr, 'convince_bribe_verify', [], 'Let me think about this some more.', 'convince_begin', []],
 
@@ -5663,7 +5663,7 @@ dialogs = [
       (neg|ge, reg0, 5),
       (str_store_party_name, 3, '$caravan_escort_destination_town'),
       (assign, reg3, '$caravan_escort_agreed_reward'),
-    ], "There! I can see the walls of {s3} in the distance. We've made it safely. Here, take this purse of {reg3} denars, as I promised. I hope we can travel together again someday.", 'close_window', [
+    ], "There! I can see the walls of {s3} in the distance. We've made it safely. Here, take this purse of {reg3} pence, as I promised. I hope we can travel together again someday.", 'close_window', [
       (assign, '$caravan_escort_state', 0),
       (call_script, 'script_troop_add_gold', 'trp_player', '$caravan_escort_agreed_reward'),
       (assign, reg4, '$caravan_escort_agreed_reward'),
@@ -5776,19 +5776,19 @@ dialogs = [
       (store_div, reg6, '$g_ally_strength', 2),
       (val_add, reg6, 40),
       (assign, '$temp', reg6),
-    ], "Please, I don't want any trouble. I can give you {reg6} denars, just let us go.", 'merchant_demand_toll_2', []],
+    ], "Please, I don't want any trouble. I can give you {reg6} pence, just let us go.", 'merchant_demand_toll_2', []],
 
   [anyone, 'merchant_demand_toll', [
       (store_div, reg6, '$g_ally_strength', 4),
       (val_add, reg6, 10),
       (assign, '$temp', reg6),
-    ], "I don't want any trouble. I can give you {reg6} denars if you'll let us go.", 'merchant_demand_toll_2', []],
+    ], "I don't want any trouble. I can give you {reg6} pence if you'll let us go.", 'merchant_demand_toll_2', []],
 
   [anyone|plyr, 'merchant_demand_toll_2', [], 'Agreed, hand it over and you may go in peace.', 'merchant_demand_toll_accept', []],
 
   [anyone, 'merchant_demand_toll_accept', [
       (assign, reg6, '$temp'),
-    ], "Very well then. Here's {reg6} denars. ", 'close_window', [
+    ], "Very well then. Here's {reg6} pence. ", 'close_window', [
       (assign, '$g_leave_encounter', 1),
       (call_script, 'script_troop_add_gold', 'trp_player', '$temp'),
       (store_add, ':var_0', '$g_current_hours', 72),
@@ -5862,7 +5862,7 @@ dialogs = [
       (get_party_ai_object, ':var_0', '$g_encountered_party'),
       (str_store_party_name, 1, ':var_0'),
       (assign, reg2, '$caravan_escort_offer'),
-    ], 'We are heading to {s1}. I will pay you {reg2} denars if you escort us there.', 'caravan_offer_protection_3', []],
+    ], 'We are heading to {s1}. I will pay you {reg2} pence if you escort us there.', 'caravan_offer_protection_3', []],
 
   [anyone|plyr, 'caravan_offer_protection_3', [], 'Agreed.', 'caravan_offer_protection_4', []],
 
@@ -6601,7 +6601,7 @@ dialogs = [
       (str_store_item_name, 4, ':var_0'),
     ], 'I was told to deliver you {reg9} units of {s4}.', 'tavernkeeper_deliver_wine', []],
 
-  [anyone, 'tavernkeeper_deliver_wine', [], "At last! My stock was almost depleted. I had paid the cost of the {s4} in advance. Here, take these {reg5} denars. That should cover your pay. And give {s9} my regards. I'll put in a good word for you next time I deal with him.", 'tavernkeeper_pretalk', [
+  [anyone, 'tavernkeeper_deliver_wine', [], "At last! My stock was almost depleted. I had paid the cost of the {s4} in advance. Here, take these {reg5} pence. That should cover your pay. And give {s9} my regards. I'll put in a good word for you next time I deal with him.", 'tavernkeeper_pretalk', [
       (quest_get_slot, ':var_0', 'qst_deliver_wine', 14),
       (quest_get_slot, ':var_1', 'qst_deliver_wine', 10),
       (quest_get_slot, ':var_2', 'qst_deliver_wine', 22),
@@ -6632,7 +6632,7 @@ dialogs = [
       (str_store_item_name, 4, ':var_0'),
     ], 'I was told to deliver you {reg9} units of {s4}, but I lost some of the cargo on the way.', 'tavernkeeper_deliver_wine_incomplete', []],
 
-  [anyone, 'tavernkeeper_deliver_wine_incomplete', [], 'Attacked by bandits eh? You are lucky they left you alive. Anyway, I can pay you no more than {reg5} denars for this. And I will let {s1} know that my order was delivered less than completely, so you will probably be charged for this loss.', 'tavernkeeper_pretalk', [
+  [anyone, 'tavernkeeper_deliver_wine_incomplete', [], 'Attacked by bandits eh? You are lucky they left you alive. Anyway, I can pay you no more than {reg5} pence for this. And I will let {s1} know that my order was delivered less than completely, so you will probably be charged for this loss.', 'tavernkeeper_pretalk', [
       (quest_get_slot, ':var_0', 'qst_deliver_wine', 14),
       (quest_get_slot, ':var_1', 'qst_deliver_wine', 10),
       (quest_get_slot, ':var_2', 'qst_deliver_wine', 22),
@@ -6815,7 +6815,7 @@ dialogs = [
       (gt, '$player_has_homage', 0),
     ], 'Well, you probably know everything I could tell you already. You seem to be doing pretty well.', 'tavern_traveler_tell_kingdoms_4', []],
 
-  [anyone, 'tavern_traveler_tell_kingdoms_3', [], "This mod was created by Bawjaws N.C. who is also known as Flanged. He done all the coding, modelling, texturing, scenes, dialogue, etc.  He's amazing - literally like God or something.  Especially when it comes to dialogue. He stole some of the code and a few ideas, as well as getting good advice, from HokieBT, who made the Star Wars Calradia mod, and from cdvader, and from many others on the Mount and Blade modding boards.  It was made in memory of N.C. Senior, The Silver Fox - 1949-2008, who was a great man.  Hosting is kindly provided by MrLipring, JMac, and Vulpus Argentum.", 'tavern_traveler_tell_kingdoms_4', []],
+  [anyone, 'tavern_traveler_tell_kingdoms_3', [], "This mod was created by Bawjaws N.C. who is also known as Flanged. He done all the coding, modelling, texturing, scenes, dialogue, etc.  He's amazing - literally like God or something.  Especially when it comes to dialogue. He stole some of the code and a few ideas, as well as getting good advice, from HokieBT, who made the Star Wars Glasgow mod, and from cdvader, and from many others on the Mount and Blade modding boards.  It was made in memory of N.C. Senior, The Silver Fox - 1949-2008, who was a great man.  Hosting is kindly provided by MrLipring, JMac, and Vulpus Argentum.", 'tavern_traveler_tell_kingdoms_4', []],
 
   [anyone, 'tavern_traveler_tell_kingdoms_4', [], "The theme tune was composed by Adorno, another member of the TaleWorlds Forum, and the gun meshes and textures were made by Geroj, who is also from Taleworlds. Herby and many others lent moral, or possibly immoral, support, as did Onan, Ziggy Sawdust, DeadMensPointyBoots, 87th, and others on the Consolevania forums. The Consolevania TEAM themselves lent support, gave inspiration, and allowed their voices to be used.  Other inspiration and voices came from Chewin' The Fat, Still Game, and Just A Boy's Game, as well as the Wee Man from Manky Records. Their voices were used without permission and I hope they don't sue me...  I mean, the maker of this Mod.", 'tavern_traveler_tell_kingdoms_5', []],
 
@@ -6851,7 +6851,7 @@ dialogs = [
   [anyone|plyr, 'tavern_traveler_pretender_location_ask_money', [
       (store_troop_gold, ':var_0', 'trp_player'),
       (ge, ':var_0', 30),
-    ], 'All right. Here is 30 denars.', 'tavern_traveler_pretender_location_tell', [
+    ], 'All right. Here is 30 pence.', 'tavern_traveler_pretender_location_tell', [
       (troop_remove_gold, 'trp_player', 30),
     ]],
 
@@ -6881,12 +6881,12 @@ dialogs = [
 
   [anyone, 'tavern_traveler_companion_location_ask_2', [
       (str_store_troop_name, 15, '$temp'),
-    ], "I guess I know where {s15} is. For 30 denars, I'll tell you.", 'tavern_traveler_companion_location_ask_money', []],
+    ], "I guess I know where {s15} is. For 30 pence, I'll tell you.", 'tavern_traveler_companion_location_ask_money', []],
 
   [anyone|plyr, 'tavern_traveler_companion_location_ask_money', [
       (store_troop_gold, ':var_0', 'trp_player'),
       (ge, ':var_0', 30),
-    ], 'All right. Here is 30 denars.', 'tavern_traveler_companion_location_tell', [
+    ], 'All right. Here is 30 pence.', 'tavern_traveler_companion_location_tell', [
       (troop_remove_gold, 'trp_player', 30),
     ]],
 
@@ -6904,7 +6904,7 @@ dialogs = [
       (is_between, '$g_talk_troop', 'trp_tavern_traveler_1', 'trp_tavern_bookseller_1'),
       (party_get_slot, ':var_0', '$g_encountered_party', 97),
       (str_store_faction_name, 17, ':var_0'),
-    ], "Hiya. They say you're the kind of {man/woman} who'd be interested to hear that I travel frequently to {s17}. I'll tell you all I know for a mere 100 denars.", 'tavern_traveler_answer', []],
+    ], "Hiya. They say you're the kind of {man/woman} who'd be interested to hear that I travel frequently to {s17}. I'll tell you all I know for a mere 100 pence.", 'tavern_traveler_answer', []],
 
   [anyone|plyr, 'tavern_traveler_answer', [
       (store_troop_gold, ':var_0', 'trp_player'),
@@ -7055,12 +7055,12 @@ dialogs = [
         (str_store_string, 17, '@You chose well, {sir/madam}. My lads know how to keep their word and earn their pay.'),
       (else_try),
         (eq, ':var_0', 1),
-        (str_store_string, 17, "@Well done, {sir/madam}. Keep the money and wine coming our way, and there's no foe in Calradia you need fear."),
+        (str_store_string, 17, "@Well done, {sir/madam}. Keep the money and wine coming our way, and there's no foe in Glasgow you need fear."),
       (else_try),
         (eq, ':var_0', 2),
         (str_store_string, 17, "@We are at your service, {sir/madam}. Point us in the direction of those who need hurting, and we'll do the rest."),
       (else_try),
-        (str_store_string, 17, '@You will not be dissapointed {sir/madam}. You will not find better warriors in all Calradia.'),
+        (str_store_string, 17, '@You will not be dissapointed {sir/madam}. You will not find better warriors in all Glasgow.'),
       (try_end),
     ], '{s17}', 'close_window', [
       (party_get_slot, ':var_0', '$g_encountered_party', 90),
@@ -7292,7 +7292,7 @@ dialogs = [
       (str_store_faction_name, 14, ':var_2'),
       (str_store_faction_name, 15, ':var_3'),
       (str_store_party_name, 19, '$current_town'),
-    ], "{playername}, it was an incredible feat to get {s14} and {s15} make peace, and you made it happen. Your involvement has not only saved our town from disaster, but it has also saved thousands of lives, and put an end to all the grief this bitter war has caused. As the townspeople of {s19}, know that we'll be good on our word, and we are ready to pay the {reg12} denars we promised.", 'lord_persuade_lords_to_make_peace_completed', [
+    ], "{playername}, it was an incredible feat to get {s14} and {s15} make peace, and you made it happen. Your involvement has not only saved our town from disaster, but it has also saved thousands of lives, and put an end to all the grief this bitter war has caused. As the townspeople of {s19}, know that we'll be good on our word, and we are ready to pay the {reg12} pence we promised.", 'lord_persuade_lords_to_make_peace_completed', [
       (quest_get_slot, ':var_0', 'qst_persuade_lords_to_make_peace', 3),
       (quest_get_slot, ':var_1', 'qst_persuade_lords_to_make_peace', 15),
       (assign, '$g_force_peace_faction_1', ':var_0'),
@@ -7306,7 +7306,7 @@ dialogs = [
 
   [anyone|plyr, 'lord_persuade_lords_to_make_peace_completed', [], 'No need for a payment. I only did what was right.', 'lord_persuade_lords_to_make_peace_no_pay', []],
 
-  [anyone, 'lord_persuade_lords_to_make_peace_pay', [], 'Oh, yes, of course. We had already got the money for you. Here, please accept these {reg12} denars together with our most sincere thanks. Me and the people of our town will not forget your help.', 'close_window', [
+  [anyone, 'lord_persuade_lords_to_make_peace_pay', [], 'Oh, yes, of course. We had already got the money for you. Here, please accept these {reg12} pence together with our most sincere thanks. Me and the people of our town will not forget your help.', 'close_window', [
       (quest_get_slot, ':var_0', 'qst_persuade_lords_to_make_peace', 22),
       (call_script, 'script_troop_add_gold', 'trp_player', ':var_0'),
       (call_script, 'script_change_player_relation_with_center', '$current_town', 5),
@@ -7436,7 +7436,7 @@ dialogs = [
       (check_quest_active, 'qst_move_cattle_herd'),
       (quest_slot_eq, 'qst_move_cattle_herd', 6, '$g_talk_troop'),
       (check_quest_succeeded, 'qst_move_cattle_herd'),
-    ], 'Good to see you again {playername}. I have heard that you have delivered the cattle successfully. I will tell the merchants how reliable you are. And here is your pay, {reg8} denars.', 'close_window', [
+    ], 'Good to see you again {playername}. I have heard that you have delivered the cattle successfully. I will tell the merchants how reliable you are. And here is your pay, {reg8} pence.', 'close_window', [
       (quest_get_slot, ':var_0', 'qst_move_cattle_herd', 22),
       (call_script, 'script_troop_add_gold', 'trp_player', ':var_0'),
       (store_div, ':var_1', ':var_0', 3),
@@ -7457,7 +7457,7 @@ dialogs = [
 
   [anyone|plyr, 'move_cattle_herd_failed', [], 'I am sorry. The stupid animals wandered off during the night.', 'move_cattle_herd_failed_2', []],
 
-  [anyone, 'move_cattle_herd_failed_2', [], 'Well, it was your responsibility to deliver that herd safely, no matter what. You should know that the owner of the herd demanded to be compensated for his loss, and I had to pay him 1000 denars. So you now owe me that money.', 'merchant_ask_for_debts', [
+  [anyone, 'move_cattle_herd_failed_2', [], 'Well, it was your responsibility to deliver that herd safely, no matter what. You should know that the owner of the herd demanded to be compensated for his loss, and I had to pay him 1000 pence. So you now owe me that money.', 'merchant_ask_for_debts', [
       (assign, '$debt_to_merchants_guild', 1000),
       (call_script, 'script_end_quest', 'qst_move_cattle_herd'),
     ]],
@@ -7466,7 +7466,7 @@ dialogs = [
       (check_quest_active, 'qst_kidnapped_girl'),
       (quest_slot_eq, 'qst_kidnapped_girl', 11, 4),
       (quest_slot_eq, 'qst_kidnapped_girl', 6, '$g_talk_troop'),
-    ], "Dear {playername}. I am in your debt for bringing back my friend's daughter.  Please take these {reg8} denars that I promised you.  My friend wished he could give more but paying that ransom brought him to his knees.", 'close_window', [
+    ], "Dear {playername}. I am in your debt for bringing back my friend's daughter.  Please take these {reg8} pence that I promised you.  My friend wished he could give more but paying that ransom brought him to his knees.", 'close_window', [
       (quest_get_slot, ':var_0', 'qst_kidnapped_girl', 22),
       (call_script, 'script_troop_add_gold', 'trp_player', ':var_0'),
       (assign, reg8, ':var_0'),
@@ -7647,7 +7647,7 @@ dialogs = [
 
   [anyone, 'merchant_quest_brief', [
       (eq, '$random_merchant_quest_no', 'qst_deliver_wine'),
-    ], 'I have a cargo of {s6} that needs to be delivered to the tavern in {s4}. If you can take {reg5} units of {s6} to {s4} in 7 days, you may earn {reg8} denars. What do you say?', 'merchant_quest_brief_deliver_wine', [
+    ], 'I have a cargo of {s6} that needs to be delivered to the tavern in {s4}. If you can take {reg5} units of {s6} to {s4} in 7 days, you may earn {reg8} pence. What do you say?', 'merchant_quest_brief_deliver_wine', [
       (quest_get_slot, reg5, 'qst_deliver_wine', 10),
       (quest_get_slot, reg8, 'qst_deliver_wine', 22),
       (quest_get_slot, ':var_0', 'qst_deliver_wine', 14),
@@ -7679,7 +7679,7 @@ dialogs = [
 
   [anyone, 'merchant_quest_brief', [
       (eq, '$random_merchant_quest_no', 'qst_escort_merchant_caravan'),
-    ], "I am going to send a caravan of goods to {s8}. However with all those bandits and deserters on the roads, I don't want to send them out without an escort. If you can lead that caravan to {s8} in 15 days, you will earn {reg8} denars. Of course your party needs to be at least {reg4} strong to offer them any protection.", 'escort_merchant_caravan_quest_brief', [
+    ], "I am going to send a caravan of goods to {s8}. However with all those bandits and deserters on the roads, I don't want to send them out without an escort. If you can lead that caravan to {s8} in 15 days, you will earn {reg8} pence. Of course your party needs to be at least {reg4} strong to offer them any protection.", 'escort_merchant_caravan_quest_brief', [
       (quest_get_slot, reg8, 'qst_escort_merchant_caravan', 22),
       (quest_get_slot, reg4, 'qst_escort_merchant_caravan', 10),
       (quest_get_slot, ':var_0', 'qst_escort_merchant_caravan', 1),
@@ -7733,7 +7733,7 @@ dialogs = [
       (store_distance_to_party_from_party, ':var_2', ':var_1', ':var_0'),
       (neg|ge, ':var_2', 4),
       (quest_slot_eq, 'qst_escort_merchant_caravan', 11, 1),
-    ], "Well, we have almost reached {s21}. We can cover the rest of the way ourselves. Here's your pay... {reg14} denars. Thanks for escorting us. Good luck.", 'close_window', [
+    ], "Well, we have almost reached {s21}. We can cover the rest of the way ourselves. Here's your pay... {reg14} pence. Thanks for escorting us. Good luck.", 'close_window', [
       (quest_get_slot, ':var_0', 'qst_escort_merchant_caravan', 8),
       (quest_get_slot, ':var_1', 'qst_escort_merchant_caravan', 1),
       (quest_get_slot, ':var_2', 'qst_escort_merchant_caravan', 12),
@@ -7823,7 +7823,7 @@ dialogs = [
 
   [anyone, 'merchant_quest_brief', [
       (eq, '$random_merchant_quest_no', 'qst_kidnapped_girl'),
-    ], "The amount the bandits ask as ransom is {reg12} denars. I will give you that money once you accept to take the quest. You have 15 days to take the money to the bandits who will be waiting near the village of {s4}. Those bastards said that they are going to kill the poor girl if they don't get the money by that time. You will get your pay of {reg8} denars when you bring the girl safely back here.", 'kidnapped_girl_quest_brief', [
+    ], "The amount the bandits ask as ransom is {reg12} pence. I will give you that money once you accept to take the quest. You have 15 days to take the money to the bandits who will be waiting near the village of {s4}. Those bastards said that they are going to kill the poor girl if they don't get the money by that time. You will get your pay of {reg8} pence when you bring the girl safely back here.", 'kidnapped_girl_quest_brief', [
       (quest_get_slot, ':var_0', 'qst_kidnapped_girl', 1),
       (str_store_party_name, 4, ':var_0'),
       (quest_get_slot, reg8, 'qst_kidnapped_girl', 22),
@@ -7846,11 +7846,11 @@ dialogs = [
       (str_store_party_name_link, 4, '$g_encountered_party'),
       (str_store_party_name_link, 3, ':var_0'),
       (setup_quest_text, 'qst_kidnapped_girl'),
-      (str_store_string, 2, '@Guildmaster of {s4} gave you {reg12} denars to pay the ransom of a girl kidnapped by bandits. You are to meet the bandits near {s3} and pay them the ransom fee. After that you are to bring the girl back to {s4}.'),
+      (str_store_string, 2, '@Guildmaster of {s4} gave you {reg12} pence to pay the ransom of a girl kidnapped by bandits. You are to meet the bandits near {s3} and pay them the ransom fee. After that you are to bring the girl back to {s4}.'),
       (call_script, 'script_start_quest', 'qst_kidnapped_girl', '$g_talk_troop'),
     ]],
 
-  [anyone, 'kidnapped_girl_quest_taken', [], "Good. I knew we could trust you at this. Here is the ransom money, {reg12} denars. Count it before taking it. And please, don't attempt to do anything rash. Keep in mind that the girl's well being is more important than anything else...", 'close_window', []],
+  [anyone, 'kidnapped_girl_quest_taken', [], "Good. I knew we could trust you at this. Here is the ransom money, {reg12} pence. Count it before taking it. And please, don't attempt to do anything rash. Keep in mind that the girl's well being is more important than anything else...", 'close_window', []],
 
   [anyone|plyr, 'kidnapped_girl_quest_brief', [], "Sorry. I don't have time for this right now.", 'merchant_quest_stall', []],
 
@@ -8007,7 +8007,7 @@ dialogs = [
 
   [anyone|plyr, 'lost_kidnapped_girl_2', [], "I'm sorry. I could do nothing about it.", 'lost_kidnapped_girl_3', []],
 
-  [anyone, 'lost_kidnapped_girl_3', [], 'You let me down {playername}. I had trusted you. I will let people know of your incompetence at this task. Also, I want back that {reg8} denars I gave you as the ransom fee.', 'lost_kidnapped_girl_4', [
+  [anyone, 'lost_kidnapped_girl_3', [], 'You let me down {playername}. I had trusted you. I will let people know of your incompetence at this task. Also, I want back that {reg8} pence I gave you as the ransom fee.', 'lost_kidnapped_girl_4', [
       (quest_get_slot, reg8, 'qst_kidnapped_girl', 10),
       (try_for_parties, ':var_0'),
         (party_count_members_of_type, ':var_1', ':var_0', 'trp_kidnapped_girl'),
@@ -8084,7 +8084,7 @@ dialogs = [
 
   [anyone|plyr, 'merchant_quest_persuade_peace_7', [], 'Forget it. This is not my problem.', 'merchant_quest_persuade_peace_8', []],
 
-  [anyone, 'merchant_quest_persuade_peace_8', [], 'Most of the merchants in the town will gladly open up their purses to support such a plan. I think we can collect {reg12} denars between ourselves. We will be happy to reward you with that sum, if you can work this out. Convince {s12} and {s13} to accept a peace settlement, and if either of them proves too stubborn, make sure he falls captive and can not be ransomed until a peace deal is settled.', 'merchant_quest_persuade_peace_9', [
+  [anyone, 'merchant_quest_persuade_peace_8', [], 'Most of the merchants in the town will gladly open up their purses to support such a plan. I think we can collect {reg12} pence between ourselves. We will be happy to reward you with that sum, if you can work this out. Convince {s12} and {s13} to accept a peace settlement, and if either of them proves too stubborn, make sure he falls captive and can not be ransomed until a peace deal is settled.', 'merchant_quest_persuade_peace_9', [
       (quest_get_slot, ':var_0', 'qst_persuade_lords_to_make_peace', 4),
       (quest_get_slot, ':var_1', 'qst_persuade_lords_to_make_peace', 2),
       (str_store_troop_name_link, 12, ':var_0'),
@@ -8109,7 +8109,7 @@ dialogs = [
       (str_store_faction_name_link, 14, ':var_0'),
       (str_store_faction_name_link, 15, '$g_encountered_party_faction'),
       (setup_quest_text, 'qst_persuade_lords_to_make_peace'),
-      (str_store_string, 2, '@Guildmaster of {s4} promised you {reg12} denars if you can make sure that {s12} and {s13} no longer pose a threat to a peace settlement between {s15} and {s14}. In order to do that, you must either convince them or make sure they fall captive and remain so until a peace agreement is made.'),
+      (str_store_string, 2, '@Guildmaster of {s4} promised you {reg12} pence if you can make sure that {s12} and {s13} no longer pose a threat to a peace settlement between {s15} and {s14}. In order to do that, you must either convince them or make sure they fall captive and remain so until a peace agreement is made.'),
       (call_script, 'script_start_quest', 'qst_persuade_lords_to_make_peace', '$g_talk_troop'),
       (quest_get_slot, ':var_1', 'qst_persuade_lords_to_make_peace', 4),
       (quest_get_slot, ':var_2', 'qst_persuade_lords_to_make_peace', 2),
@@ -8149,7 +8149,7 @@ dialogs = [
       (quest_get_slot, reg8, 'qst_move_cattle_herd', 22),
       (quest_get_slot, ':var_0', 'qst_move_cattle_herd', 1),
       (str_store_party_name, 13, ':var_0'),
-    ], "The cattle herd must be at {s13} within 30 days. Sooner is better, much better, but it must be absolutely no later than 30 days. If you can do that, I'd be willing to pay you {reg8} denars for your trouble. Interested?", 'move_cattle_herd_quest_brief', []],
+    ], "The cattle herd must be at {s13} within 30 days. Sooner is better, much better, but it must be absolutely no later than 30 days. If you can do that, I'd be willing to pay you {reg8} pence for your trouble. Interested?", 'move_cattle_herd_quest_brief', []],
 
   [anyone|plyr, 'move_cattle_herd_quest_brief', [], 'Aye, I can take the herd to {s13}.', 'move_cattle_herd_quest_taken', [
       (call_script, 'script_create_cattle_herd', '$g_encountered_party', 0),
@@ -8159,7 +8159,7 @@ dialogs = [
       (str_store_party_name_link, 13, ':var_0'),
       (quest_get_slot, reg8, 'qst_move_cattle_herd', 22),
       (setup_quest_text, 'qst_move_cattle_herd'),
-      (str_store_string, 2, '@Guildmaster of {s10} asked you to move a cattle herd to {s13}. You will earn {reg8} denars in return.'),
+      (str_store_string, 2, '@Guildmaster of {s10} asked you to move a cattle herd to {s13}. You will earn {reg8} pence in return.'),
       (call_script, 'script_start_quest', 'qst_move_cattle_herd', '$g_talk_troop'),
     ]],
 
@@ -8645,7 +8645,7 @@ dialogs = [
       (assign, reg4, 20),
       (assign, reg14, 60),
       (assign, reg15, 250),
-    ], "There is, actually. Some of the wealthy townsmen offer prizes for those fighters who show great skill in the fights. If you can beat {reg1} opponents before going down, you'll earn {reg11} denars. You'll get {reg12} denars for striking down at least {reg2} opponents, {reg13} denars if you can defeat {reg3} opponents, and {reg14} denars if you can survive long enough to beat {reg4} opponents. If you can manage to be the last {man/fighter} standing, you'll earn the great prize of the fights, {reg15} denars. Sounds good, eh?", 'arena_training_melee_intro_2', [
+    ], "There is, actually. Some of the wealthy townsmen offer prizes for those fighters who show great skill in the fights. If you can beat {reg1} opponents before going down, you'll earn {reg11} pence. You'll get {reg12} pence for striking down at least {reg2} opponents, {reg13} pence if you can defeat {reg3} opponents, and {reg14} pence if you can survive long enough to beat {reg4} opponents. If you can manage to be the last {man/fighter} standing, you'll earn the great prize of the fights, {reg15} pence. Sounds good, eh?", 'arena_training_melee_intro_2', [
       (assign, '$arena_tournaments_asked', 1),
     ]],
 
@@ -8659,7 +8659,7 @@ dialogs = [
       (assign, reg4, 20),
       (assign, reg14, 60),
       (assign, reg15, 250),
-    ], "Some of the wealthy townsmen offer prizes for those fighters who show great skill in the fights. If you can beat {reg1} opponents before going down, you'll earn {reg11} denars. You'll get {reg12} denars for striking down at least {reg2} opponents, {reg13} denars if you can defeat {reg3} opponents, and {reg14} denars if you can survive long enough to beat {reg4} opponents. If you can manage to be the last {man/fighter} standing, you'll earn the great prize of the fights, {reg15} denars. Sounds good, eh?", 'arena_master_melee_pretalk', []],
+    ], "Some of the wealthy townsmen offer prizes for those fighters who show great skill in the fights. If you can beat {reg1} opponents before going down, you'll earn {reg11} pence. You'll get {reg12} pence for striking down at least {reg2} opponents, {reg13} pence if you can defeat {reg3} opponents, and {reg14} pence if you can survive long enough to beat {reg4} opponents. If you can manage to be the last {man/fighter} standing, you'll earn the great prize of the fights, {reg15} pence. Sounds good, eh?", 'arena_master_melee_pretalk', []],
 
   [anyone|plyr, 'arena_training_melee_intro_2', [], 'Can I join too?', 'arena_training_melee_intro_3', []],
 
@@ -8709,7 +8709,7 @@ dialogs = [
       (neg|ge, '$g_arena_training_kills', 6),
       (assign, reg8, '$g_arena_training_kills'),
       (assign, reg10, 5),
-    ], 'You put up quite a good fight there. Good moves. You definitely show promise. And you earned a prize of {reg10} denars for knocking down {reg8} opponents.', 'arena_master_pre_talk', [
+    ], 'You put up quite a good fight there. Good moves. You definitely show promise. And you earned a prize of {reg10} pence for knocking down {reg8} opponents.', 'arena_master_pre_talk', [
       (call_script, 'script_troop_add_gold', 'trp_player', 5),
       (add_xp_to_troop, 5, 'trp_player'),
       (assign, '$last_training_fight_town', -1),
@@ -8721,7 +8721,7 @@ dialogs = [
       (assign, reg8, '$g_arena_training_kills'),
       (assign, reg10, 10),
       (assign, reg12, 6),
-    ], 'That was a good fight you put up there. You managed to take down no less than {reg8} opponents. And of course, you earned a prize money of {reg10} denars.', 'arena_master_pre_talk', [
+    ], 'That was a good fight you put up there. You managed to take down no less than {reg8} opponents. And of course, you earned a prize money of {reg10} pence.', 'arena_master_pre_talk', [
       (call_script, 'script_troop_add_gold', 'trp_player', 10),
       (add_xp_to_troop, 10, 'trp_player'),
       (assign, '$last_training_fight_town', -1),
@@ -8732,7 +8732,7 @@ dialogs = [
       (neg|ge, '$g_arena_training_kills', 20),
       (assign, reg8, '$g_arena_training_kills'),
       (assign, reg10, 25),
-    ], 'Your performance was amazing! You are without doubt a very skilled fighter. Not everyone can knock down {reg8} people in the fights. Of course you deserve a prize with that performance: {reg10} denars. Nice, eh?', 'arena_master_pre_talk', [
+    ], 'Your performance was amazing! You are without doubt a very skilled fighter. Not everyone can knock down {reg8} people in the fights. Of course you deserve a prize with that performance: {reg10} pence. Nice, eh?', 'arena_master_pre_talk', [
       (call_script, 'script_troop_add_gold', 'trp_player', 25),
       (add_xp_to_troop, 10, 'trp_player'),
       (assign, '$last_training_fight_town', -1),
@@ -8742,7 +8742,7 @@ dialogs = [
       (eq, '$g_arena_training_won', 0),
       (assign, reg8, '$g_arena_training_kills'),
       (assign, reg10, 60),
-    ], 'That was damned good fighting, {playername}. You have very good moves, excellent tactics. And you earned a prize of {reg10} denars for knocking down {reg8} opponents.', 'arena_master_pre_talk', [
+    ], 'That was damned good fighting, {playername}. You have very good moves, excellent tactics. And you earned a prize of {reg10} pence for knocking down {reg8} opponents.', 'arena_master_pre_talk', [
       (call_script, 'script_troop_add_gold', 'trp_player', 60),
       (add_xp_to_troop, 10, 'trp_player'),
       (assign, '$last_training_fight_town', -1),
@@ -8750,7 +8750,7 @@ dialogs = [
 
   [anyone, 'arena_master_fight_result', [
       (assign, reg10, 250),
-    ], 'Congratulations champion! Your fight there was something to remember! You managed to be the last fighter standing beating down everyone else. And of course you won the grand prize of the fights: {reg10} denars.', 'arena_master_pre_talk', [
+    ], 'Congratulations champion! Your fight there was something to remember! You managed to be the last fighter standing beating down everyone else. And of course you won the grand prize of the fights: {reg10} pence.', 'arena_master_pre_talk', [
       (call_script, 'script_troop_add_gold', 'trp_player', 250),
       (add_xp_to_troop, 200, 'trp_player'),
       (assign, '$last_training_fight_town', -1),

@@ -452,15 +452,15 @@ itemsfile version 3
  0
 0
 
- itm_sumpter_horse Sumpter_Horse Sumpter_Horse 1  sumpter_horse 0  65537 0 64 41876193280 0.000000 90 0 17 0 1 110 33 34 0 0 9 0
+ itm_sumpter_horse Sumpter_Horse Sumpter_Horse 1  sumpter_horse 0  1 0 64 41876193280 0.000000 90 0 17 0 1 110 33 34 0 0 9 0
  0
 0
 
- itm_saddle_horse Saddle_Horse Saddle_Horse 2  saddle_horse 0  horse_c 34360000512  65537 0 112 41876193280 0.000000 90 0 14 0 1 0 36 39 0 0 8 0
+ itm_saddle_horse Saddle_Horse Saddle_Horse 2  saddle_horse 0  horse_c 34360000512  1 0 112 41876193280 0.000000 90 0 14 0 1 0 36 39 0 0 8 0
  0
 0
 
- itm_steppe_horse Steppe_Horse Steppe_Horse 1  steppe_horse 0  65537 0 92 41876193280 0.000000 80 0 15 0 2 0 41 37 0 0 7 0
+ itm_steppe_horse Steppe_Horse Steppe_Horse 1  steppe_horse 0  1 0 92 41876193280 0.000000 80 0 15 0 2 0 41 37 0 0 7 0
  0
 0
 
@@ -1050,11 +1050,11 @@ itemsfile version 3
  0
 0
 
- itm_winged_mace Winged_Mace Winged_Mace 1  winged_mace 0  4521986 9223388532775583758 122 270356 3.500000 100 0 0 0 0 21504 99 0 80 0 256 533
+ itm_winged_mace Winged_Mace Winged_Mace 1  winged_mace 0  4456450 9223388532775583758 122 270356 3.500000 100 0 0 0 0 21504 99 0 80 0 256 533
  0
 0
 
- itm_spiked_mace Spiked_Mace Spiked_Mace 1  spiked_mace 0  4521986 9223388532775583758 180 270356 3.500000 100 0 0 0 0 22528 95 0 90 0 256 534
+ itm_spiked_mace Spiked_Mace Spiked_Mace 1  spiked_mace 0  4456450 9223388532775583758 180 270356 3.500000 100 0 0 0 0 22528 95 0 90 0 256 534
  0
 0
 
@@ -1070,7 +1070,7 @@ itemsfile version 3
  0
 0
 
- itm_warhammer Warhammer Warhammer 1  maul_d 0  6750211 9223635925844623584 309 270356 9.000000 100 0 0 0 14 38912 85 0 75 0 256 550
+ itm_warhammer Warhammer Warhammer 1  maul_d 0  6684675 9223635925844623584 309 270356 9.000000 100 0 0 0 14 38912 85 0 75 0 256 550
  0
 0
 
@@ -1282,15 +1282,15 @@ itemsfile version 3
  0
 0
 
- itm_mace_2 Knobbed_Mace Knobbed_Mace 1  mace_a 0  4521986 9223388532775583758 98 270356 2.500000 100 0 0 0 0 21504 98 0 60 0 256 533
+ itm_mace_2 Knobbed_Mace Knobbed_Mace 1  mace_a 0  4456450 9223388532775583758 98 270356 2.500000 100 0 0 0 0 21504 98 0 60 0 256 533
  0
 0
 
- itm_mace_3 Spiked_Mace Spiked_Mace 1  mace_c 0  4521986 9223388532775583758 152 270356 2.500000 100 0 0 0 0 23552 98 0 62 0 256 535
+ itm_mace_3 Spiked_Mace Spiked_Mace 1  mace_c 0  4456450 9223388532775583758 152 270356 2.500000 100 0 0 0 0 23552 98 0 62 0 256 535
  0
 0
 
- itm_mace_4 Winged_Mace Winged_Mace 1  mace_b 0  4521986 9223388532775583758 212 270356 2.500000 100 0 0 0 0 24576 98 0 60 0 256 536
+ itm_mace_4 Winged_Mace Winged_Mace 1  mace_b 0  4456450 9223388532775583758 212 270356 2.500000 100 0 0 0 0 24576 98 0 60 0 256 536
  0
 0
 
@@ -1590,7 +1590,7 @@ itemsfile version 3
  0
 0
 
- itm_throwing_axes Throwing_Axes Throwing_Axes 1  francisca 0  71368714 196608 241 4398046781448 5.000000 100 0 0 0 1 0 99 20 53 7 38 0
+ itm_throwing_axes Throwing_Axes Throwing_Axes 1  francisca 0  71303178 196608 241 4398046781448 5.000000 100 0 0 0 1 0 99 20 53 7 38 0
  0
 0
 
