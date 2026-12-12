@@ -97,7 +97,7 @@ def check_party_bounds(bounds):
             if flags & PF_DISABLED:
                 continue
             active_cnt += 1
-            x, y = float(parts[15]), float(parts[16])
+            x, y = float(parts[14]), float(parts[15])
             if not (min_x <= x <= max_x and min_y <= y <= max_y):
                 oob.append((parts[3], x, y))
     if oob:
