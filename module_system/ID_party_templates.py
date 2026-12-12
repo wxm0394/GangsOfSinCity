@@ -46,3 +46,4 @@ pt_kingdom_4_reinforcements_c = 44
 pt_kingdom_5_reinforcements_a = 45
 pt_kingdom_5_reinforcements_b = 46
 pt_kingdom_5_reinforcements_c = 47
+pt_yamikin_collectors = 48

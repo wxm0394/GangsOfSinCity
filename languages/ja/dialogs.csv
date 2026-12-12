@@ -1665,3 +1665,9 @@ dlga_start:threaten_1|諦めなさい。ユヴ・ヤギ・ナエ・チャンス�
 dlga_threaten_1:end|あなたは死んでいます。
 dlga_free:close_window|チェリオ。
 dlga_free:close_window.1|[不思議な沈黙の中で立ち去る、まさに変人のように]
+dlga_start:yamikin_collector_meet|おい、{playername}！大阪で {reg1} 円のトイチを踏み倒して逃げ切れると思ったか？今すぐ耳を揃えて払え、さもなくば体で払ってもらうぞ！
+dlga_yamikin_collector_meet:yamikin_collector_paid|ほら、{reg1} 円全額だ。借用書を破ってさっさと消えろ。
+dlga_yamikin_collector_paid:close_window|話が早くて助かるな。これでチャラだ——また金に困ったら事務所に顔を出せよ。
+dlga_yamikin_collector_meet:yamikin_collector_stall|利息分として500円払う、あと10日だけ待ってくれ！
+dlga_yamikin_collector_stall:close_window|10日だけだ、1分たりとも待たねえぞ。二度とポケベルを追わせるなよ。
+dlga_yamikin_collector_meet:bandit_attack|取れるものなら力ずくで取ってみろ、闇金の犬ども！

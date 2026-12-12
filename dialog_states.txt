@@ -835,8 +835,11 @@ bandit_barter
 bandit_barter_2
 bandit_barter_3a
 bandit_barter_3b
-bandit_meet
+yamikin_collector_meet
+yamikin_collector_paid
+yamikin_collector_stall
 bandit_attack
+bandit_meet
 troublesome_bandits_intro_1
 troublesome_bandits_intro_2
 disbanded_troop_ask

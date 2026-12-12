@@ -7,26 +7,37 @@ from header_terrain_types import *
 from module_constants import *
 
 game_menus = [
-  ('start_game_1', 18374686479671624192, "Welcome to Osaka. Before you hit the neon streets of Namba and Nishinari, tell us who you are:", 'none', [],
+  ('start_game_1', 18374686479671624192, "Osaka, 1993. The Bubble has burst. The Nikkei has collapsed, half the towers in Umeda sit empty under bad loans, and the new Anti-Boryokudan Law has turned the streets into a quiet war over debt and turf. Before you step into the rain, who are you?", 'none', [],
     [
-      ('start_male', [], "...Sayin' ah look like a lassie, ya dobber?", [
+      ('start_male', [], "Male — another survivor of the Heisei crash.", [
           (troop_set_type, 'trp_player', 0),
           (assign, '$character_gender', 0),
           (jump_to_menu, 'mnu_start_character_1'),
         ]),
-      ('start_female', [], "Naw, but ah'll boot yours right intae yur throat, ya pie!", [
+      ('start_female', [], "Female — carving a path through the ruins of the Bubble.", [
           (troop_set_type, 'trp_player', 1),
           (assign, '$character_gender', 1),
           (jump_to_menu, 'mnu_start_character_1'),
         ]),
-      ('go_back', [], "Cheeky bastard.  Fuck this, I'm off.", [
+      ('go_back', [], "Walk away from Osaka.", [
           (change_screen_quit),
         ]),
     ]),
 
-  ('start_phase_2', 512, "You wake up in a back alley off Dotonbori after a rough night in Osaka, dead broke and itching to make a name for yourself. Five rival powers carve up the city, and the streets belong to whoever is bold enough to take them.", 'none', [],
+  ('start_phase_2', 512, "Rain drips off rusted scaffolding above Dotonbori. It is 1993: the Bubble is dead, bad loans poison every bank in Kansai, and five rival powers — Osaka Marubo Police, the Naniwa-kai, the Nishinari Kamagasaki Union, the Heisei Bosozoku, and Kansai Urban Bank's Recovery Syndicate — are tearing the city apart. If you need fast cash, every district has a back-alley Yami-kin loan shark... just remember the Toichi rule: 10 percent every 10 days, or collectors come knocking.", 'none', [],
     [
-      ('continue', [], 'Continue...', [
+      ('continue', [], 'Step into 1993 Osaka...', [
+          (assign, '$g_yamikin_debt', 0),
+          (assign, '$g_yamikin_days_elapsed', 0),
+          (assign, '$g_yamikin_overdue', 0),
+          (assign, '$g_yamikin_collector_party', 0),
+          (try_begin),
+            (this_or_next|eq, '$background_answer_3', 7),
+            (this_or_next|eq, '$background_answer_3', 10),
+            (eq, '$background_answer_4', 3),
+            (assign, '$g_yamikin_debt', 1500),
+            (display_message, '@BUBBLE CRASH DEBT: You begin with 1,500 yen owed to a back-alley Yami-kin (Toichi: +10% every 10 days). Visit any district Yami-kin office to repay.', 0xFFFF8844),
+          (try_end),
           (call_script, 'script_get_player_party_morale_values'),
           (party_set_morale, 'p_main_party', reg0),
           (change_screen_return),
@@ -322,7 +333,7 @@ game_menus = [
         ]),
     ]),
 
-  ('reports', 0, 'Character Renown: {reg5}^Honor Rating: {reg6}^Party Morale: {reg8}^Party Size Limit: {reg7}^', 'none', [
+  ('reports', 0, 'Character Renown: {reg5}^Honor Rating: {reg6}^Party Morale: {reg8}^Party Size Limit: {reg7}^Yami-kin Debt: {reg9} yen^', 'none', [
       (call_script, 'script_game_get_party_companion_limit'),
       (assign, ':var_0', reg0),
       (troop_get_slot, ':var_1', 'trp_player', 7),
@@ -330,6 +341,7 @@ game_menus = [
       (assign, reg6, '$player_honor'),
       (assign, reg7, ':var_0'),
       (party_get_morale, reg8, 'p_main_party'),
+      (assign, reg9, '$g_yamikin_debt'),
     ],
     [
       ('cheat_faction_orders', [
@@ -532,7 +544,7 @@ game_menus = [
         ]),
     ]),
 
-  ('start_character_1', 512, 'You were born years ago, but have not grown up much, if at all. Your Dad was...', 'none', [
+  ('start_character_1', 512, 'Before the Bubble burst in 1991, Japan believed land prices could never fall. Your family was...', 'none', [
       (str_clear, 10),
       (str_clear, 11),
       (str_clear, 12),
@@ -541,79 +553,77 @@ game_menus = [
       (str_clear, 15),
     ],
     [
-      ('start_noble', [], 'Procurator Fiscal.', [
+      ('start_noble', [], 'A bubble-era real estate executive.', [
           (assign, '$background_type', 1),
           (assign, reg3, '$character_gender'),
-          (str_store_string, 10, "@You came into the world a {reg3?daughter:son} of privilege, but despite your family's origins, you were often in trouble with the cops, because you are an ungrateful wee bastard.  Luckily, your Dad shook some hands behind closed doors, and none of your crimes ever reached court."),
+          (str_store_string, 10, "@You were born the {reg3?daughter:son} of a high-flying Osaka real estate director. Through the late 1980s your family traded golf-club memberships and champagne in Kitashinchi — until the land myth collapsed overnight and the banks seized everything."),
           (jump_to_menu, 'mnu_start_character_2'),
         ]),
-      ('start_merchant', [], 'A Tory voter.', [
+      ('start_merchant', [], 'A Shotengai shopkeeper buried in bank loans.', [
           (assign, '$background_type', 2),
           (assign, reg3, '$character_gender'),
-          (str_store_string, 10, "@You were born the {reg3?daughter:son} of die-hard Conservatives, who were always moving from place to place in search of a safe Tory seat.  Despite the fact that your parents were wealthier than most and educated you as well as they could, you still read the Daily Mail and believe it's editorials. You live mostly for the moments when you can dress up as a medieval aldermaston and shag a goat in the back room of a Masonic Lodge."),
+          (str_store_string, 10, "@You grew up behind the counter of a family shop in a covered Osaka arcade. During the Bubble your parents mortgaged the store to expand; when the crash hit, the urban banks called in the loan without mercy."),
           (jump_to_menu, 'mnu_start_character_2'),
         ]),
-      ('start_guard', [], 'A polisman.', [
+      ('start_guard', [], 'A veteran Osaka Marubo detective.', [
           (assign, '$background_type', 3),
           (assign, reg3, '$character_gender'),
-          (str_store_string, 10, "@As a child, your family scrabbled out a meagre living from your father's wages and whatever else he could make through bribes, backhanders, and confiscations of criminals' property. It was not an easy existence, and you were too thick to get much of an education, but you learned how to defend yourself in the pub, with or without a pint glass in hand, and how to make a pound or two from the weaknesses of others."),
+          (str_store_string, 10, "@Your father worked the Organized Crime Division in Osaka Prefectural Police. You grew up knowing both the letter of the new Anti-Boryokudan Law and the unspoken backroom deals that kept the wards from burning."),
           (jump_to_menu, 'mnu_start_character_2'),
         ]),
-      ('start_forester', [], 'A sojer.', [
+      ('start_forester', [], 'A Nishinari day laborer in Kamagasaki.', [
           (assign, '$background_type', 4),
           (assign, reg3, '$character_gender'),
-          (str_store_string, 11, '@{reg3?daughter:son}'),
-          (str_store_string, 10, "@You were the {reg3?daughter:son} of a family who lived off the Queen's shilling, invading whatever country they needed you to in order to make ends meet. Despite this unswerving loyalty to the Crown, you were housed in Army accomodation that would've shamed the Soviet Union, and instantly abandoned or villified whenever you got in any trouble of any kind whatsoever."),
+          (str_store_string, 10, "@You were raised near the labor hiring halls of Kamagasaki in Nishinari. Every dawn taught you how quickly a man's body wears out when construction cranes stop turning and cash dries up."),
           (jump_to_menu, 'mnu_start_character_2'),
         ]),
-      ('start_nomad', [], 'A gypsy.', [
+      ('start_nomad', [], 'A Hanshin Expressway night mechanic.', [
           (assign, '$background_type', 5),
           (assign, reg3, '$character_gender'),
-          (str_store_string, 11, '@{reg3?daughter:son}'),
-          (str_store_string, 10, '@You were a child of the Romany, born to a tribe of wandering nomads who lived in great caravan sites throughout the arid grasslands of Fife. Like the other gypsies, your family revered barrels with burning tyres in them above almost everything else, and they taught you how to fly-tip a fridge almost before you learned how to walk. '),
+          (str_store_string, 10, "@Your father ran a greasy back-lot garage beneath the Hanshin Expressway ramps. You grew up among tuned two-strokes, midnight loop-line racers, and scrap-metal hustlers who answered to no suit."),
           (jump_to_menu, 'mnu_start_character_2'),
         ]),
-      ('start_thief', [], 'An alkie.', [
+      ('start_thief', [], 'A back-alley Yami-kin loan shark.', [
           (assign, '$background_type', 6),
           (assign, reg3, '$character_gender'),
-          (str_store_string, 10, "@As the {reg3?daughter:son} of an alkie, you had very little 'formal' education. Instead you were out on the street, begging until you learned how to steal, stealing until you learned how to fight, all the way through your childhood. These long years made you streetwise and sharp - though they also left you with a powerful genetic thirst which often causes you to behave like an absolute moron."),
+          (str_store_string, 10, "@Your father operated an unlicensed cash desk above a Namba pachinko parlor. Before you could drive, you knew how Toichi compound interest could swallow a salaryman's life in thirty days."),
           (jump_to_menu, 'mnu_start_character_2'),
         ]),
-      ('go_back', [], 'Go back', [
+      ('go_back', [], 'Go back.', [
           (jump_to_menu, 'mnu_start_game_1'),
         ]),
     ]),
 
-  ('start_character_2', 0, '{s10}^^ You started to learn about the world almost as soon as you could watch telly. You spent your early life as...', 'none', [],
+  ('start_character_2', 0, '{s10}^^ During the feverish final years of the Bubble economy, you spent your youth as...', 'none', [],
     [
-      ('page', [], 'A student.', [
+      ('page', [], 'A junior dealer at a Kitahama securities firm.', [
           (assign, '$background_answer_2', 0),
           (assign, reg3, '$character_gender'),
-          (str_store_string, 11, '@As a {reg3?girl:boy} growing out of childhood, you were sent away to live at a private boarding school. There, your first lessons were in humility, as you were stripped naked in front of the sixth form, soundly beaten with a paddle, and later abused by a sucession of local pillars of the community. But from their computer games, their gossip, even the anime/hentai of great deeds and tentacle rape, you quickly began to learn about the adult world of conflict and competition. You also learned from the LARPing of the other students, who battered each other with sticks in imitation of Aragorn.'),
+          (str_store_string, 11, "@In the trading rooms of Kitahama you watched billions of yen change hands over fax machines and brick-sized mobile phones. When the Nikkei plunged, you learned how fast corporate loyalty evaporates."),
           (jump_to_menu, 'mnu_start_character_3'),
         ]),
-      ('apprentice', [], 'A YTS boy.', [
+      ('apprentice', [], 'An apprentice at a Namba pachinko parlor.', [
           (assign, '$background_answer_2', 1),
           (assign, reg3, '$character_gender'),
-          (str_store_string, 11, "@As a {reg3?girl:boy} growing out of childhood, you were prenticed with a local craftsman to learn a trade. After years of making his tea and running his lines to the bookies , he let you go because he didn't want to pay you full rate when you qualified."),
+          (str_store_string, 11, "@You spent your teens under fluorescent lights amid the roar of steel balls and cigarette smoke, learning how to read desperate customers, spot rigged machines, and deal with syndicate collectors."),
           (jump_to_menu, 'mnu_start_character_3'),
         ]),
-      ('stockboy', [], 'A shop assistant in GAME.', [
+      ('stockboy', [], 'A neon-alley barker in Dotonbori.', [
           (assign, '$background_answer_2', 4),
           (assign, reg3, '$character_gender'),
-          (str_store_string, 11, "@As a {reg3?girl:boy} growing out of childhood, you got a job at GAME, picking up the trade over years of sitting on your fat arse knowing nothing. You soon became adept at the art of selling EA games, and leaving the customer thinking they'd got the better deal."),
+          (str_store_string, 11, "@Standing outside snack bars and hostess clubs along the Dotonbori canal, you mastered fast talk, street pricing, and how to separate drunk executives from their expense accounts."),
           (jump_to_menu, 'mnu_start_character_3'),
         ]),
-      ('urchin', [], 'A street Chinpira.', [
+      ('urchin', [], 'A street runner in Shinsekai.', [
           (assign, '$background_answer_2', 2),
           (assign, reg3, '$character_gender'),
-          (str_store_string, 11, '@As a {reg3?girl:boy} growing out of childhood, you took to the streets, doing whatever you must to survive. Begging, thieving and signing on to earn your bread, you lived from day to day in this violent world, always one step ahead of the law and three ahead of the Home Secretary.'),
+          (str_store_string, 11, "@Running envelopes and contraband beneath Tsutenkaku Tower taught you every shortcut, blind alley, and dirty secret in southern Osaka."),
           (jump_to_menu, 'mnu_start_character_3'),
         ]),
-      ('nomad', [], 'A gypsy child.', [
+      ('nomad', [], 'A teenage wrencher on the Osaka Bay piers.', [
           (assign, '$background_answer_2', 3),
           (assign, reg3, '$character_gender'),
-          (str_store_string, 11, '@As a {reg3?girl:boy} growing out of childhood, you rode the great plains on a quad-bike of your own, learning the ways of the fiddle and the twist. Although you sometimes went hungry, you still became a fat bastard. Your arteries too started to harden with abuse as you grew into the life of a nutcase {reg3?woman:man}.'),
+          (str_store_string, 11, "@Out on the reclaimed docks of Osaka Bay, you tuned loud bikes, hauled night cargo, and learned to fight with whatever iron pipe was within reach."),
           (jump_to_menu, 'mnu_start_character_3'),
         ]),
       ('go_back', [], 'Go back.', [
@@ -621,58 +631,60 @@ game_menus = [
         ]),
     ]),
 
-  ('start_character_3', 512, '{s11}^^ Then, as a young adult, life got worse, as it always does. You became...', 'none', [
+  ('start_character_3', 512, '{s11}^^ When the Bubble finally collapsed in 1991-1992, your livelihood was...', 'none', [
       (assign, reg3, '$character_gender'),
     ],
     [
       ('squire', [
           (eq, '$character_gender', 0),
-        ], 'A polisman.', [
+        ], 'A suspended Marubo detective.', [
           (assign, '$background_answer_3', 8),
           (str_store_string, 14, '@{reg3?daughter:man}'),
-          (str_store_string, 12, '@When you joined the polis, you practiced six years with weapons, learning how to deal out hard knocks and how to take them, too. You were instructed in your obligations to Tam McGraw, and of your duties to those who might one day take his place. You also became a self-righteous git.'),
+          (str_store_string, 12, "@You wore the badge in Osaka's Anti-Boryokudan squad until you dug too close to a politician's real-estate slush fund. Handed an indefinite suspension, you kept your street instincts and your contacts."),
           (jump_to_menu, 'mnu_start_character_4'),
         ]),
       ('lady', [
           (eq, '$character_gender', 1),
-        ], 'A poliswoman.', [
+        ], 'A suspended Marubo detective.', [
           (assign, '$background_answer_3', 9),
           (str_store_string, 14, '@{reg3?daughter:man}'),
           (str_store_string, 13, '@{reg3?woman:man}'),
-          (str_store_string, 12, '@Though the distinction felt sudden to you, somewhere along the way you had become a {s13}, and the whole world seemed to change around you. You became,in fact, exactly the same as a polisman in every respect, except that you would never be Chief Constable.'),
+          (str_store_string, 12, "@You fought your way into Osaka's Organized Crime Division only to be sidelined when you refused to bury a bad-loan bribery dossier. Out of uniform, you still know every precinct's weak spots."),
           (jump_to_menu, 'mnu_start_character_4'),
         ]),
-      ('troubadour', [], 'A singer in a band.', [
+      ('troubadour', [], 'A bankrupt snack-bar owner hiding from Yami-kin (Starts with 1,500 yen debt).', [
           (assign, '$background_answer_3', 7),
           (str_store_string, 14, '@{reg3?daughter:man}'),
           (str_store_string, 13, '@{reg3?woman:man}'),
-          (str_store_string, 12, "@You set out on your own with nothing except the instrument your Dad bought you and a poor imitation of Thom Yorke's voice. It was a sad existence, with many a low night when people failed to appreciate your genius, but you managed to survive on the dole, alone. As the years went by you became adept at pretending to still be young , and even better at dealing with drummers who were borderline psychopaths."),
+          (str_store_string, 12, "@Your cozy Showa-era snack bar survived on corporate tabs until the companies stopped paying. To keep the neon on, you borrowed from a back-alley Yami-kin — and now the Toichi interest clock is ticking."),
           (jump_to_menu, 'mnu_start_character_4'),
         ]),
-      ('student', [], 'A Masters student.', [
+      ('student', [], 'A laid-off Shosha salaryman ("Risutora") (Starts with 1,500 yen debt).', [
           (assign, '$background_answer_3', 10),
-          (str_store_string, 12, '@ You found yourself doing a Masters in the university of one of the great cities, where you studied psychology, media, and 4Chan. But not all your lessons were learned on porn sites. You were able to observe how a cunt with a Masters is still just a cunt.'),
-          (jump_to_menu, 'mnu_start_character_4'),
-        ]),
-      ('peddler', [], 'A drug dealer.', [
-          (assign, '$background_answer_3', 5),
           (str_store_string, 14, '@{reg3?daughter:man}'),
           (str_store_string, 13, '@{reg3?woman:man}'),
-          (str_store_string, 12, '@Heeding the call of the open road, you travelled from school to school, buying and selling fake drugs. It was not a rich existence, but you became a master at haggling even the most miserly twelve year olds into giving you a good price. Soon, you knew, you would be well-placed to buy a mansion like in Scarface...'),
+          (str_store_string, 12, "@Lifetime employment turned out to be a fairy tale. Downsized by a major Osaka trading house with a bloated housing loan and a Yami-kin bridge note, you traded your briefcase for survival on the street."),
           (jump_to_menu, 'mnu_start_character_4'),
         ]),
-      ('craftsman', [], 'A dockyard Bosozoku.', [
-          (assign, '$background_answer_3', 4),
+      ('peddler', [], 'A former Jiageya (land-shark) strong-arm.', [
+          (assign, '$background_answer_3', 11),
           (str_store_string, 14, '@{reg3?daughter:man}'),
           (str_store_string, 13, '@{reg3?woman:man}'),
-          (str_store_string, 12, "@You ran with the Osaka Bay Bosozoku along the docks and expressways, learning how to fight outnumbered and survive on the asphalt.'s houses, and looking in their wives drawers'. As time wore on you became a master of your trade, able to sniff out a porn DVD from two rooms away, and a rich gullible pensioner from even further. With food in your belly and logs on your fire, you could take pride in your fat arse and your growing wife."),
+          (str_store_string, 12, "@During the boom you intimidated holdout tenants so developers could level old blocks for glass towers. When your boss vanished with the company cash, you were left with nothing but a double-breasted suit and a bad reputation."),
           (jump_to_menu, 'mnu_start_character_4'),
         ]),
-      ('poacher', [], 'A scrounger.', [
-          (assign, '$background_answer_3', 3),
+      ('craftsman', [], 'A Nishinari construction laborer.', [
+          (assign, '$background_answer_3', 12),
           (str_store_string, 14, '@{reg3?daughter:man}'),
           (str_store_string, 13, '@{reg3?woman:man}'),
-          (str_store_string, 12, "@ Dissatisfied with common men's desperate scrabble for coin, you took to your own families' finances and decided to help yourself to its bounty, self-respect be damned. You took money, you took money, you took money oot yer Mammy's purse!"),
+          (str_store_string, 12, "@You poured concrete for Osaka's glittering bubble towers until the developers went belly-up overnight. With sites shuttered across the city, you learned to survive in the rough solidarity of Kamagasaki."),
+          (jump_to_menu, 'mnu_start_character_4'),
+        ]),
+      ('poacher', [], 'A freelance debt-recovery runner.', [
+          (assign, '$background_answer_3', 13),
+          (str_store_string, 14, '@{reg3?daughter:man}'),
+          (str_store_string, 13, '@{reg3?woman:man}'),
+          (str_store_string, 12, "@You tracked down skip-tracers, bounced promissory notes, and hidden luxury cars for shady finance outfits. You know where the bodies and the bad loans are buried in Kansai."),
           (jump_to_menu, 'mnu_start_character_4'),
         ]),
       ('go_back', [], 'Go back.', [
@@ -680,31 +692,31 @@ game_menus = [
         ]),
     ]),
 
-  ('start_character_4', 512, '{s12}^^But soon the credit crunch hit and you decided to strike out on your own. What made you take this decision was...', 'none', [],
+  ('start_character_4', 512, '{s12}^^ Now it is 1993, and the recession has turned ruthless. What finally drove you to carve out your own crew in Osaka?', 'none', [],
     [
-      ('revenge', [], 'Communist bitterness.', [
+      ('revenge', [], 'Foreclosure and betrayal by the urban banks.', [
           (assign, '$background_answer_4', 1),
-          (str_store_string, 13, '@Only you know exactly what caused you to give up your old life and become a nutcase. Still, it was not a difficult choice, with the rage of the oppressed proletariat burning brightly in your heart. You want vengeance. You want justice. What was done to the people of South America cannot be undone, and these debts can only be paid in cold, hard cash...payable to you. Through crime, and stuff.  Right on!'),
+          (str_store_string, 13, "@The banks lent recklessly during the Bubble and crushed ordinary people the moment the tide turned. You are done begging at mahogany desks — you will take back what was stolen from you, yen by yen."),
           (jump_to_menu, 'mnu_choose_skill'),
         ]),
-      ('death', [], 'The loss of a DVD.', [
+      ('death', [], 'A friend who jumped from an Umeda office tower.', [
           (assign, '$background_answer_4', 2),
-          (str_store_string, 13, "@No one knows exactly what caused your pal to not give you Miller's Crossing back. All you can say is that you couldn't bear to look at him again, not with the memories of Gabriel Byrne so close and so painful. It had the Extras and everything...Coen brothers' commentary... Perhaps your new life will help you forget..."),
+          (str_store_string, 13, "@After a merciless debt collector drove your closest friend off a half-empty Umeda tower, the police filed it as routine suicide. Nobody in a suit is going to pay for it unless you make them."),
           (jump_to_menu, 'mnu_choose_skill'),
         ]),
-      ('wanderlust', [], 'Booze.', [
+      ('wanderlust', [], 'Drowning in bubble-era mortgage and Yami-kin debt (Starts with 1,500 yen debt).', [
           (assign, '$background_answer_4', 3),
-          (str_store_string, 13, "@Only you know exactly what caused you to become a pisshead. You're not even sure what day it is, but your dreams of boozing have taken over your life. Whether you yearn for some faraway pub or merely for the open bottle and twenty fags you could no longer bear to stay in your own head. So you took the best route out of it..."),
+          (str_store_string, 13, "@Your pager buzzes every hour with threats from a back-alley lender. Playing by the rules only buries you deeper — the only way out of the Heisei debt trap is to seize real money and power on the street."),
           (jump_to_menu, 'mnu_choose_skill'),
         ]),
-      ('disown', [], 'Being forced out of your home.', [
+      ('disown', [], 'Blacklisted after refusing a dirty corporate cover-up.', [
+          (assign, '$background_answer_4', 4),
+          (str_store_string, 13, "@When the bad-loan scandal broke, the executives needed a scapegoat and picked you. Cast out of respectable society, you decided to build your own power base where no boardroom can touch you."),
+          (jump_to_menu, 'mnu_choose_skill'),
+        ]),
+      ('greed', [], 'Ambition to buy shattered Osaka for pennies on the yen.', [
           (assign, '$background_answer_4', 5),
-          (str_store_string, 13, "@Your Dad is like that guy out of Bronski Beat's 'Small Town Boy' video.  A right arsehole. However, you know you cannot go back. There's nothing to go back to. Whatever home you may have had is gone now, and you must face the fact that you're out and proud in the wide wide world. Alone to sink or swim...like that lad swimming in the video for Bronski Beat's 'Small Town Boy'."),
-          (jump_to_menu, 'mnu_choose_skill'),
-        ]),
-      ('greed', [], 'Lust for fanny and cash.', [
-          (assign, '$background_answer_4', 6),
-          (str_store_string, 13, "@Only you know exactly what caused you to be such a prick. To everyone else, it's clear that you're now motivated solely by personal gain. You want to be rich, powerful, respected, feared.  You want a fuckin' gazebo, like the neighbours. You want to be the one whom others hurry to fellate. You want people to know your name, and tremble orgasmically whenever it is spoken. You want everything, and you won't let anyone stop you from having it... ya cunt."),
+          (str_store_string, 13, "@A crash is just a fire sale for anyone cold-blooded enough to walk through the smoke. While old bosses and banks bleed out over bad debt, you intend to take over Osaka's streets and cash flow."),
           (jump_to_menu, 'mnu_choose_skill'),
         ]),
       ('go_back', [], 'Go back.', [
@@ -1397,10 +1409,10 @@ game_menus = [
           (call_script, 'script_setup_random_scene'),
           (change_screen_mission),
         ]),
-      ('camp_action', [], "Dae somethin'.", [
+      ('camp_action', [], 'Take an action.', [
           (jump_to_menu, 'mnu_camp_action'),
         ]),
-      ('camp_wait_here', [], 'Hing aboot.', [
+      ('camp_wait_here', [], 'Wait here for some time.', [
           (assign, '$g_camp_mode', 1),
           (assign, '$g_player_icon_state', 1),
           (rest_for_hours_interactive, 168, 5, 1),
@@ -1411,7 +1423,7 @@ game_menus = [
         ], 'CHEAT MENU!', [
           (jump_to_menu, 'mnu_camp_cheat'),
         ]),
-      ('resume_travelling', [], "Git movin'.", [
+      ('resume_travelling', [], 'Resume travelling.', [
           (change_screen_return),
         ]),
     ]),
@@ -5430,6 +5442,14 @@ game_menus = [
           (party_get_slot, ':keeper', '$current_town', 20),
           (assign, '$talk_context', 0),
           (change_screen_map_conversation, ':keeper'),
+        ]),
+      ('town_yamikin', [
+          (party_slot_eq, '$current_town', 0, 3),
+          (eq, '$all_doors_locked', 0),
+          (this_or_next|eq, '$entry_to_town_forbidden', 0),
+          (eq, '$sneaked_into_town', 1),
+        ], 'Visit the back-alley Yami-kin (Loan Shark).', [
+          (jump_to_menu, 'mnu_yamikin_office'),
         ]),
       ('town_merchant', [
           (party_slot_eq, '$current_town', 0, 3),
@@ -9924,4 +9944,81 @@ game_menus = [
         ]),
     ]),
 
+
+  ('yamikin_office', 0, 'A dim concrete office above a pachinko parlor. A neon sign hums outside while a lender in a wide-shouldered suit taps an abacus.^^Current Yami-kin Debt: {reg1} yen^Days until next Toichi (+10%) interest: {reg2}^Overdue cycles: {reg3}^^Rule of the street: Toichi adds 10% every 10 days. Miss a cycle and Yami-kin Debt Collectors will hunt you down across Osaka.', 'none', [
+      (assign, reg1, '$g_yamikin_debt'),
+      (store_sub, reg2, 10, '$g_yamikin_days_elapsed'),
+      (val_max, reg2, 0),
+      (assign, reg3, '$g_yamikin_overdue'),
+    ],
+    [
+      ('yamikin_borrow_1000', [
+          (le, '$g_yamikin_debt', 19000),
+        ], 'Borrow 1,000 yen (Toichi: +10% every 10 days).', [
+          (troop_add_gold, 'trp_player', 1000),
+          (val_add, '$g_yamikin_debt', 1000),
+          (display_message, '@You signed a promissory note for 1,000 yen. Watch the 10-day Toichi clock.', 0xFFFFCC44),
+          (jump_to_menu, 'mnu_yamikin_office'),
+        ]),
+      ('yamikin_borrow_5000', [
+          (le, '$g_yamikin_debt', 15000),
+        ], 'Borrow 5,000 yen (Toichi: +10% every 10 days).', [
+          (troop_add_gold, 'trp_player', 5000),
+          (val_add, '$g_yamikin_debt', 5000),
+          (display_message, '@You took 5,000 yen in Yami-kin cash. Miss a payment and collectors will come for you.', 0xFFFF8844),
+          (jump_to_menu, 'mnu_yamikin_office'),
+        ]),
+      ('yamikin_repay_1000', [
+          (gt, '$g_yamikin_debt', 0),
+          (store_troop_gold, ':gold', 'trp_player'),
+          (ge, ':gold', 1000),
+        ], 'Repay 1,000 yen toward your debt.', [
+          (assign, ':pay', 1000),
+          (val_min, ':pay', '$g_yamikin_debt'),
+          (troop_remove_gold, 'trp_player', ':pay'),
+          (val_sub, '$g_yamikin_debt', ':pay'),
+          (assign, '$g_yamikin_days_elapsed', 0),
+          (try_begin),
+            (gt, '$g_yamikin_overdue', 0),
+            (val_sub, '$g_yamikin_overdue', 1),
+          (try_end),
+          (try_begin),
+            (le, '$g_yamikin_debt', 0),
+            (assign, '$g_yamikin_debt', 0),
+            (assign, '$g_yamikin_overdue', 0),
+            (try_begin),
+              (gt, '$g_yamikin_collector_party', 0),
+              (party_is_active, '$g_yamikin_collector_party'),
+              (remove_party, '$g_yamikin_collector_party'),
+              (assign, '$g_yamikin_collector_party', 0),
+            (try_end),
+            (display_message, '@Your Yami-kin debt is fully cleared. The lender tears up your promissory note.', 0xFF66FF66),
+          (else_try),
+            (display_message, '@You paid down your Yami-kin balance and reset the 10-day Toichi timer.', 0xFF88FF88),
+          (try_end),
+          (jump_to_menu, 'mnu_yamikin_office'),
+        ]),
+      ('yamikin_repay_all', [
+          (gt, '$g_yamikin_debt', 0),
+          (store_troop_gold, ':gold', 'trp_player'),
+          (ge, ':gold', '$g_yamikin_debt'),
+          (assign, reg4, '$g_yamikin_debt'),
+        ], 'Repay entire debt ({reg4} yen) and clear your name.', [
+          (troop_remove_gold, 'trp_player', '$g_yamikin_debt'),
+          (assign, '$g_yamikin_debt', 0),
+          (assign, '$g_yamikin_days_elapsed', 0),
+          (assign, '$g_yamikin_overdue', 0),
+          (try_begin),
+            (gt, '$g_yamikin_collector_party', 0),
+            (party_is_active, '$g_yamikin_collector_party'),
+            (remove_party, '$g_yamikin_collector_party'),
+            (assign, '$g_yamikin_collector_party', 0),
+          (try_end),
+          (display_message, '@Debt settled in full. Any Yami-kin collectors have been called off.', 0xFF66FF66),
+          (jump_to_menu, 'mnu_yamikin_office'),
+        ]),
+      ('yamikin_leave', [], 'Leave the Yami-kin office.', [
+          (jump_to_menu, 'mnu_town'),
+        ]),
+    ]),
 ]

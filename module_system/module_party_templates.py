@@ -53,4 +53,5 @@ party_templates = [
   ('kingdom_5_reinforcements_a', 'kingdom 5 reinforcements a', 0, 0, fac_commoners, 0, [(trp_rhodok_spearman, 3, 7), (trp_rhodok_tribesman, 3, 6)]),
   ('kingdom_5_reinforcements_b', 'kingdom 5 reinforcements b', 0, 0, fac_commoners, 0, [(trp_rhodok_trained_crossbowman, 2, 6), (trp_rhodok_crossbowman, 4, 7)]),
   ('kingdom_5_reinforcements_c', 'kingdom 5 reinforcements c', 0, 0, fac_commoners, 0, [(trp_rhodok_sergeant, 3, 6)]),
+  ('yamikin_collectors', 'Yami-kin Debt Collectors', 562949953421321, 0, fac_outlaws, 312, [(trp_rhodok_trained_spearman, 4, 8), (trp_vaegir_veteran, 3, 6), (trp_rhodok_trained_crossbowman, 2, 4)]),
 ]
