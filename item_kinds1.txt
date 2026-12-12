@@ -280,11 +280,11 @@ itemsfile version 3
  0
 0
 
- itm_smoked_fish Buckfast_Tonic_Wine Buckfast_Tonic_Wine 1  smoked_fish 0  34144267 0 50 0 15.000000 110 50 0 0 0 0 0 0 0 50 0 0
+ itm_smoked_fish Osaka_Sake Osaka_Sake 1  smoked_fish 0  34144267 0 50 0 15.000000 110 50 0 0 0 0 0 0 0 50 0 0
  0
 0
 
- itm_dried_meat Dried_Meat Dried_Meat 1  smoked_meat 0  34078731 0 72 0 15.000000 100 70 0 0 0 0 0 0 0 50 0 0
+ itm_dried_meat Kushikatsu Kushikatsu 1  smoked_meat 0  34078731 0 72 0 15.000000 100 70 0 0 0 0 0 0 0 50 0 0
  0
 0
 
@@ -296,7 +296,7 @@ itemsfile version 3
  0
 0
 
- itm_bread Fray_Bentos_Pies Fray_Bentos_Pies 1  bread_a 0  34144267 0 30 0 20.000000 110 40 0 0 0 0 0 0 0 50 0 0
+ itm_bread Takoyaki Takoyaki 1  bread_a 0  34144267 0 30 0 20.000000 110 40 0 0 0 0 0 0 0 50 0 0
  0
 0
 
@@ -316,7 +316,7 @@ itemsfile version 3
  0
 0
 
- itm_sausages Sausages Sausages 1  sausages 0  34078731 0 60 0 10.000000 110 40 0 0 0 0 0 0 0 40 0 0
+ itm_sausages Yakitori Yakitori 1  sausages 0  34078731 0 60 0 10.000000 110 40 0 0 0 0 0 0 0 40 0 0
  0
 0
 
@@ -508,7 +508,7 @@ itemsfile version 3
  0
 0
 
- itm_pilgrim_disguise Workie_Disguise Workie_Disguise 1  arena_tunicR 0  553648141 0 25 123731968 2.000000 100 0 19 8 0 0 0 0 0 0 0 0
+ itm_pilgrim_disguise Dockworker_Disguise Dockworker_Disguise 1  arena_tunicR 0  553648141 0 25 123731968 2.000000 100 0 19 8 0 0 0 0 0 0 0 0
  0
 0
 
@@ -608,11 +608,11 @@ itemsfile version 3
  0
 0
 
- itm_nomad_armor Trackie_Top Trackie_Top 1  armor_nomad 0  65549 0 25 123731968 2.000000 100 0 10 0 0 0 0 0 0 0 0 0
+ itm_nomad_armor Street_Tracksuit Street_Tracksuit 1  armor_nomad 0  65549 0 25 123731968 2.000000 100 0 10 0 0 0 0 0 0 0 0 0
  0
 0
 
- itm_khergit_armor Workie_Shirt Workie_Shirt 1  armor_nomad_b 0  65549 0 38 123731968 2.000000 100 0 15 0 0 0 0 0 0 0 0 0
+ itm_khergit_armor Bosozoku_Jacket Bosozoku_Jacket 1  armor_nomad_b 0  65549 0 38 123731968 2.000000 100 0 15 0 0 0 0 0 0 0 0 0
  0
 0
 
@@ -620,7 +620,7 @@ itemsfile version 3
  0
 0
 
- itm_rawhide_coat Shitey_Jaiket Shitey_Jaiket 1  tunic_fur 0  553713677 0 52 123731968 5.000000 100 0 12 0 0 0 0 0 0 0 0 0
+ itm_rawhide_coat Worn_Bomber_Jacket Worn_Bomber_Jacket 1  tunic_fur 0  553713677 0 52 123731968 5.000000 100 0 12 0 0 0 0 0 0 0 0 0
  0
 0
 
@@ -704,7 +704,7 @@ itemsfile version 3
  0
 0
 
- itm_linen_shirt Tartan_Skirt Tartan_Skirt 1  nobleman_outf 0  553648141 0 48 123731968 4.000000 100 0 14 10 0 0 0 0 0 0 0 0
+ itm_linen_shirt Pleated_Skirt Pleated_Skirt 1  nobleman_outf 0  553648141 0 48 123731968 4.000000 100 0 14 10 0 0 0 0 0 0 0 0
  0
 0
 
@@ -728,11 +728,11 @@ itemsfile version 3
  0
 0
 
- itm_shirt Cool_Suit Cool_Suit 1  shirt 0  553713677 0 420 123731968 4.000000 100 0 30 0 0 0 0 0 0 0 0 0
+ itm_shirt Yakuza_Tailored_Suit Yakuza_Tailored_Suit 1  shirt 0  553713677 0 420 123731968 4.000000 100 0 30 0 0 0 0 0 0 0 0 0
  0
 0
 
- itm_linen_tunic Kilt_and_Shirt Kilt_and_Shirt 1  linen_tunic 0  553713677 0 60 123731968 1.000000 100 0 5 1 0 0 0 0 0 0 0 0
+ itm_linen_tunic Aloha_Shirt_&_Slacks Aloha_Shirt_&_Slacks 1  linen_tunic 0  553713677 0 60 123731968 1.000000 100 0 5 1 0 0 0 0 0 0 0 0
  0
 0
 
@@ -756,7 +756,7 @@ itemsfile version 3
  0
 0
 
- itm_leather_vest Shitty_Suit Shitty_Suit 1  leather_vest 0  553713677 0 46 123731968 4.000000 100 0 15 7 0 0 0 0 0 0 0 0
+ itm_leather_vest Cheap_Salaryman_Suit Cheap_Salaryman_Suit 1  leather_vest 0  553713677 0 46 123731968 4.000000 100 0 15 7 0 0 0 0 0 0 0 0
  0
 0
 
@@ -1664,15 +1664,15 @@ itemsfile version 3
  0
 0
 
- itm_strange_sword Strange_Sword Strange_Sword 2  katana 0  katana_scabbard 3458764513820540928  4194307 9223635962888716543 679 24596 2.000000 100 0 0 0 9 32768 108 0 95 0 274 32
+ itm_strange_sword Katana Katana 2  katana 0  katana_scabbard 3458764513820540928  4259843 9223635962888716543 679 24596 2.000000 100 0 0 0 9 32768 108 0 95 0 274 32
  0
 0
 
- itm_strange_great_sword Strange_Great_Sword Strange_Great_Sword 2  no_dachi 0  no_dachi_scabbard 3458764513820540928  6291459 9223635958593749216 920 270356 3.500000 100 0 0 0 11 38912 92 0 125 0 256 38
+ itm_strange_great_sword Odachi Odachi 2  no_dachi 0  no_dachi_scabbard 3458764513820540928  6291459 9223635958593749216 920 270356 3.500000 100 0 0 0 11 38912 92 0 125 0 256 38
  0
 0
 
- itm_strange_short_sword Strange_Short_Sword Strange_Short_Sword 2  wakizashi 0  wakizashi_scabbard 3458764513820540928  4194306 9223388573040902159 321 24596 1.250000 100 0 0 0 0 25600 108 0 65 0 275 25
+ itm_strange_short_sword Wakizashi Wakizashi 2  wakizashi 0  wakizashi_scabbard 3458764513820540928  4259842 9223388573040902159 321 24596 1.250000 100 0 0 0 0 25600 108 0 65 0 275 25
  0
 0
 
@@ -1768,7 +1768,7 @@ itemsfile version 3
  0
 0
 
- itm_buckie_bottle Buckie_Bottles Buckie_Bottles 1  buckie_bottle 0  71368714 196608 241 4398046781448 5.000000 100 0 0 0 0 0 90 20 15 4 28 0
+ itm_buckie_bottle Sake_Bottles Sake_Bottles 1  buckie_bottle 0  71368714 196608 241 4398046781448 5.000000 100 0 0 0 0 0 90 20 15 4 28 0
  0
 0
 
@@ -1796,7 +1796,7 @@ itemsfile version 3
  0
 0
 
- itm_workmanhelmet Hard_Hat Hard_Hat 1  workmanhelmet 0  65548 0 680 704643238 2.750000 100 20 0 0 0 0 0 0 0 0 0 0
+ itm_workmanhelmet Bosozoku_Helmet Bosozoku_Helmet 1  workmanhelmet 0  65548 0 680 704643238 2.750000 100 20 0 0 0 0 0 0 0 0 0 0
  0
 0
 
