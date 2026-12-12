@@ -5,11 +5,15 @@ Verifies:
   1. module.ini line endings (zero bare CR), no duplicate load_resource vs load_mod_resource,
      and every load_mod_resource exists in Resource/ (case-sensitive).
   2. troops.txt header structure & valid upgrade/faction/item indices.
-  3. scripts.txt / simple_triggers.txt / triggers.txt / conversation.txt / presentations.txt /
-     mission_templates.txt / menus.txt try_begin..try_end block balance.
+  3. scripts.txt / simple_triggers.txt / triggers.txt / conversation.txt try_begin..try_end
+     block balance.
   4. Case-sensitive texture references in Resource/texture.brf vs Textures/.
-  5. Case-sensitive audio references in sounds.txt & music.txt vs Sounds/ & Music/.
-  6. All Textures/*.dds are valid DDS with power-of-two dimensions.
+  5. All Textures/*.dds are valid DDS with power-of-two dimensions.
+  6. Case-sensitive audio references in sounds.txt vs Sounds/, and zero unused audio in
+     Sounds/ or Music/.
+  7. Every mtf_module_track entry in music.txt exists in Music/ (case-sensitive).
+  8. Every active (non-pf_disabled) party in parties.txt falls inside module.ini camera bounds.
+  9. Zero unused BRFs in Resource/ and zero orphan .sco files in SceneObj/.
 """
 import os
 import re
@@ -37,6 +41,7 @@ def check_module_ini():
         err(f"module.ini contains {cr_only} bare CR (\\r) line endings")
 
     mod_res, common_res = [], []
+    bounds = {}
     for line in raw.decode("latin1").splitlines():
         s = line.strip()
         if not s or s.startswith("#"):
@@ -45,6 +50,10 @@ def check_module_ini():
             mod_res.append(s.split("=", 1)[1].strip())
         elif s.startswith("load_resource") and "=" in s:
             common_res.append(s.split("=", 1)[1].strip())
+        elif "=" in s:
+            k, v = [x.strip() for x in s.split("=", 1)]
+            if k in ("map_min_x", "map_max_x", "map_min_y", "map_max_y"):
+                bounds[k] = float(v)
 
     res_files = set(os.listdir(os.path.join(ROOT, "Resource")))
     missing = [r for r in mod_res if f"{r}.brf" not in res_files]
@@ -57,6 +66,61 @@ def check_module_ini():
 
     if not cr_only and not missing and not dups:
         ok(f"module.ini clean LF, {len(mod_res)} load_mod_resource verified in Resource/, 0 duplicates")
+
+    unused_brfs = sorted(
+        f for f in res_files
+        if f.lower().endswith(".brf") and f[:-4] not in set(mod_res)
+    )
+    if unused_brfs:
+        err(f"Unused BRFs in Resource/: {unused_brfs}")
+    else:
+        ok(f"Resource/: 0 unused BRF files ({len(mod_res)}/18 loaded)")
+
+    return bounds
+
+
+def check_party_bounds(bounds):
+    PF_DISABLED = 0x100
+    min_x, max_x = bounds["map_min_x"], bounds["map_max_x"]
+    min_y, max_y = bounds["map_min_y"], bounds["map_max_y"]
+    lines = [
+        l.strip()
+        for l in open(os.path.join(ROOT, "parties.txt"), "r", encoding="latin1")
+        if l.strip()
+    ]
+    active_cnt = 0
+    oob = []
+    for line in lines[2:]:
+        parts = line.split()
+        if len(parts) >= 17 and parts[0] == "1":
+            flags = int(parts[5])
+            if flags & PF_DISABLED:
+                continue
+            active_cnt += 1
+            x, y = float(parts[15]), float(parts[16])
+            if not (min_x <= x <= max_x and min_y <= y <= max_y):
+                oob.append((parts[3], x, y))
+    if oob:
+        err(f"Active parties outside module.ini camera bounds: {oob}")
+    else:
+        ok(f"parties.txt: all {active_cnt} active parties within camera bounds X=[{min_x:.1f}, {max_x:.1f}] Y=[{min_y:.1f}, {max_y:.1f}]")
+
+
+def check_scenes():
+    scn_text = open(os.path.join(ROOT, "scenes.txt"), "r", encoding="latin1").read()
+    scn_ids = set(re.findall(r"^scn_(\S+)", scn_text, re.M))
+    sco_dir = os.path.join(ROOT, "SceneObj")
+    sco_files = sorted(f for f in os.listdir(sco_dir) if f.lower().endswith(".sco"))
+    orphans = []
+    for fn in sco_files:
+        base = fn[:-4]
+        sid = base[4:] if base.startswith("scn_") else base
+        if sid not in scn_ids:
+            orphans.append(fn)
+    if orphans:
+        err(f"Orphan .sco files in SceneObj/ not in scenes.txt: {orphans}")
+    else:
+        ok(f"SceneObj/: all {len(sco_files)} .sco files match scenes.txt (0 orphans)")
 
 
 def check_troops():
@@ -155,7 +219,7 @@ def check_script_blocks():
         ok("All script/trigger/dialog blocks balanced (0 unclosed try blocks)")
 
 
-def check_case_and_dds():
+def check_case_dds_and_audio():
     tex_dir = os.path.join(ROOT, "Textures")
     tex_files = set(os.listdir(tex_dir))
     tex_lower = {f.lower(): f for f in tex_files}
@@ -209,27 +273,55 @@ def check_case_and_dds():
     else:
         ok(f"Textures/: all {dds_cnt} DDS files valid and power-of-two")
 
-    # sounds.txt case check
-    snd_files = set(os.listdir(os.path.join(ROOT, "Sounds")))
+    # sounds.txt case & unused check
+    snd_files = {f for f in os.listdir(os.path.join(ROOT, "Sounds")) if f.lower().endswith((".ogg", ".wav", ".mp3"))}
     snd_lower = {f.lower(): f for f in snd_files}
     s_lines = open(os.path.join(ROOT, "sounds.txt"), "r", encoding="latin1").read().splitlines()
     n_sf = int(s_lines[1].strip())
+    used_sounds = set()
     snd_case_errs = []
     for line in s_lines[2:2 + n_sf]:
         fn = line.strip().split()[0]
+        used_sounds.add(fn)
         if fn not in snd_files and fn.lower() in snd_lower:
             snd_case_errs.append((fn, snd_lower[fn.lower()]))
+    unused_sounds = sorted(snd_files - used_sounds)
     if snd_case_errs:
         err(f"sounds.txt case mismatches: {snd_case_errs}")
-    else:
-        ok(f"sounds.txt: 0 case mismatches against Sounds/")
+    if unused_sounds:
+        err(f"Unused audio in Sounds/: {unused_sounds}")
+    if not snd_case_errs and not unused_sounds:
+        ok(f"sounds.txt: 0 case mismatches, 0 unused files in Sounds/ ({len(snd_files)} used)")
+
+    # music.txt mtf_module_track & unused check
+    MTF_MODULE_TRACK = 0x10000000
+    mus_files = {f for f in os.listdir(os.path.join(ROOT, "Music")) if f.lower().endswith((".ogg", ".wav", ".mp3"))}
+    m_lines = [l.strip() for l in open(os.path.join(ROOT, "music.txt"), "r", encoding="latin1") if l.strip()]
+    used_music = set()
+    missing_mod_tracks = []
+    for line in m_lines[1:]:
+        parts = line.split()
+        fn = parts[0]
+        flags = int(parts[1])
+        used_music.add(fn)
+        if (flags & MTF_MODULE_TRACK) and fn not in mus_files:
+            missing_mod_tracks.append(fn)
+    unused_music = sorted(mus_files - used_music)
+    if missing_mod_tracks:
+        err(f"music.txt mtf_module_track missing in Music/: {missing_mod_tracks}")
+    if unused_music:
+        err(f"Unused audio in Music/: {unused_music}")
+    if not missing_mod_tracks and not unused_music:
+        ok(f"music.txt: all mtf_module_track files exist in Music/, 0 unused files ({len(mus_files)} tracks)")
 
 
 if __name__ == "__main__":
-    check_module_ini()
+    bounds = check_module_ini()
+    check_party_bounds(bounds)
+    check_scenes()
     check_troops()
     check_script_blocks()
-    check_case_and_dds()
+    check_case_dds_and_audio()
     if ERRORS:
         print(f"\nValidation FAILED with {len(ERRORS)} error(s).")
         sys.exit(1)
