@@ -402,4 +402,6 @@ meshes = [
   ('banners_default_c', 0, 'banners_default_c', 0, 0, 0, -90, 0, 0, 1, 1, 1),
   ('banners_default_d', 0, 'banners_default_d', 0, 0, 0, -90, 0, 0, 1, 1, 1),
   ('banners_default_e', 0, 'banners_default_e', 0, 0, 0, -90, 0, 0, 1, 1, 1),
+  ('main_menu_background', 0, 'main_menu_nord', 0, 0, 0, 0, 0, 0, 1, 1, 1),
+  ('loading_background', 0, 'load_screen_2', 0, 0, 0, 0, 0, 0, 1, 1, 1),
 ]
