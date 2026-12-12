@@ -1,33 +1,33 @@
 # GangsOfSinCity — Decompiled Module System (Python 3 / Warband 1.174)
 
-本目录包含从 `GangsOfSinCity` 已编译 `.txt` 文件完整无损反编译得到的 **Mount & Blade: Warband 1.174 Module System**（Python 3 兼容），可直接修改并重新编译，用于后续迭代与二次开发。
+This directory contains a lossless, buildable **Mount & Blade: Warband 1.174 Module System** (Python 3) decompiled from the compiled `.txt` files of *GangsOfSinCity*, ready for iteration and further development.
 
-## 目录结构
+## Layout
 
-- `module_*.py`（25 个核心模块 + `module_info.py` / `module_constants.py` / `module_variables.py` / `module_info_pages.py` / `module_postfx.py`）：
-  - 保留原始全局变量名（`variables.txt` 中 499 个变量已写入 `module_variables.py` 的 `reserved_variables`，保证存档变量索引兼容）
-  - 保留原始快速字符串（`"@..."`）、对话状态名、所有实体符号 ID（`trp_*`、`itm_*`、`fac_*`、`scn_*`、`script_*`、`mnu_*`、`p_*`、`pt_*`、`qst_*` 等）及 `try_begin`/`else_try`/`try_end` 自动缩进
-- `header_*.py` & `process_*.py`：Python 3 兼容的战团 1.174 标准头文件与编译器
-- `ID_*.py`：各模块编译生成的符号索引表
-- `build_module.sh`：Linux / macOS 一键构建脚本
+- `module_*.py` (25 core modules plus `module_info.py`, `module_constants.py`, `module_variables.py`, `module_info_pages.py`, and `module_postfx.py`):
+  - Preserves all 499 original global variable names and ordering in `module_variables.py` (`reserved_variables`) for save-game compatibility.
+  - Restores all 545 quick strings (`"@..."`), 888 dialog states, symbolic entity IDs (`trp_*`, `itm_*`, `fac_*`, `scn_*`, `script_*`, `mnu_*`, `p_*`, `pt_*`, `qst_*`, etc.), and auto-indented `try_begin`/`else_try`/`try_end` blocks.
+- `header_*.py` & `process_*.py`: Python 3–compatible Warband 1.174 standard headers and compiler scripts.
+- `ID_*.py`: Generated symbol index tables for each module.
+- `build_module.sh`: POSIX shell build script for Linux and macOS.
 
-## 编译方法
+## Building
 
 ```bash
-# 直接编译输出到仓库根目录（覆盖 Mod 根目录下的 *.txt）
+# Build directly into the mod root directory (updates *.txt in ../)
 ./module_system/build_module.sh
 
-# 或输出到独立测试目录（不改动当前仓库 *.txt）
+# Or build into an isolated test directory without modifying tracked *.txt files
 MB_EXPORT_DIR=/tmp/gosc_build/ ./module_system/build_module.sh
 ```
 
-编译完成后，可运行根目录校验脚本进行全量静态检查：
+After building, run the static validator from the repository root:
 
 ```bash
 python3 tools/validate_mod.py
 ```
 
-## 说明
+## Notes
 
-- 原 Mod 基于 M&B 1.011 编译（`itemsfile v2`、`troopsfile v1`、`soundsfile v2`、`dialogsfile v1`）；使用本目录重新编译后，这 4 个文件会自动升级输出为标准战团 1.174 格式（`v3`/`v2`/`v3`/`v2`），其余 22 个 `.txt` 与原文件逐 token 100% 一致。
-- `module_dialogs.py` 中保留了原版 Mod 遗留的 3 个悬空目标状态（`member_wilderness_talk`、`member_inn_talk`、`sell_prisoner_outlaws_finished`），编译时仅提示 `Output token not found`，后续可在二次开发中按需补齐或重定向至 `close_window`。
+- The original mod was compiled with M&B 1.011 (`itemsfile v2`, `troopsfile v1`, `soundsfile v2`, `dialogsfile v1`). Rebuilding from this directory automatically upgrades those 4 files to standard Warband 1.174 formats (`v3`/`v2`/`v3`/`v2`), while all other 22 `.txt` files match the originals token-for-token.
+- Three legacy dangling dialog output states in `module_dialogs.py` (`member_wilderness_talk`, `member_inn_talk`, and `sell_prisoner_outlaws_finished`) have been redirected to `close_window` so `build_module.sh` completes with zero errors.
