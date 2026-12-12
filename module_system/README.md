@@ -30,4 +30,4 @@ python3 tools/validate_mod.py
 ## 说明
 
 - 原 Mod 基于 M&B 1.011 编译（`itemsfile v2`、`troopsfile v1`、`soundsfile v2`、`dialogsfile v1`）；使用本目录重新编译后，这 4 个文件会自动升级输出为标准战团 1.174 格式（`v3`/`v2`/`v3`/`v2`），其余 22 个 `.txt` 与原文件逐 token 100% 一致。
-- `module_dialogs.py` 中保留了原版 Mod 遗留的 3 个悬空目标状态（`member_wilderness_talk`、`member_inn_talk`、`sell_prisoner_outlaws_finished`），编译时仅提示 `Output token not found`，后续可在二次开发中按需补齐或重定向至 `close_window`。
+- `module_dialogs.py` 中原版遗留的 3 个悬空目标状态（`member_wilderness_talk`、`member_inn_talk`、`sell_prisoner_outlaws_finished`）已全部重定向至 `close_window`，`build_module.sh` 可做到 0 ERROR 编译通过。

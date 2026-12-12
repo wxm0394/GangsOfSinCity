@@ -321,12 +321,12 @@ dialogs = [
       (troop_slot_eq, '$g_talk_troop', 2, 3),
       (neg|main_party_has_troop, '$g_talk_troop'),
       (eq, '$talk_context', 2),
-    ], 'Do you want me to rejoin you?', 'member_wilderness_talk', []],
+    ], 'Do you want me to rejoin you?', 'close_window', []],
 
   [anyone, 'start', [
       (neg|main_party_has_troop, '$g_talk_troop'),
       (eq, '$g_encountered_party', 'p_four_ways_inn'),
-    ], 'Do you want me to rejoin you?', 'member_inn_talk', []],
+    ], 'Do you want me to rejoin you?', 'close_window', []],
 
   [trp_kidnapped_girl, 'member_chat', [], 'Are we home yet?', 'kidnapped_girl_chat_1', []],
 
@@ -9011,7 +9011,7 @@ dialogs = [
       (remove_member_from_party, 'trp_brigand'),
     ]],
 
-  [anyone, 'sell_prisoner_outlaws', [], "I suppose that'll be all, then.", 'sell_prisoner_outlaws_finished', []],
+  [anyone, 'sell_prisoner_outlaws', [], "I suppose that'll be all, then.", 'close_window', []],
 
   [anyone|plyr, 'prisoner_chat', [], 'Do not try running away. I will be watching you even if you go for a pish.', 'prisoner_chat_2', []],
 
