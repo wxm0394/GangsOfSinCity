@@ -1,5 +1,5 @@
 scenesfile version 1
- 417
+ 420
 scn_random_scene random_scene 1280 none none 0.000000 0.000000 240.000000 240.000000 -0.500000 0x000000043000050000044d130000066b000057aa000049fd 
   0 
   0 
@@ -1668,3 +1668,15 @@ scn_field_5 field_5 256 none none 0.000000 0.000000 100.000000 100.000000 -100.0
   0 
   0 
  outer_terrain_steppe 
+scn_town_19_castle town_19_castle 1 interior_castle_y bo_interior_castle_y -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+  1  100000 
+  0 
+ 0 
+scn_town_19_arena town_19_arena 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x0000000430000500400816080000000100000eb200000001 
+  0 
+  0 
+ outer_terrain_plain 
+scn_town_19_prison town_19_prison 1 interior_prison_a bo_interior_prison_a -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+  1  100000 
+  0 
+ 0 

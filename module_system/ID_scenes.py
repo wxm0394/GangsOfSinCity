@@ -415,3 +415,6 @@ scn_field_2 = 413
 scn_field_3 = 414
 scn_field_4 = 415
 scn_field_5 = 416
+scn_town_19_castle = 417
+scn_town_19_arena = 418
+scn_town_19_prison = 419
