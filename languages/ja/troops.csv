@@ -1,0 +1,1250 @@
+trp_player|プレーヤー
+trp_player_pl|プレーヤー
+trp_temp_troop|臨時部隊
+trp_temp_troop_pl|臨時部隊
+trp_game|ゲーム
+trp_game_pl|ゲーム
+trp_unarmed_troop|非武装部隊
+trp_unarmed_troop_pl|非武装の軍隊
+trp_random_town_sequence|ランダムタウンシーケンス
+trp_random_town_sequence_pl|ランダムタウンシーケンス
+trp_tournament_participants|トーナメント参加者
+trp_tournament_participants_pl|トーナメント参加者
+trp_tutorial_maceman|メイスマン
+trp_tutorial_maceman_pl|メイスマン
+trp_tutorial_archer|アーチャー
+trp_tutorial_archer_pl|アーチャー
+trp_tutorial_swordsman|剣士
+trp_tutorial_swordsman_pl|剣士
+trp_novice_fighter|ビッグジェシー
+trp_novice_fighter_pl|ビッグジェシーズ
+trp_regular_fighter|ファットプーフ
+trp_regular_fighter_pl|ファットプーフ
+trp_veteran_fighter|グッドラッド
+trp_veteran_fighter_pl|グッドラッズ
+trp_champion_fighter|ハード野郎
+trp_champion_fighter_pl|ハードバスターズ
+trp_arena_training_fighter_1|初心者ファイター
+trp_arena_training_fighter_1_pl|初心者ファイターズ
+trp_arena_training_fighter_2|初心者ファイター
+trp_arena_training_fighter_2_pl|初心者ファイターズ
+trp_arena_training_fighter_3|レギュラーファイター
+trp_arena_training_fighter_3_pl|レギュラーファイター
+trp_arena_training_fighter_4|レギュラーファイター
+trp_arena_training_fighter_4_pl|レギュラーファイター
+trp_arena_training_fighter_5|レギュラーファイター
+trp_arena_training_fighter_5_pl|レギュラーファイター
+trp_arena_training_fighter_6|ベテランファイター
+trp_arena_training_fighter_6_pl|ベテランファイターズ
+trp_arena_training_fighter_7|ベテランファイター
+trp_arena_training_fighter_7_pl|ベテランファイターズ
+trp_arena_training_fighter_8|ベテランファイター
+trp_arena_training_fighter_8_pl|ベテランファイターズ
+trp_arena_training_fighter_9|チャンピオンファイター
+trp_arena_training_fighter_9_pl|チャンピオンファイターズ
+trp_arena_training_fighter_10|チャンピオンファイター
+trp_arena_training_fighter_10_pl|チャンピオンファイターズ
+trp_cattle|バード
+trp_cattle_pl|バーズ
+trp_farmer|大阪ローカル
+trp_farmer_pl|大阪人
+trp_townsman|サラリーマン
+trp_townsman_pl|サラリーマン
+trp_watchman|警備員
+trp_watchman_pl|警備員
+trp_caravan_guard|護衛警備員
+trp_caravan_guard_pl|護衛警備員
+trp_mercenary_swordsman|フリーランスの喧嘩師
+trp_mercenary_swordsman_pl|フリーランスの喧嘩屋
+trp_hired_blade|雇われたボディーガード
+trp_hired_blade_pl|雇われたボディーガード
+trp_mercenary_crossbowman|雇われた銃
+trp_mercenary_crossbowman_pl|雇われた銃
+trp_mercenary_horseman|ストリートフィクサー
+trp_mercenary_horseman_pl|ストリートフィクサー
+trp_mercenary_cavalry|ベテラン傭兵
+trp_mercenary_cavalry_pl|ベテラン傭兵団
+trp_mercenaries_end|傭兵は終わる
+trp_mercenaries_end_pl|傭兵は終わる
+trp_swadian_recruit|交番巡査
+trp_swadian_recruit_pl|交番巡査
+trp_swadian_militia|地域課巡査
+trp_swadian_militia_pl|地域課巡査
+trp_swadian_footman|巡査部長
+trp_swadian_footman_pl|巡査部長
+trp_swadian_infantry|大阪府警警官
+trp_swadian_infantry_pl|大阪府警警官
+trp_swadian_sergeant|警部補
+trp_swadian_sergeant_pl|警部補
+trp_swadian_skirmisher|交通機動隊員
+trp_swadian_skirmisher_pl|交通機動隊員
+trp_swadian_crossbowman|銃器対策部隊員
+trp_swadian_crossbowman_pl|銃器対策部隊員
+trp_swadian_sharpshooter|大阪府警機動隊
+trp_swadian_sharpshooter_pl|大阪府警機動隊
+trp_swadian_man_at_arms|高速道路交通警察隊
+trp_swadian_man_at_arms_pl|高速道路交通警察隊
+trp_swadian_knight|SAT狙撃手
+trp_swadian_knight_pl|SAT狙撃手
+trp_swadian_messenger|警察の宅配便
+trp_swadian_messenger_pl|警察の宅配便
+trp_swadian_deserter|ローグ・コップ
+trp_swadian_deserter_pl|ならず者警官
+trp_swadian_prison_guard|留置官
+trp_swadian_prison_guard_pl|拘置官
+trp_swadian_castle_guard|署員
+trp_swadian_castle_guard_pl|署員
+trp_vaegir_recruit|チンピラ
+trp_vaegir_recruit_pl|チンピラ
+trp_vaegir_footman|浪速会部屋住み
+trp_vaegir_footman_pl|浪速会部屋住み
+trp_vaegir_skirmisher|瓶投げ構成員
+trp_vaegir_skirmisher_pl|瓶投げ構成員
+trp_vaegir_archer|一升瓶投げ構成員
+trp_vaegir_archer_pl|一升瓶投げ構成員
+trp_vaegir_marksman|浪速会銃手
+trp_vaegir_marksman_pl|浪速会銃手
+trp_vaegir_veteran|浪速会喧嘩屋
+trp_vaegir_veteran_pl|浪速会喧嘩屋
+trp_vaegir_infantry|浪速会構成員
+trp_vaegir_infantry_pl|浪速会構成員
+trp_vaegir_guard|浪速会剣客
+trp_vaegir_guard_pl|浪速会剣客
+trp_vaegir_horseman|浪速会ヒットマン
+trp_vaegir_horseman_pl|浪速会ヒットマン
+trp_vaegir_knight|浪速会若頭
+trp_vaegir_knight_pl|浪速会若頭
+trp_vaegir_messenger|シンジケートランナー
+trp_vaegir_messenger_pl|シンジケートランナー
+trp_vaegir_deserter|追放されたヤクザ
+trp_vaegir_deserter_pl|追放されたヤクザ
+trp_vaegir_prison_guard|シンジケートの看守
+trp_vaegir_prison_guard_pl|シンジケートの看守
+trp_vaegir_castle_guard|なにわ会用心棒
+trp_vaegir_castle_guard_pl|なにわ会ボディーガード
+trp_khergit_tribesman|新世界組見習い
+trp_khergit_tribesman_pl|新世界組見習い
+trp_khergit_skirmisher|新世界組斥候
+trp_khergit_skirmisher_pl|新世界組斥候
+trp_khergit_horseman|新世界組機動員
+trp_khergit_horseman_pl|新世界組機動員
+trp_khergit_horse_archer|新世界組銃手
+trp_khergit_horse_archer_pl|新世界組銃手
+trp_khergit_veteran_horse_archer|新世界組熟練銃手
+trp_khergit_veteran_horse_archer_pl|新世界組熟練銃手
+trp_khergit_lancer|新世界組精鋭構成員
+trp_khergit_lancer_pl|新世界組精鋭構成員
+trp_khergit_messenger|新世界組ランナー
+trp_khergit_messenger_pl|新世界組ランナーズ
+trp_khergit_deserter|新世界組脱走兵
+trp_khergit_deserter_pl|新世界組脱走兵
+trp_khergit_prison_guard|新世界組看守
+trp_khergit_prison_guard_pl|新世界組看守
+trp_khergit_castle_guard|新世界組警備隊
+trp_khergit_castle_guard_pl|新世界組警備隊
+trp_nord_recruit|港湾見習い
+trp_nord_recruit_pl|港湾見習い
+trp_nord_footman|湾岸クルー
+trp_nord_footman_pl|湾岸クルー
+trp_nord_trained_footman|暴走族パンク
+trp_nord_trained_footman_pl|暴走族パンク
+trp_nord_warrior|暴走族喧嘩屋
+trp_nord_warrior_pl|暴走族喧嘩屋
+trp_nord_veteran|暴走族特攻隊員
+trp_nord_veteran_pl|暴走族特攻隊員
+trp_nord_champion|暴走族特攻隊長
+trp_nord_champion_pl|暴走族特攻隊長
+trp_nord_huntsman|港湾投石手
+trp_nord_huntsman_pl|港湾投石手
+trp_nord_archer|湾岸投擲手
+trp_nord_archer_pl|湾岸投擲手
+trp_nord_veteran_archer|暴走族狙撃手
+trp_nord_veteran_archer_pl|暴走族狙撃手
+trp_nord_messenger|暴走族ランナー
+trp_nord_messenger_pl|暴走族ランナーズ
+trp_nord_deserter|ストレイ・バイカー
+trp_nord_deserter_pl|ストレイ・バイカーズ
+trp_nord_prison_guard|造船所の警備員
+trp_nord_prison_guard_pl|造船所の警備員
+trp_nord_castle_guard|湾の監視員
+trp_nord_castle_guard_pl|ベイ・ウォッチメン
+trp_rhodok_tribesman|市役所警備員
+trp_rhodok_tribesman_pl|市役所警備員
+trp_rhodok_spearman|市政警備隊員
+trp_rhodok_spearman_pl|市政警備隊員
+trp_rhodok_trained_spearman|民間警備員
+trp_rhodok_trained_spearman_pl|民間警備員
+trp_rhodok_veteran_spearman|上級警備員
+trp_rhodok_veteran_spearman_pl|上級警備員
+trp_rhodok_sergeant|黒服フィクサー
+trp_rhodok_sergeant_pl|黒服フィクサー
+trp_rhodok_crossbowman|市政狙撃警備員
+trp_rhodok_crossbowman_pl|市政狙撃警備員
+trp_rhodok_trained_crossbowman|民間武装警備員
+trp_rhodok_trained_crossbowman_pl|民間武装警備員
+trp_rhodok_veteran_crossbowman|精鋭武装警備員
+trp_rhodok_veteran_crossbowman_pl|精鋭武装警備員
+trp_rhodok_sharpshooter|要人警護狙撃手
+trp_rhodok_sharpshooter_pl|要人警護狙撃手
+trp_rhodok_messenger|市役所の宅配便
+trp_rhodok_messenger_pl|市役所の宅配業者
+trp_rhodok_deserter|ローグガード
+trp_rhodok_deserter_pl|ローグガード
+trp_rhodok_prison_guard|市の看守
+trp_rhodok_prison_guard_pl|市の看守
+trp_rhodok_castle_guard|市庁舎警備員
+trp_rhodok_castle_guard_pl|市庁舎の警備員
+trp_looter|ストリートパンク
+trp_looter_pl|ストリートパンク
+trp_bandit|ごろつき
+trp_bandit_pl|ごろつき
+trp_brigand|不良
+trp_brigand_pl|不良
+trp_mountain_bandit|半グレ
+trp_mountain_bandit_pl|半グレ
+trp_forest_bandit|チンピラ
+trp_forest_bandit_pl|チンピラ
+trp_sea_raider|港湾密輸員
+trp_sea_raider_pl|港湾密輸員
+trp_steppe_bandit|はぐれ暴走族
+trp_steppe_bandit_pl|はぐれ暴走族
+trp_black_khergit_horseman|黒のカーギットの騎士
+trp_black_khergit_horseman_pl|黒のカーギット騎士団
+trp_manhunter|自警団
+trp_manhunter_pl|自警団
+trp_slave_driver|借金取り
+trp_slave_driver_pl|借金取り立て者
+trp_slave_hunter|バウンティハンター
+trp_slave_hunter_pl|賞金稼ぎ
+trp_slave_crusher|シンジケート執行者
+trp_slave_crusher_pl|シンジケート執行者
+trp_slaver_chief|UKIP候補者
+trp_slaver_chief_pl|UKIP候補者
+trp_follower_woman|バード
+trp_follower_woman_pl|バーズ
+trp_hunter_woman|フェミニスト
+trp_hunter_woman_pl|フェミニスト
+trp_fighter_woman|ポストフェミニスト
+trp_fighter_woman_pl|ポストフェミニスト
+trp_sword_sister|ホステス用心棒
+trp_sword_sister_pl|ホステス用心棒
+trp_refugee|難民
+trp_refugee_pl|難民
+trp_peasant_woman|地元の女性
+trp_peasant_woman_pl|地元の女性たち
+trp_caravan_master|護送船団
+trp_caravan_master_pl|護送船団
+trp_kidnapped_girl|誘拐された少女
+trp_kidnapped_girl_pl|誘拐された少女たち
+trp_town_walker_1|ギーザー
+trp_town_walker_1_pl|オタク
+trp_town_walker_2|ウーマン
+trp_town_walker_2_pl|ウミン
+trp_village_walker_1|ローカル
+trp_village_walker_1_pl|地元の人
+trp_village_walker_2|地元のウンミン
+trp_village_walker_2_pl|地元のウンミン
+trp_spy_walker_1|町民
+trp_spy_walker_1_pl|町民
+trp_spy_walker_2|町民
+trp_spy_walker_2_pl|町の女性たち
+trp_tournament_master|トーナメントマスター
+trp_tournament_master_pl|トーナメントマスター
+trp_trainer|トレーナー
+trp_trainer_pl|トレーナー
+trp_constable_hareck|ハレック巡査
+trp_constable_hareck_pl|ハレック巡査
+trp_ramun_the_slave_trader|奴隷商人ラムン
+trp_ramun_the_slave_trader_pl|奴隷商人ラムン
+trp_guide|クイックジミー
+trp_guide_pl|クイックジミー
+trp_xerina|ゼリナ
+trp_xerina_pl|ゼリナ
+trp_dranton|ジギーおがくず
+trp_dranton_pl|カルトリーダー
+trp_kradus|クラダス
+trp_kradus_pl|クラダス
+trp_tutorial_trainer|訓練場マスター
+trp_tutorial_trainer_pl|訓練場マスター
+trp_galeas|ガレアス
+trp_galeas_pl|ガレアス
+trp_farmer_from_bandit_village|農民
+trp_farmer_from_bandit_village_pl|農民
+trp_trainer_1|ケニー
+trp_trainer_1_pl|ケニー
+trp_trainer_2|トレーナー
+trp_trainer_2_pl|トレーナー
+trp_trainer_3|トレーナー
+trp_trainer_3_pl|トレーナー
+trp_trainer_4|トレーナー
+trp_trainer_4_pl|トレーナー
+trp_trainer_5|トレーナー
+trp_trainer_5_pl|トレーナー
+trp_ransom_broker_1|アンダーワールドフィクサー
+trp_ransom_broker_1_pl|アンダーワールドフィクサー
+trp_ransom_broker_2|アンダーワールドフィクサー
+trp_ransom_broker_2_pl|アンダーワールドフィクサー
+trp_ransom_broker_3|アンダーワールドフィクサー
+trp_ransom_broker_3_pl|アンダーワールドフィクサー
+trp_ransom_broker_4|アンダーワールドフィクサー
+trp_ransom_broker_4_pl|アンダーワールドフィクサー
+trp_ransom_broker_5|アンダーワールドフィクサー
+trp_ransom_broker_5_pl|アンダーワールドフィクサー
+trp_ransom_broker_6|アンダーワールドフィクサー
+trp_ransom_broker_6_pl|アンダーワールドフィクサー
+trp_ransom_broker_7|アンダーワールドフィクサー
+trp_ransom_broker_7_pl|アンダーワールドフィクサー
+trp_ransom_broker_8|アンダーワールドフィクサー
+trp_ransom_broker_8_pl|アンダーワールドフィクサー
+trp_ransom_broker_9|アンダーワールドフィクサー
+trp_ransom_broker_9_pl|アンダーワールドフィクサー
+trp_ransom_broker_10|アンダーワールドフィクサー
+trp_ransom_broker_10_pl|アンダーワールドフィクサー
+trp_tavern_traveler_1|居酒屋常連
+trp_tavern_traveler_1_pl|居酒屋常連
+trp_tavern_traveler_2|居酒屋常連
+trp_tavern_traveler_2_pl|居酒屋常連
+trp_tavern_traveler_3|居酒屋常連
+trp_tavern_traveler_3_pl|居酒屋常連
+trp_tavern_traveler_4|居酒屋常連
+trp_tavern_traveler_4_pl|居酒屋常連
+trp_tavern_traveler_5|居酒屋常連
+trp_tavern_traveler_5_pl|居酒屋常連
+trp_tavern_traveler_6|居酒屋常連
+trp_tavern_traveler_6_pl|居酒屋常連
+trp_tavern_traveler_7|居酒屋常連
+trp_tavern_traveler_7_pl|居酒屋常連
+trp_tavern_traveler_8|居酒屋常連
+trp_tavern_traveler_8_pl|居酒屋常連
+trp_tavern_traveler_9|居酒屋常連
+trp_tavern_traveler_9_pl|居酒屋常連
+trp_tavern_traveler_10|居酒屋常連
+trp_tavern_traveler_10_pl|居酒屋常連
+trp_tavern_bookseller_1|書籍商人
+trp_tavern_bookseller_1_pl|書籍商人
+trp_tavern_bookseller_2|書籍商人
+trp_tavern_bookseller_2_pl|書籍商人
+trp_tavern_minstrel_1|吟遊詩人
+trp_tavern_minstrel_1_pl|吟遊詩人
+trp_npc1|健二
+trp_npc1_pl|健二
+trp_npc2|武
+trp_npc2_pl|武
+trp_npc3|由美
+trp_npc3_pl|由美
+trp_npc4|大樹
+trp_npc4_pl|大樹
+trp_npc5|遥
+trp_npc5_pl|遥
+trp_npc6|真司
+trp_npc6_pl|真司
+trp_npc7|勝
+trp_npc7_pl|勝
+trp_npc8|蓮
+trp_npc8_pl|蓮
+trp_npc9|誠
+trp_npc9_pl|誠
+trp_npc10|太郎
+trp_npc10_pl|太郎
+trp_npc11|明
+trp_npc11_pl|明
+trp_npc12|里奈
+trp_npc12_pl|里奈
+trp_npc13|祐介
+trp_npc13_pl|祐介
+trp_npc14|健太
+trp_npc14_pl|健太
+trp_npc15|直子
+trp_npc15_pl|直子
+trp_npc16|翔
+trp_npc16_pl|翔
+trp_kingdom_heroes_including_player_begin|kingdom heroes including player begin
+trp_kingdom_heroes_including_player_begin_pl|kingdom heroes including player begin
+trp_kingdom_1_lord|佐藤警視総監
+trp_kingdom_1_lord_pl|佐藤警視総監
+trp_kingdom_2_lord|黒田組長
+trp_kingdom_2_lord_pl|黒田組長
+trp_kingdom_3_lord|西村親分
+trp_kingdom_3_lord_pl|西村親分
+trp_kingdom_4_lord|高橋総長
+trp_kingdom_4_lord_pl|高橋総長
+trp_kingdom_5_lord|藤本市長
+trp_kingdom_5_lord_pl|藤本市長
+trp_knight_1_1|中村警部
+trp_knight_1_1_pl|knight 1 1
+trp_knight_1_2|田中警部
+trp_knight_1_2_pl|knight 1 2
+trp_knight_1_3|山本警部
+trp_knight_1_3_pl|knight 1 3
+trp_knight_1_4|伊藤警部
+trp_knight_1_4_pl|knight 1 4
+trp_knight_1_5|鈴木警部
+trp_knight_1_5_pl|knight 1 5
+trp_knight_1_6|吉田警部
+trp_knight_1_6_pl|knight 1 6
+trp_knight_1_7|山田警部
+trp_knight_1_7_pl|knight 1 7
+trp_knight_1_8|佐々木警部
+trp_knight_1_8_pl|knight 1 8
+trp_knight_1_9|山口警部
+trp_knight_1_9_pl|knight 1 9
+trp_knight_1_10|松本警部
+trp_knight_1_10_pl|knight 1 10
+trp_knight_1_11|井上教育長
+trp_knight_1_11_pl|knight 1 11
+trp_knight_1_12|木村警部
+trp_knight_1_12_pl|knight 1 12
+trp_knight_1_13|林教育長
+trp_knight_1_13_pl|knight 1 13
+trp_knight_1_14|清水警部
+trp_knight_1_14_pl|knight 1 14
+trp_knight_1_15|山崎警部
+trp_knight_1_15_pl|knight 1 15
+trp_knight_1_16|森警部
+trp_knight_1_16_pl|knight 1 16
+trp_knight_1_17|阿部警部
+trp_knight_1_17_pl|knight 1 17
+trp_knight_1_18|池田警部
+trp_knight_1_18_pl|knight 1 18
+trp_knight_1_19|橋本教育長
+trp_knight_1_19_pl|knight 1 19
+trp_knight_1_20|石川教育長
+trp_knight_1_20_pl|knight 1 20
+trp_knight_2_1|松田五郎
+trp_knight_2_1_pl|knight 2 1
+trp_knight_2_2|坂本一樹
+trp_knight_2_2_pl|knight 2 2
+trp_knight_2_3|岡田哲生
+trp_knight_2_3_pl|knight 2 3
+trp_knight_2_4|村上英夫
+trp_knight_2_4_pl|knight 2 4
+trp_knight_2_5|長谷川次郎
+trp_knight_2_5_pl|knight 2 5
+trp_knight_2_6|近藤昇
+trp_knight_2_6_pl|knight 2 6
+trp_knight_2_7|遠藤誠二
+trp_knight_2_7_pl|knight 2 7
+trp_knight_2_8|青木勇
+trp_knight_2_8_pl|knight 2 8
+trp_knight_2_9|藤田和生
+trp_knight_2_9_pl|knight 2 9
+trp_knight_2_10|後藤茂
+trp_knight_2_10_pl|knight 2 10
+trp_knight_2_11|前田正夫
+trp_knight_2_11_pl|knight 2 11
+trp_knight_2_12|小川善郎
+trp_knight_2_12_pl|knight 2 12
+trp_knight_2_13|西田正
+trp_knight_2_13_pl|knight 2 13
+trp_knight_2_14|太田仁
+trp_knight_2_14_pl|knight 2 14
+trp_knight_2_15|岡本治
+trp_knight_2_15_pl|knight 2 15
+trp_knight_2_16|原田晋
+trp_knight_2_16_pl|knight 2 16
+trp_knight_2_17|中川実
+trp_knight_2_17_pl|knight 2 17
+trp_knight_2_18|小野清志
+trp_knight_2_18_pl|knight 2 18
+trp_knight_2_19|田村俊夫
+trp_knight_2_19_pl|knight 2 19
+trp_knight_2_20|竹内英二
+trp_knight_2_20_pl|knight 2 20
+trp_knight_3_1|金子良平
+trp_knight_3_1_pl|knight 3 1
+trp_knight_3_2|和田大介
+trp_knight_3_2_pl|knight 3 2
+trp_knight_3_3|中島俊平
+trp_knight_3_3_pl|knight 3 3
+trp_knight_3_4|石井智明
+trp_knight_3_4_pl|knight 3 4
+trp_knight_3_5|上田航平
+trp_knight_3_5_pl|knight 3 5
+trp_knight_3_6|森田雄太
+trp_knight_3_6_pl|knight 3 6
+trp_knight_3_7|小島勇人
+trp_knight_3_7_pl|knight 3 7
+trp_knight_3_8|宮崎聡
+trp_knight_3_8_pl|knight 3 8
+trp_knight_3_9|柴田耕司
+trp_knight_3_9_pl|knight 3 9
+trp_knight_3_10|酒井直人
+trp_knight_3_10_pl|knight 3 10
+trp_knight_3_11|工藤拓也
+trp_knight_3_11_pl|knight 3 11
+trp_knight_3_12|横山裕二
+trp_knight_3_12_pl|knight 3 12
+trp_knight_3_13|宮本和也
+trp_knight_3_13_pl|knight 3 13
+trp_knight_3_14|内田博
+trp_knight_3_14_pl|knight 3 14
+trp_knight_3_15|高木文雄
+trp_knight_3_15_pl|knight 3 15
+trp_knight_3_16|安藤満
+trp_knight_3_16_pl|knight 3 16
+trp_knight_3_17|田辺翔太
+trp_knight_3_17_pl|knight 3 17
+trp_knight_3_18|大野圭介
+trp_knight_3_18_pl|knight 3 18
+trp_knight_3_19|杉山将司
+trp_knight_3_19_pl|knight 3 19
+trp_knight_3_20|平野徹
+trp_knight_3_20_pl|knight 3 20
+trp_knight_4_1|川口文太
+trp_knight_4_1_pl|knight 4 1
+trp_knight_4_2|荒井哲郎
+trp_knight_4_2_pl|knight 4 2
+trp_knight_4_3|小山源太
+trp_knight_4_3_pl|knight 4 3
+trp_knight_4_4|杉本力雄
+trp_knight_4_4_pl|knight 4 4
+trp_knight_4_5|千葉勝男
+trp_knight_4_5_pl|knight 4 5
+trp_knight_4_6|久保慎吾
+trp_knight_4_6_pl|knight 4 6
+trp_knight_4_7|松井達夫
+trp_knight_4_7_pl|knight 4 7
+trp_knight_4_8|岩崎淳也
+trp_knight_4_8_pl|knight 4 8
+trp_knight_4_9|桜井一真
+trp_knight_4_9_pl|knight 4 9
+trp_knight_4_10|木下春人
+trp_knight_4_10_pl|knight 4 10
+trp_knight_4_11|野口雄人
+trp_knight_4_11_pl|knight 4 11
+trp_knight_4_12|松尾空
+trp_knight_4_12_pl|knight 4 12
+trp_knight_4_13|菊池蓮司
+trp_knight_4_13_pl|knight 4 13
+trp_knight_4_14|佐野海人
+trp_knight_4_14_pl|knight 4 14
+trp_knight_4_15|野村太一
+trp_knight_4_15_pl|knight 4 15
+trp_knight_4_16|渡辺雄馬
+trp_knight_4_16_pl|knight 4 16
+trp_knight_4_17|福田淳
+trp_knight_4_17_pl|knight 4 17
+trp_knight_4_18|大塚健吾
+trp_knight_4_18_pl|knight 4 18
+trp_knight_4_19|平田良太
+trp_knight_4_19_pl|knight 4 19
+trp_knight_4_20|丸山翼
+trp_knight_4_20_pl|knight 4 20
+trp_knight_5_1|森川監督
+trp_knight_5_1_pl|knight 5 1
+trp_knight_5_2|武田取締役
+trp_knight_5_2_pl|knight 5 2
+trp_knight_5_3|上野監督
+trp_knight_5_3_pl|knight 5 3
+trp_knight_5_4|菅原監督
+trp_knight_5_4_pl|knight 5 4
+trp_knight_5_5|川村監督
+trp_knight_5_5_pl|knight 5 5
+trp_knight_5_6|増田議員
+trp_knight_5_6_pl|knight 5 6
+trp_knight_5_7|小山議員
+trp_knight_5_7_pl|knight 5 7
+trp_knight_5_8|大城議員
+trp_knight_5_8_pl|knight 5 8
+trp_knight_5_9|堀議員
+trp_knight_5_9_pl|knight 5 9
+trp_knight_5_10|河合議員
+trp_knight_5_10_pl|knight 5 10
+trp_knight_5_11|水野議員
+trp_knight_5_11_pl|knight 5 11
+trp_knight_5_12|吉川取締役
+trp_knight_5_12_pl|knight 5 12
+trp_knight_5_13|山内監督
+trp_knight_5_13_pl|knight 5 13
+trp_knight_5_14|西川監督
+trp_knight_5_14_pl|knight 5 14
+trp_knight_5_15|北村議員
+trp_knight_5_15_pl|knight 5 15
+trp_knight_5_16|浜田議員
+trp_knight_5_16_pl|knight 5 16
+trp_knight_5_17|今井議員
+trp_knight_5_17_pl|knight 5 17
+trp_knight_5_18|河野監督
+trp_knight_5_18_pl|knight 5 18
+trp_knight_5_19|松下監督
+trp_knight_5_19_pl|knight 5 19
+trp_knight_5_20|坂口監督
+trp_knight_5_20_pl|knight 5 20
+trp_kingdom_1_pretender|渡辺副総監
+trp_kingdom_1_pretender_pl|渡辺副総監
+trp_kingdom_2_pretender|谷口幸次郎
+trp_kingdom_2_pretender_pl|谷口幸次郎
+trp_kingdom_3_pretender|森本達也
+trp_kingdom_3_pretender_pl|森本達也
+trp_kingdom_4_pretender|山下龍二
+trp_kingdom_4_pretender_pl|山下龍二
+trp_kingdom_5_pretender|小林市議
+trp_kingdom_5_pretender_pl|小林市議
+trp_knight_1_1_wife|愛子
+trp_knight_1_1_wife_pl|knight 1 1 wife
+trp_knight_2_1_wife|玲子
+trp_knight_2_1_wife_pl|knight 2 1 wife
+trp_knight_3_1_wife|サトミ
+trp_knight_3_1_wife_pl|knight 3 1 wife
+trp_knight_4_1_wife|ミキ
+trp_knight_4_1_wife_pl|knight 4 1 wife
+trp_knight_5_1_wife|洋子
+trp_knight_5_1_wife_pl|knight 5 1 wife
+trp_knight_1_2_wife|ケイコ
+trp_knight_1_2_wife_pl|knight 1 2 wife
+trp_knight_2_2_wife|美智子
+trp_knight_2_2_wife_pl|knight 2 2 wife
+trp_knight_3_2_wife|和子
+trp_knight_3_2_wife_pl|knight 3 2 wife
+trp_knight_4_2_wife|絵里子
+trp_knight_4_2_wife_pl|knight 4 2 wife
+trp_knight_5_2_wife|典子
+trp_knight_5_2_wife_pl|knight 5 2 wife
+trp_knight_1_1_daughter|さくら
+trp_knight_1_1_daughter_pl|knight 1 1 daughter
+trp_knight_2_1_daughter|ミオ
+trp_knight_2_1_daughter_pl|knight 2 1 daughter
+trp_knight_3_1_daughter|ゆい
+trp_knight_3_1_daughter_pl|knight 3 1 daughter
+trp_knight_4_1_daughter|あおい
+trp_knight_4_1_daughter_pl|knight 4 1 daughter
+trp_knight_5_1_daughter|カナ
+trp_knight_5_1_daughter_pl|knight 5 1 daughter
+trp_knight_1_2_daughter|ハナ
+trp_knight_1_2_daughter_pl|knight 1 2 daughter
+trp_knight_2_2_daughter|あやか
+trp_knight_2_2_daughter_pl|knight 2 2 daughter
+trp_knight_3_2_daughter|ナナ
+trp_knight_3_2_daughter_pl|knight 3 2 daughter
+trp_knight_4_2_daughter|まい
+trp_knight_4_2_daughter_pl|knight 4 2 daughter
+trp_knight_5_2_daughter|サキ
+trp_knight_5_2_daughter_pl|knight 5 2 daughter
+trp_heroes_end|英雄の終わり
+trp_heroes_end_pl|英雄の終わり
+trp_town_1_seneschal|タウン 1 セネシャル
+trp_town_1_seneschal_pl|タウン 1 セネシャル
+trp_town_2_seneschal|タウン 2 セネシャル
+trp_town_2_seneschal_pl|タウン 2 セネシャル
+trp_town_3_seneschal|タウン 3 セネシャル
+trp_town_3_seneschal_pl|タウン 3 セネシャル
+trp_town_4_seneschal|タウン 4 セネシャル
+trp_town_4_seneschal_pl|タウン 4 セネシャル
+trp_town_5_seneschal|タウン 5 セネシャル
+trp_town_5_seneschal_pl|タウン 5 セネシャル
+trp_town_6_seneschal|タウン 6 セネシャル
+trp_town_6_seneschal_pl|タウン 6 セネシャル
+trp_town_7_seneschal|タウン 7 セネシャル
+trp_town_7_seneschal_pl|タウン 7 セネシャル
+trp_town_8_seneschal|タウン 8 セネシャル
+trp_town_8_seneschal_pl|タウン 8 セネシャル
+trp_town_9_seneschal|タウン 9 セネシャル
+trp_town_9_seneschal_pl|タウン 9 セネシャル
+trp_town_10_seneschal|タウン 10 セネシャル
+trp_town_10_seneschal_pl|タウン 10 セネシャル
+trp_town_11_seneschal|タウン 11 セネシャル
+trp_town_11_seneschal_pl|タウン 11 セネシャル
+trp_town_12_seneschal|タウン 12 セネシャル
+trp_town_12_seneschal_pl|タウン 12 セネシャル
+trp_town_13_seneschal|タウン 13 セネシャル
+trp_town_13_seneschal_pl|タウン 13 セネシャル
+trp_town_14_seneschal|タウン 14 セネシャル
+trp_town_14_seneschal_pl|タウン 14 セネシャル
+trp_town_15_seneschal|タウン 15 セネシャル
+trp_town_15_seneschal_pl|タウン 14 セネシャル
+trp_town_16_seneschal|タウン 16 セネシャル
+trp_town_16_seneschal_pl|タウン 14 セネシャル
+trp_town_17_seneschal|タウン 17 セネシャル
+trp_town_17_seneschal_pl|タウン 14 セネシャル
+trp_town_18_seneschal|タウン 18 セネシャル
+trp_town_18_seneschal_pl|タウン 14 セネシャル
+trp_castle_1_seneschal|城 1 セネシャル
+trp_castle_1_seneschal_pl|城 1 セネシャル
+trp_castle_2_seneschal|城 2 セネシャル
+trp_castle_2_seneschal_pl|城 2 セネシャル
+trp_castle_3_seneschal|城 3 セネシャル
+trp_castle_3_seneschal_pl|城 3 セネシャル
+trp_castle_4_seneschal|城 4 セネシャル
+trp_castle_4_seneschal_pl|城 4 セネシャル
+trp_castle_5_seneschal|城 5 セネシャル
+trp_castle_5_seneschal_pl|城 5 セネシャル
+trp_castle_6_seneschal|城 6 セネシャル
+trp_castle_6_seneschal_pl|城 6 セネシャル
+trp_castle_7_seneschal|キャッスル 7 セネシャル
+trp_castle_7_seneschal_pl|キャッスル 7 セネシャル
+trp_castle_8_seneschal|キャッスル 8 セネシャル
+trp_castle_8_seneschal_pl|キャッスル 8 セネシャル
+trp_castle_9_seneschal|キャッスル 9 セネシャル
+trp_castle_9_seneschal_pl|キャッスル 9 セネシャル
+trp_castle_10_seneschal|キャッスル 10 セネシャル
+trp_castle_10_seneschal_pl|キャッスル 10 セネシャル
+trp_castle_11_seneschal|キャッスル 11 セネシャル
+trp_castle_11_seneschal_pl|キャッスル 11 セネシャル
+trp_castle_12_seneschal|城 2 セネシャル
+trp_castle_12_seneschal_pl|城 2 セネシャル
+trp_castle_13_seneschal|城 3 セネシャル
+trp_castle_13_seneschal_pl|城 3 セネシャル
+trp_castle_14_seneschal|城 4 セネシャル
+trp_castle_14_seneschal_pl|城 4 セネシャル
+trp_castle_15_seneschal|城 5 セネシャル
+trp_castle_15_seneschal_pl|城 5 セネシャル
+trp_castle_16_seneschal|城 6 セネシャル
+trp_castle_16_seneschal_pl|城 6 セネシャル
+trp_castle_17_seneschal|キャッスル 7 セネシャル
+trp_castle_17_seneschal_pl|キャッスル 7 セネシャル
+trp_castle_18_seneschal|キャッスル 8 セネシャル
+trp_castle_18_seneschal_pl|キャッスル 8 セネシャル
+trp_castle_19_seneschal|キャッスル 9 セネシャル
+trp_castle_19_seneschal_pl|キャッスル 9 セネシャル
+trp_castle_20_seneschal|城 20 セネシャル
+trp_castle_20_seneschal_pl|城 20 セネシャル
+trp_castle_21_seneschal|キャッスル 11 セネシャル
+trp_castle_21_seneschal_pl|キャッスル 11 セネシャル
+trp_castle_22_seneschal|城 2 セネシャル
+trp_castle_22_seneschal_pl|城 2 セネシャル
+trp_castle_23_seneschal|城 3 セネシャル
+trp_castle_23_seneschal_pl|城 3 セネシャル
+trp_castle_24_seneschal|城 4 セネシャル
+trp_castle_24_seneschal_pl|城 4 セネシャル
+trp_castle_25_seneschal|城 5 セネシャル
+trp_castle_25_seneschal_pl|城 5 セネシャル
+trp_castle_26_seneschal|城 6 セネシャル
+trp_castle_26_seneschal_pl|城 6 セネシャル
+trp_castle_27_seneschal|キャッスル 7 セネシャル
+trp_castle_27_seneschal_pl|キャッスル 7 セネシャル
+trp_castle_28_seneschal|キャッスル 8 セネシャル
+trp_castle_28_seneschal_pl|キャッスル 8 セネシャル
+trp_castle_29_seneschal|キャッスル 9 セネシャル
+trp_castle_29_seneschal_pl|キャッスル 9 セネシャル
+trp_castle_30_seneschal|城 20 セネシャル
+trp_castle_30_seneschal_pl|城 20 セネシャル
+trp_castle_31_seneschal|キャッスル 11 セネシャル
+trp_castle_31_seneschal_pl|キャッスル 11 セネシャル
+trp_castle_32_seneschal|城 2 セネシャル
+trp_castle_32_seneschal_pl|城 2 セネシャル
+trp_castle_33_seneschal|城 3 セネシャル
+trp_castle_33_seneschal_pl|城 3 セネシャル
+trp_castle_34_seneschal|城 4 セネシャル
+trp_castle_34_seneschal_pl|城 4 セネシャル
+trp_castle_35_seneschal|城 5 セネシャル
+trp_castle_35_seneschal_pl|城 5 セネシャル
+trp_castle_36_seneschal|城 6 セネシャル
+trp_castle_36_seneschal_pl|城 6 セネシャル
+trp_castle_37_seneschal|キャッスル 7 セネシャル
+trp_castle_37_seneschal_pl|キャッスル 7 セネシャル
+trp_castle_38_seneschal|キャッスル 8 セネシャル
+trp_castle_38_seneschal_pl|キャッスル 8 セネシャル
+trp_castle_39_seneschal|キャッスル 9 セネシャル
+trp_castle_39_seneschal_pl|キャッスル 9 セネシャル
+trp_castle_40_seneschal|城 20 セネシャル
+trp_castle_40_seneschal_pl|城 20 セネシャル
+trp_town_1_arena_master|トーナメントマスター
+trp_town_1_arena_master_pl|トーナメントマスター
+trp_town_2_arena_master|トーナメントマスター
+trp_town_2_arena_master_pl|トーナメントマスター
+trp_town_3_arena_master|トーナメントマスター
+trp_town_3_arena_master_pl|トーナメントマスター
+trp_town_4_arena_master|トーナメントマスター
+trp_town_4_arena_master_pl|トーナメントマスター
+trp_town_5_arena_master|トーナメントマスター
+trp_town_5_arena_master_pl|トーナメントマスター
+trp_town_6_arena_master|トーナメントマスター
+trp_town_6_arena_master_pl|トーナメントマスター
+trp_town_7_arena_master|トーナメントマスター
+trp_town_7_arena_master_pl|トーナメントマスター
+trp_town_8_arena_master|トーナメントマスター
+trp_town_8_arena_master_pl|トーナメントマスター
+trp_town_9_arena_master|トーナメントマスター
+trp_town_9_arena_master_pl|トーナメントマスター
+trp_town_10_arena_master|トーナメントマスター
+trp_town_10_arena_master_pl|トーナメントマスター
+trp_town_11_arena_master|トーナメントマスター
+trp_town_11_arena_master_pl|トーナメントマスター
+trp_town_12_arena_master|トーナメントマスター
+trp_town_12_arena_master_pl|トーナメントマスター
+trp_town_13_arena_master|トーナメントマスター
+trp_town_13_arena_master_pl|トーナメントマスター
+trp_town_14_arena_master|トーナメントマスター
+trp_town_14_arena_master_pl|トーナメントマスター
+trp_town_15_arena_master|トーナメントマスター
+trp_town_15_arena_master_pl|トーナメントマスター
+trp_town_16_arena_master|トーナメントマスター
+trp_town_16_arena_master_pl|トーナメントマスター
+trp_town_17_arena_master|トーナメントマスター
+trp_town_17_arena_master_pl|トーナメントマスター
+trp_town_18_arena_master|トーナメントマスター
+trp_town_18_arena_master_pl|トーナメントマスター
+trp_town_1_armorer|甲冑師
+trp_town_1_armorer_pl|甲冑師
+trp_town_2_armorer|ぼろきれと骨の男
+trp_town_2_armorer_pl|ぼろきれと骨の男
+trp_town_3_armorer|甲冑師
+trp_town_3_armorer_pl|甲冑師
+trp_town_4_armorer|ぼろきれと骨の男
+trp_town_4_armorer_pl|ぼろきれと骨の男
+trp_town_5_armorer|甲冑師
+trp_town_5_armorer_pl|甲冑師
+trp_town_6_armorer|ぼろきれと骨の男
+trp_town_6_armorer_pl|ぼろきれと骨の男
+trp_town_7_armorer|甲冑師
+trp_town_7_armorer_pl|甲冑師
+trp_town_8_armorer|ぼろきれと骨の男
+trp_town_8_armorer_pl|ぼろきれと骨の男
+trp_town_9_armorer|甲冑師
+trp_town_9_armorer_pl|甲冑師
+trp_town_10_armorer|甲冑師
+trp_town_10_armorer_pl|甲冑師
+trp_town_11_armorer|甲冑師
+trp_town_11_armorer_pl|甲冑師
+trp_town_12_armorer|甲冑師
+trp_town_12_armorer_pl|甲冑師
+trp_town_13_armorer|甲冑師
+trp_town_13_armorer_pl|甲冑師
+trp_town_14_armorer|甲冑師
+trp_town_14_armorer_pl|甲冑師
+trp_town_15_armorer|甲冑師
+trp_town_15_armorer_pl|甲冑師
+trp_town_16_armorer|甲冑師
+trp_town_16_armorer_pl|甲冑師
+trp_town_17_armorer|甲冑師
+trp_town_17_armorer_pl|甲冑師
+trp_town_18_armorer|甲冑師
+trp_town_18_armorer_pl|甲冑師
+trp_town_1_weaponsmith|武器鍛冶屋
+trp_town_1_weaponsmith_pl|武器鍛冶屋
+trp_town_2_weaponsmith|工具販売者
+trp_town_2_weaponsmith_pl|工具販売者
+trp_town_3_weaponsmith|武器鍛冶屋
+trp_town_3_weaponsmith_pl|武器鍛冶屋
+trp_town_4_weaponsmith|工具販売者
+trp_town_4_weaponsmith_pl|工具販売者
+trp_town_5_weaponsmith|武器鍛冶屋
+trp_town_5_weaponsmith_pl|武器鍛冶屋
+trp_town_6_weaponsmith|工具販売者
+trp_town_6_weaponsmith_pl|工具販売者
+trp_town_7_weaponsmith|武器鍛冶屋
+trp_town_7_weaponsmith_pl|武器鍛冶屋
+trp_town_8_weaponsmith|工具販売者
+trp_town_8_weaponsmith_pl|工具販売者
+trp_town_9_weaponsmith|武器鍛冶屋
+trp_town_9_weaponsmith_pl|武器鍛冶屋
+trp_town_10_weaponsmith|武器鍛冶屋
+trp_town_10_weaponsmith_pl|武器鍛冶屋
+trp_town_11_weaponsmith|武器鍛冶屋
+trp_town_11_weaponsmith_pl|武器鍛冶屋
+trp_town_12_weaponsmith|武器鍛冶屋
+trp_town_12_weaponsmith_pl|武器鍛冶屋
+trp_town_13_weaponsmith|武器鍛冶屋
+trp_town_13_weaponsmith_pl|武器鍛冶屋
+trp_town_14_weaponsmith|武器鍛冶屋
+trp_town_14_weaponsmith_pl|武器鍛冶屋
+trp_town_15_weaponsmith|武器鍛冶屋
+trp_town_15_weaponsmith_pl|武器鍛冶屋
+trp_town_16_weaponsmith|武器鍛冶屋
+trp_town_16_weaponsmith_pl|武器鍛冶屋
+trp_town_17_weaponsmith|武器鍛冶屋
+trp_town_17_weaponsmith_pl|武器鍛冶屋
+trp_town_18_weaponsmith|武器鍛冶屋
+trp_town_18_weaponsmith_pl|武器鍛冶屋
+trp_town_1_tavernkeeper|酒場の番人
+trp_town_1_tavernkeeper_pl|酒場の番人
+trp_town_2_tavernkeeper|パブの家主
+trp_town_2_tavernkeeper_pl|パブの家主
+trp_town_3_tavernkeeper|酒場の番人
+trp_town_3_tavernkeeper_pl|酒場の番人
+trp_town_4_tavernkeeper|パブの家主
+trp_town_4_tavernkeeper_pl|パブの家主
+trp_town_5_tavernkeeper|酒場の番人
+trp_town_5_tavernkeeper_pl|酒場の番人
+trp_town_6_tavernkeeper|パブの家主
+trp_town_6_tavernkeeper_pl|パブの家主
+trp_town_7_tavernkeeper|酒場の番人
+trp_town_7_tavernkeeper_pl|酒場の番人
+trp_town_8_tavernkeeper|パブの家主
+trp_town_8_tavernkeeper_pl|パブの家主
+trp_town_9_tavernkeeper|酒場の番人
+trp_town_9_tavernkeeper_pl|酒場の番人
+trp_town_10_tavernkeeper|酒場の番人
+trp_town_10_tavernkeeper_pl|酒場の番人
+trp_town_11_tavernkeeper|酒場の番人
+trp_town_11_tavernkeeper_pl|酒場の番人
+trp_town_12_tavernkeeper|酒場の番人
+trp_town_12_tavernkeeper_pl|酒場の番人
+trp_town_13_tavernkeeper|酒場の番人
+trp_town_13_tavernkeeper_pl|酒場の番人
+trp_town_14_tavernkeeper|酒場の番人
+trp_town_14_tavernkeeper_pl|酒場の番人
+trp_town_15_tavernkeeper|酒場の番人
+trp_town_15_tavernkeeper_pl|酒場の番人
+trp_town_16_tavernkeeper|酒場の番人
+trp_town_16_tavernkeeper_pl|酒場の番人
+trp_town_17_tavernkeeper|酒場の番人
+trp_town_17_tavernkeeper_pl|酒場の番人
+trp_town_18_tavernkeeper|酒場の番人
+trp_town_18_tavernkeeper_pl|酒場の番人
+trp_town_1_merchant|商人
+trp_town_1_merchant_pl|商人
+trp_town_2_merchant|商人
+trp_town_2_merchant_pl|商人
+trp_town_3_merchant|商人
+trp_town_3_merchant_pl|商人
+trp_town_4_merchant|商人
+trp_town_4_merchant_pl|商人
+trp_town_5_merchant|商人
+trp_town_5_merchant_pl|商人
+trp_town_6_merchant|商人
+trp_town_6_merchant_pl|商人
+trp_town_7_merchant|商人
+trp_town_7_merchant_pl|商人
+trp_town_8_merchant|商人
+trp_town_8_merchant_pl|商人
+trp_town_9_merchant|商人
+trp_town_9_merchant_pl|商人
+trp_town_10_merchant|商人
+trp_town_10_merchant_pl|商人
+trp_town_11_merchant|商人
+trp_town_11_merchant_pl|商人
+trp_town_12_merchant|商人
+trp_town_12_merchant_pl|商人
+trp_town_13_merchant|商人
+trp_town_13_merchant_pl|商人
+trp_town_14_merchant|商人
+trp_town_14_merchant_pl|商人
+trp_town_15_merchant|商人
+trp_town_15_merchant_pl|商人
+trp_town_16_merchant|商人
+trp_town_16_merchant_pl|商人
+trp_town_17_merchant|商人
+trp_town_17_merchant_pl|商人
+trp_town_18_merchant|商人
+trp_town_18_merchant_pl|商人
+trp_salt_mine_merchant|ウォッチマン
+trp_salt_mine_merchant_pl|ウォッチマン
+trp_town_1_horse_merchant|馬商人
+trp_town_1_horse_merchant_pl|町1の馬商人
+trp_town_2_horse_merchant|馬商人
+trp_town_2_horse_merchant_pl|町2の馬商人
+trp_town_3_horse_merchant|馬商人
+trp_town_3_horse_merchant_pl|町3の馬商人
+trp_town_4_horse_merchant|馬商人
+trp_town_4_horse_merchant_pl|町4の馬商人
+trp_town_5_horse_merchant|馬商人
+trp_town_5_horse_merchant_pl|町5の馬商人
+trp_town_6_horse_merchant|馬商人
+trp_town_6_horse_merchant_pl|町6の馬商人
+trp_town_7_horse_merchant|馬商人
+trp_town_7_horse_merchant_pl|タウン7の馬商人
+trp_town_8_horse_merchant|馬商人
+trp_town_8_horse_merchant_pl|町8の馬商人
+trp_town_9_horse_merchant|馬商人
+trp_town_9_horse_merchant_pl|タウン9の馬商人
+trp_town_10_horse_merchant|馬商人
+trp_town_10_horse_merchant_pl|町10の馬商人
+trp_town_11_horse_merchant|馬商人
+trp_town_11_horse_merchant_pl|タウン11の馬商人
+trp_town_12_horse_merchant|馬商人
+trp_town_12_horse_merchant_pl|町12の馬商人
+trp_town_13_horse_merchant|馬商人
+trp_town_13_horse_merchant_pl|町13の馬商人
+trp_town_14_horse_merchant|馬商人
+trp_town_14_horse_merchant_pl|町14の馬商人
+trp_town_15_horse_merchant|馬商人
+trp_town_15_horse_merchant_pl|町15の馬商人
+trp_town_16_horse_merchant|馬商人
+trp_town_16_horse_merchant_pl|町16の馬商人
+trp_town_17_horse_merchant|馬商人
+trp_town_17_horse_merchant_pl|町17の馬商人
+trp_town_18_horse_merchant|馬商人
+trp_town_18_horse_merchant_pl|町18の馬商人
+trp_town_1_mayor|おせっかいなおしゃべり野郎
+trp_town_1_mayor_pl|おせっかいなおしゃべり野郎
+trp_town_2_mayor|おせっかいなおしゃべり野郎
+trp_town_2_mayor_pl|おせっかいなおしゃべり野郎
+trp_town_3_mayor|おせっかいなおしゃべり野郎
+trp_town_3_mayor_pl|おせっかいなおしゃべり野郎
+trp_town_4_mayor|おせっかいなおしゃべり野郎
+trp_town_4_mayor_pl|おせっかいなおしゃべり野郎
+trp_town_5_mayor|おせっかいなおしゃべり野郎
+trp_town_5_mayor_pl|おせっかいなおしゃべり野郎
+trp_town_6_mayor|おせっかいなおしゃべり野郎
+trp_town_6_mayor_pl|おせっかいなおしゃべり野郎
+trp_town_7_mayor|おせっかいなおしゃべり野郎
+trp_town_7_mayor_pl|おせっかいなおしゃべり野郎
+trp_town_8_mayor|おせっかいなおしゃべり野郎
+trp_town_8_mayor_pl|おせっかいなおしゃべり野郎
+trp_town_9_mayor|おせっかいなおしゃべり野郎
+trp_town_9_mayor_pl|おせっかいなおしゃべり野郎
+trp_town_10_mayor|おせっかいなおしゃべり野郎
+trp_town_10_mayor_pl|おせっかいなおしゃべり野郎
+trp_town_11_mayor|おせっかいなおしゃべり野郎
+trp_town_11_mayor_pl|おせっかいなおしゃべり野郎
+trp_town_12_mayor|おせっかいなおしゃべり野郎
+trp_town_12_mayor_pl|おせっかいなおしゃべり野郎
+trp_town_13_mayor|ギルドマスター
+trp_town_13_mayor_pl|ギルドマスター
+trp_town_14_mayor|ギルドマスター
+trp_town_14_mayor_pl|ギルドマスター
+trp_town_15_mayor|ギルドマスター
+trp_town_15_mayor_pl|ギルドマスター
+trp_town_16_mayor|ギルドマスター
+trp_town_16_mayor_pl|ギルドマスター
+trp_town_17_mayor|ギルドマスター
+trp_town_17_mayor_pl|ギルドマスター
+trp_town_18_mayor|ギルドマスター
+trp_town_18_mayor_pl|ギルドマスター
+trp_village_1_elder|用心棒
+trp_village_1_elder_pl|village 1 elder
+trp_village_2_elder|用心棒
+trp_village_2_elder_pl|village 1 elder
+trp_village_3_elder|用心棒
+trp_village_3_elder_pl|village 1 elder
+trp_village_4_elder|用心棒
+trp_village_4_elder_pl|village 1 elder
+trp_village_5_elder|村の長老
+trp_village_5_elder_pl|village 1 elder
+trp_village_6_elder|村の長老
+trp_village_6_elder_pl|village 1 elder
+trp_village_7_elder|村の長老
+trp_village_7_elder_pl|village 1 elder
+trp_village_8_elder|村の長老
+trp_village_8_elder_pl|village 1 elder
+trp_village_9_elder|村の長老
+trp_village_9_elder_pl|village 1 elder
+trp_village_10_elder|村の長老
+trp_village_10_elder_pl|village 1 elder
+trp_village_11_elder|村の長老
+trp_village_11_elder_pl|village 1 elder
+trp_village_12_elder|村の長老
+trp_village_12_elder_pl|village 1 elder
+trp_village_13_elder|村の長老
+trp_village_13_elder_pl|village 1 elder
+trp_village_14_elder|村の長老
+trp_village_14_elder_pl|village 1 elder
+trp_village_15_elder|村の長老
+trp_village_15_elder_pl|village 1 elder
+trp_village_16_elder|用心棒
+trp_village_16_elder_pl|village 1 elder
+trp_village_17_elder|村の長老
+trp_village_17_elder_pl|village 1 elder
+trp_village_18_elder|村の長老
+trp_village_18_elder_pl|village 1 elder
+trp_village_19_elder|村の長老
+trp_village_19_elder_pl|village 1 elder
+trp_village_20_elder|村の長老
+trp_village_20_elder_pl|village 1 elder
+trp_village_21_elder|村の長老
+trp_village_21_elder_pl|village 1 elder
+trp_village_22_elder|用心棒
+trp_village_22_elder_pl|village 1 elder
+trp_village_23_elder|村の長老
+trp_village_23_elder_pl|village 1 elder
+trp_village_24_elder|村の長老
+trp_village_24_elder_pl|village 1 elder
+trp_village_25_elder|村の長老
+trp_village_25_elder_pl|village 1 elder
+trp_village_26_elder|村の長老
+trp_village_26_elder_pl|village 1 elder
+trp_village_27_elder|村の長老
+trp_village_27_elder_pl|village 1 elder
+trp_village_28_elder|村の長老
+trp_village_28_elder_pl|village 1 elder
+trp_village_29_elder|村の長老
+trp_village_29_elder_pl|village 1 elder
+trp_village_30_elder|村の長老
+trp_village_30_elder_pl|village 1 elder
+trp_village_31_elder|村の長老
+trp_village_31_elder_pl|village 1 elder
+trp_village_32_elder|村の長老
+trp_village_32_elder_pl|village 1 elder
+trp_village_33_elder|村の長老
+trp_village_33_elder_pl|village 1 elder
+trp_village_34_elder|村の長老
+trp_village_34_elder_pl|village 1 elder
+trp_village_35_elder|村の長老
+trp_village_35_elder_pl|village 1 elder
+trp_village_36_elder|村の長老
+trp_village_36_elder_pl|village 1 elder
+trp_village_37_elder|村の長老
+trp_village_37_elder_pl|village 1 elder
+trp_village_38_elder|村の長老
+trp_village_38_elder_pl|village 1 elder
+trp_village_39_elder|村の長老
+trp_village_39_elder_pl|village 1 elder
+trp_village_40_elder|村の長老
+trp_village_40_elder_pl|village 1 elder
+trp_village_41_elder|村の長老
+trp_village_41_elder_pl|village 1 elder
+trp_village_42_elder|村の長老
+trp_village_42_elder_pl|village 1 elder
+trp_village_43_elder|村の長老
+trp_village_43_elder_pl|village 1 elder
+trp_village_44_elder|村の長老
+trp_village_44_elder_pl|village 1 elder
+trp_village_45_elder|村の長老
+trp_village_45_elder_pl|village 1 elder
+trp_village_46_elder|村の長老
+trp_village_46_elder_pl|village 1 elder
+trp_village_47_elder|村の長老
+trp_village_47_elder_pl|village 1 elder
+trp_village_48_elder|村の長老
+trp_village_48_elder_pl|village 1 elder
+trp_village_49_elder|村の長老
+trp_village_49_elder_pl|village 1 elder
+trp_village_50_elder|村の長老
+trp_village_50_elder_pl|village 1 elder
+trp_village_51_elder|村の長老
+trp_village_51_elder_pl|village 1 elder
+trp_village_52_elder|村の長老
+trp_village_52_elder_pl|village 1 elder
+trp_village_53_elder|村の長老
+trp_village_53_elder_pl|village 1 elder
+trp_village_54_elder|村の長老
+trp_village_54_elder_pl|village 1 elder
+trp_village_55_elder|村の長老
+trp_village_55_elder_pl|village 1 elder
+trp_village_56_elder|村の長老
+trp_village_56_elder_pl|village 1 elder
+trp_village_57_elder|村の長老
+trp_village_57_elder_pl|village 1 elder
+trp_village_58_elder|村の長老
+trp_village_58_elder_pl|village 1 elder
+trp_village_59_elder|村の長老
+trp_village_59_elder_pl|village 1 elder
+trp_village_60_elder|村の長老
+trp_village_60_elder_pl|village 1 elder
+trp_village_61_elder|村の長老
+trp_village_61_elder_pl|village 1 elder
+trp_village_62_elder|村の長老
+trp_village_62_elder_pl|village 1 elder
+trp_village_63_elder|村の長老
+trp_village_63_elder_pl|village 1 elder
+trp_village_64_elder|村の長老
+trp_village_64_elder_pl|village 1 elder
+trp_village_65_elder|村の長老
+trp_village_65_elder_pl|village 1 elder
+trp_village_66_elder|用心棒
+trp_village_66_elder_pl|village 1 elder
+trp_village_67_elder|村の長老
+trp_village_67_elder_pl|village 1 elder
+trp_village_68_elder|村の長老
+trp_village_68_elder_pl|village 1 elder
+trp_village_69_elder|村の長老
+trp_village_69_elder_pl|village 1 elder
+trp_village_70_elder|村の長老
+trp_village_70_elder_pl|village 1 elder
+trp_village_71_elder|村の長老
+trp_village_71_elder_pl|village 1 elder
+trp_village_72_elder|村の長老
+trp_village_72_elder_pl|village 1 elder
+trp_village_73_elder|村の長老
+trp_village_73_elder_pl|village 1 elder
+trp_village_74_elder|村の長老
+trp_village_74_elder_pl|village 1 elder
+trp_village_75_elder|村の長老
+trp_village_75_elder_pl|village 1 elder
+trp_village_76_elder|村の長老
+trp_village_76_elder_pl|village 1 elder
+trp_village_77_elder|村の長老
+trp_village_77_elder_pl|village 1 elder
+trp_village_78_elder|村の長老
+trp_village_78_elder_pl|village 1 elder
+trp_village_79_elder|村の長老
+trp_village_79_elder_pl|village 1 elder
+trp_village_80_elder|村の長老
+trp_village_80_elder_pl|village 1 elder
+trp_village_81_elder|村の長老
+trp_village_81_elder_pl|village 1 elder
+trp_village_82_elder|村の長老
+trp_village_82_elder_pl|village 1 elder
+trp_village_83_elder|村の長老
+trp_village_83_elder_pl|village 1 elder
+trp_village_84_elder|村の長老
+trp_village_84_elder_pl|village 1 elder
+trp_village_85_elder|用心棒
+trp_village_85_elder_pl|village 1 elder
+trp_village_86_elder|村の長老
+trp_village_86_elder_pl|village 1 elder
+trp_village_87_elder|村の長老
+trp_village_87_elder_pl|village 1 elder
+trp_village_88_elder|村の長老
+trp_village_88_elder_pl|village 1 elder
+trp_village_89_elder|村の長老
+trp_village_89_elder_pl|village 1 elder
+trp_village_90_elder|村の長老
+trp_village_90_elder_pl|village 1 elder
+trp_merchants_end|商人終了
+trp_merchants_end_pl|商人終了
+trp_zendar_chest|ゼンダーチェスト
+trp_zendar_chest_pl|ゼンダーチェスト
+trp_tutorial_chest_1|近接武器チェスト
+trp_tutorial_chest_1_pl|近接武器チェスト
+trp_tutorial_chest_2|遠距離武器チェスト
+trp_tutorial_chest_2_pl|遠距離武器チェスト
+trp_bonus_chest_1|ボーナスチェスト
+trp_bonus_chest_1_pl|ボーナスチェスト
+trp_bonus_chest_2|ボーナスチェスト
+trp_bonus_chest_2_pl|ボーナスチェスト
+trp_bonus_chest_3|ボーナスチェスト
+trp_bonus_chest_3_pl|ボーナスチェスト
+trp_temp_array_a|一時配列 a
+trp_temp_array_a_pl|一時配列 a
+trp_temp_array_b|一時配列 b
+trp_temp_array_b_pl|一時配列 b
+trp_temp_array_c|一時配列 c
+trp_temp_array_c_pl|一時配列 c
+trp_stack_selection_amounts|スタック選択量
+trp_stack_selection_amounts_pl|スタック選択量
+trp_stack_selection_ids|スタック選択 ID
+trp_stack_selection_ids_pl|スタック選択 ID
+trp_notification_menu_types|通知メニューの種類
+trp_notification_menu_types_pl|通知メニューの種類
+trp_notification_menu_var1|通知メニュー var1
+trp_notification_menu_var1_pl|通知メニュー var1
+trp_notification_menu_var2|通知メニュー var2
+trp_notification_menu_var2_pl|通知メニュー var2
+trp_banner_background_color_array|banner background color array
+trp_banner_background_color_array_pl|banner background color array
+trp_local_merchant|地元の商人
+trp_local_merchant_pl|地元の商店
+trp_tax_rebel|農民反逆者
+trp_tax_rebel_pl|農民反乱軍
+trp_trainee_peasant|パブの常連
+trp_trainee_peasant_pl|パブの常連
+trp_fugitive|神経質な男
+trp_fugitive_pl|神経質な男性
+trp_spy|普通の町民
+trp_spy_pl|普通の町民
+trp_spy_partner|目立たない町民
+trp_spy_partner_pl|目立たない町民
+trp_quick_battle_6_player|クイックバトル6プレイヤー
+trp_quick_battle_6_player_pl|クイックバトル6プレイヤー
+trp_log_array_entry_type|地元の商人
+trp_log_array_entry_type_pl|地元の商人
+trp_log_array_entry_time|地元の商人
+trp_log_array_entry_time_pl|地元の商人
+trp_log_array_actor|地元の商人
+trp_log_array_actor_pl|地元の商人
+trp_log_array_center_object|地元の商人
+trp_log_array_center_object_pl|地元の商人
+trp_log_array_center_object_lord|地元の商人
+trp_log_array_center_object_lord_pl|地元の商人
+trp_log_array_center_object_faction|地元の商人
+trp_log_array_center_object_faction_pl|地元の商人
+trp_log_array_troop_object|地元の商人
+trp_log_array_troop_object_pl|地元の商人
+trp_log_array_troop_object_faction|地元の商人
+trp_log_array_troop_object_faction_pl|地元の商人
+trp_log_array_faction_object|地元の商人
+trp_log_array_faction_object_pl|地元の商人
+trp_town_19_armorer|甲冑師
+trp_town_19_armorer_pl|甲冑師
+trp_town_19_weaponsmith|武器鍛冶屋
+trp_town_19_weaponsmith_pl|武器鍛冶屋
+trp_town_19_tavernkeeper|酒場の番人
+trp_town_19_tavernkeeper_pl|酒場の番人
+trp_town_19_merchant|商人
+trp_town_19_merchant_pl|商人
+trp_town_19_horse_merchant|馬商人
+trp_town_19_horse_merchant_pl|町1の馬商人
+trp_town_19_mayor|おせっかいなおしゃべり野郎
+trp_town_19_mayor_pl|おせっかいなおしゃべり野郎
