@@ -40,9 +40,9 @@ skins = [
     ['hair_blonde', 'hair_red', 'hair_brunette', 'hair_black', 'hair_white'],
     ['beard_blonde', 'beard_red', 'beard_brunette', 'beard_black', 'beard_white'],
     [
-      ('manface_young_2', 0xffcbe0e0, ['hair blonde'], [0xffffffff, 0xffb04717, 0xff502a19]),
-      ('manface_midage', 0xffdfefe1, ['hair blonde'], [0xffffffff, 0xffb04717, 0xff632e18, 0xff502a19, 0xff19100c]),
-      ('manface_young', 0xffd0e0e0, ['hair blonde'], [0xff83301a, 0xff502a19, 0xff19100c, 0xff0c0d19]),
+      ('manface_young_2', 0xffcbe0e0, ['hair blonde'], [0xff0c0d19, 0xff19100c, 0xff2b1b12, 0xffd6b268]),
+      ('manface_midage', 0xffdfefe1, ['hair blonde'], [0xff0c0d19, 0xff19100c, 0xff2b1b12, 0xff502a19, 0xff8c8c8c]),
+      ('manface_young', 0xffd0e0e0, ['hair blonde'], [0xff0c0d19, 0xff19100c, 0xff2b1b12, 0xff502a19]),
       ('manface_young_3', 0xffdceded, ['hair blonde'], [0xff2f180e, 0xff171313, 0xff007080c]),
       ('manface_7', 0xffc0c8c8, ['hair blonde'], [0xff171313, 0xff007080c]),
       ('manface_midage_2', 0xfde4c8d8, ['hair blonde'], [0xff502a19, 0xff19100c, 0xff0c0d19]),
@@ -101,8 +101,8 @@ skins = [
     ['hair_blonde', 'hair_red', 'hair_brunette', 'hair_black', 'hair_white'],
     [],
     [
-      ('womanface_young', 0xffe3e8ef, ['hair blonde'], [0xffffffff, 0xffb04717, 0xff502a19, 0xff19100c]),
-      ('womanface_b', 0xffdfdfdf, ['hair blonde'], [0xffa5481f, 0xff502a19, 0xff19100c, 0xff0c0d19]),
+      ('womanface_young', 0xffe3e8ef, ['hair blonde'], [0xff0c0d19, 0xff19100c, 0xff2b1b12, 0xff502a19, 0xffd6b268]),
+      ('womanface_b', 0xffdfdfdf, ['hair blonde'], [0xff0c0d19, 0xff19100c, 0xff2b1b12, 0xff502a19]),
       ('womanface_a', 0xffe8dfe5, ['hair blonde'], [0xff502a19, 0xff19100c, 0xff0c0d19]),
       ('womanface_brown', 0xffaf9f7e, ['hair blonde'], [0xff19100c, 0xff0c0d19, 0xff007080c]),
       ('womanface_african', 0xff808080, ['hair blonde'], [0xff120808, 0xff007080c]),

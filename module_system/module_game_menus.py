@@ -7,7 +7,7 @@ from header_terrain_types import *
 from module_constants import *
 
 game_menus = [
-  ('start_game_1', 18374686479671624192, "Awright there, pal. Welcum tae Glesga. The Strathclyde Gender Studies Board are doin' a wee survey, so tell me -     huv ye got baws, or no'?", 'none', [],
+  ('start_game_1', 18374686479671624192, "Welcome to Osaka. Before you hit the neon streets of Namba and Nishinari, tell us who you are:", 'none', [],
     [
       ('start_male', [], "...Sayin' ah look like a lassie, ya dobber?", [
           (troop_set_type, 'trp_player', 0),
@@ -24,7 +24,7 @@ game_menus = [
         ]),
     ]),
 
-  ('start_phase_2', 512, "You wake up under a bush on Glesga Green, after another long night spent pissing your dole money up the wall and narrowly avoiding being charged with breach of the peace.  You are in Glasgow, Scotland - a city divided by age-old sectarian hatreds and territorial gang violence. In the last few days the city has entered an even more noticeable downward spiral than usual, with all-out warfare breaking out between the various gangs, and unprecedented levels of brutality being shown by the Polis. The global financial crisis isn't helping matters - a virtual army of unemployed workies have united as one to seize the factories and the building sites, effectively shutting the city down. The State has responded with it's customary tact and intelligence to the demands of the people - by filling the city centre with lawless Snatch Squads in blacked-out Police vans, and breaking out the firearms from their vaults. But who gives a fuck about any of that shite, eh?  It'll only be a couple of hours till the pubs open again!... The future looks bright - if you're drunk.", 'none', [],
+  ('start_phase_2', 512, "You wake up in a back alley off Dotonbori after a rough night in Osaka, dead broke and itching to make a name for yourself. Five rival powers carve up the city, and the streets belong to whoever is bold enough to take them.", 'none', [],
     [
       ('continue', [], 'Continue...', [
           (call_script, 'script_get_player_party_morale_values'),
@@ -552,7 +552,7 @@ game_menus = [
           (str_store_string, 11, "@As a {reg3?girl:boy} growing out of childhood, you got a job at GAME, picking up the trade over years of sitting on your fat arse knowing nothing. You soon became adept at the art of selling EA games, and leaving the customer thinking they'd got the better deal."),
           (jump_to_menu, 'mnu_start_character_3'),
         ]),
-      ('urchin', [], 'A wee Ned.', [
+      ('urchin', [], 'A street Chinpira.', [
           (assign, '$background_answer_2', 2),
           (assign, reg3, '$character_gender'),
           (str_store_string, 11, '@As a {reg3?girl:boy} growing out of childhood, you took to the streets, doing whatever you must to survive. Begging, thieving and signing on to earn your bread, you lived from day to day in this violent world, always one step ahead of the law and three ahead of the Home Secretary.'),
@@ -609,11 +609,11 @@ game_menus = [
           (str_store_string, 12, '@Heeding the call of the open road, you travelled from school to school, buying and selling fake drugs. It was not a rich existence, but you became a master at haggling even the most miserly twelve year olds into giving you a good price. Soon, you knew, you would be well-placed to buy a mansion like in Scarface...'),
           (jump_to_menu, 'mnu_start_character_4'),
         ]),
-      ('craftsman', [], 'A workie.', [
+      ('craftsman', [], 'A dockyard Bosozoku.', [
           (assign, '$background_answer_3', 4),
           (str_store_string, 14, '@{reg3?daughter:man}'),
           (str_store_string, 13, '@{reg3?woman:man}'),
-          (str_store_string, 12, "@You pursued a 'career' as a workie, breaking people's houses, and looking in their wives drawers'. As time wore on you became a master of your trade, able to sniff out a porn DVD from two rooms away, and a rich gullible pensioner from even further. With food in your belly and logs on your fire, you could take pride in your fat arse and your growing wife."),
+          (str_store_string, 12, "@You ran with the Osaka Bay Bosozoku along the docks and expressways, learning how to fight outnumbered and survive on the asphalt.'s houses, and looking in their wives drawers'. As time wore on you became a master of your trade, able to sniff out a porn DVD from two rooms away, and a rich gullible pensioner from even further. With food in your belly and logs on your fire, you could take pride in your fat arse and your growing wife."),
           (jump_to_menu, 'mnu_start_character_4'),
         ]),
       ('poacher', [], 'A scrounger.', [
@@ -664,7 +664,7 @@ game_menus = [
       (assign, '$current_string_reg', 10),
     ],
     [
-      ('begin_adventuring', [], 'Git tae Glesga!', [
+      ('begin_adventuring', [], 'Head into Osaka!', [
           (set_show_messages, 0),
           (try_begin),
             (eq, '$character_gender', 0),
@@ -1408,7 +1408,7 @@ game_menus = [
         ]),
     ]),
 
-  ('camp_recruit_prisoners', 0, "You offer your prisoners some Buckie if they'll agree to let you touch them up a bit. {s18}", 'none', [
+  ('camp_recruit_prisoners', 0, "You offer your prisoners some Osaka Sake if they'll agree to let you touch them up a bit. {s18}", 'none', [
       (assign, ':var_0', 0),
       (party_get_num_prisoner_stacks, ':var_1', 'p_main_party'),
       (try_for_range, ':var_2', 0, ':var_1'),
@@ -1615,16 +1615,16 @@ game_menus = [
         (assign, '$g_player_debt_to_party_members', 0),
         (troop_remove_gold, 'trp_player', ':var_0'),
         (store_sub, reg5, reg4, reg3),
-        (str_store_string, 1, '@You paid {reg3} of your {reg4} dole money to the lads. You have {reg5} pence left.'),
+        (str_store_string, 1, '@You paid {reg3} of your {reg4} dole money to the lads. You have {reg5} yen left.'),
       (else_try),
         (troop_remove_gold, 'trp_player', ':var_1'),
         (store_sub, ':var_2', ':var_0', ':var_1'),
         (assign, reg5, ':var_2'),
-        (str_store_string, 1, '@Your debt to the lads amounted to {reg3} pence, however you only had {reg4}. Unpaid sum of {reg5} pence is added to your credit card debt. Your pals are pissed off at you.'),
+        (str_store_string, 1, '@Your debt to the lads amounted to {reg3} yen, however you only had {reg4}. Unpaid sum of {reg5} yen is added to your credit card debt. Your pals are pissed off at you.'),
         (assign, '$g_player_debt_to_party_members', ':var_2'),
         (call_script, 'script_objectionable_action', 2, 'str_men_unpaid'),
       (try_end),
-      (str_store_string, 1, "@This week's wages: {reg6} pence^Earlier debts: {reg2} pence^Total payment: {reg3} pence^Current wealth: {reg4} pence^^{s1}"),
+      (str_store_string, 1, "@This week's wages: {reg6} yen^Earlier debts: {reg2} yen^Total payment: {reg3} yen^Current wealth: {reg4} yen^^{s1}"),
     ],
     [
       ('continue', [], 'Continue...', [
@@ -2647,7 +2647,7 @@ game_menus = [
         ]),
     ]),
 
-  ('salt_mine', 16, 'As you push deeper into the woods, the trees begin to thin out, and the wind takes on a hollow, mournful tone. You are approaching a place that few now venture to explore - the power station that once served Greater Glasgow, abandoned since a horrific fire in which many died. Your lads will not follow you inside. They are bricking it.  NOTE: IF YOU GET STUCK IN THIS SCENE DUE TO YOUR OWN INCREDIBLE STUPIDITY AND USELESSNESS, PRESS TAB TO EXIT.', 'none', [
+  ('salt_mine', 16, 'As you push deeper into the woods, the trees begin to thin out, and the wind takes on a hollow, mournful tone. You are approaching a place that few now venture to explore - the power station that once served Greater Osaka, abandoned since a horrific fire in which many died. Your lads will not follow you inside. They are bricking it.  NOTE: IF YOU GET STUCK IN THIS SCENE DUE TO YOUR OWN INCREDIBLE STUPIDITY AND USELESSNESS, PRESS TAB TO EXIT.', 'none', [
       (reset_price_rates, 0),
       (set_price_rate_for_item, 'itm_salt', 55),
     ],
@@ -3840,7 +3840,7 @@ game_menus = [
         ]),
     ]),
 
-  ('requested_castle_granted_to_another', 4096, "You receive a message from your monarch, {s3}.^^ 'I was most pleased to hear of your valiant efforts in the capture of {s2}. Your victory has gladdened all our hearts. You also requested me to give you ownership of the castle, but that is a favour which I fear I cannot grant, as you already hold significant estates in my realm. Instead I have sent you {reg6} pence to cover the expenses of your campaign, but {s2} I give to {s5}.' ", 'none', [
+  ('requested_castle_granted_to_another', 4096, "You receive a message from your monarch, {s3}.^^ 'I was most pleased to hear of your valiant efforts in the capture of {s2}. Your victory has gladdened all our hearts. You also requested me to give you ownership of the castle, but that is a favour which I fear I cannot grant, as you already hold significant estates in my realm. Instead I have sent you {reg6} yen to cover the expenses of your campaign, but {s2} I give to {s5}.' ", 'none', [
       (set_background_mesh, 'mesh_pic_messenger'),
       (faction_get_slot, ':var_0', '$players_kingdom', 10),
       (str_store_troop_name, 3, ':var_0'),
@@ -4476,7 +4476,7 @@ game_menus = [
         ]),
       ('recruit_them', [
           (gt, reg5, 0),
-        ], 'Recruit them ({reg6} pence).', [
+        ], 'Recruit them ({reg6} yen).', [
           (call_script, 'script_village_recruit_volunteers_recruit'),
           (jump_to_menu, 'mnu_village'),
         ]),
@@ -4668,7 +4668,7 @@ game_menus = [
         ]),
     ]),
 
-  ('center_improve', 0, '{s19} As the party member with a GNVQ in bricklaying ({reg2}), {reg3?you reckon:{s3} reckons} that building the {s4} will cost you {reg5} pence and will take {reg6} days.', 'none', [
+  ('center_improve', 0, '{s19} As the party member with a GNVQ in bricklaying ({reg2}), {reg3?you reckon:{s3} reckons} that building the {s4} will cost you {reg5} yen and will take {reg6} days.', 'none', [
       (call_script, 'script_get_improvement_details', '$g_improvement_type'),
       (assign, ':var_0', reg0),
       (str_store_string, 4, 0),
@@ -4834,7 +4834,7 @@ game_menus = [
         ]),
     ]),
 
-  ('village_take_food', 0, 'The landlord grudgingly brings out the Fray Bentos and Buckie.', 'none', [
+  ('village_take_food', 0, 'The izakaya owner grudgingly brings out hot takoyaki and Osaka sake.', 'none', [
       (call_script, 'script_party_count_members_with_full_health', 'p_main_party'),
       (assign, ':var_0', reg0),
       (call_script, 'script_party_count_members_with_full_health', '$current_town'),
@@ -4948,7 +4948,7 @@ game_menus = [
         ]),
     ]),
 
-  ('village_loot_complete', 512, 'On your orders your troops attack the pub, nicking everything of any value, and then put the buildings to the torch. From the coins and valuables that are found, you get your share of {reg1} pence.', 'none', [
+  ('village_loot_complete', 512, 'On your orders your troops attack the pub, nicking everything of any value, and then put the buildings to the torch. From the coins and valuables that are found, you get your share of {reg1} yen.', 'none', [
       (party_get_slot, ':var_0', '$current_town', 7),
       (try_begin),
         (gt, ':var_0', 0),
@@ -5019,7 +5019,7 @@ game_menus = [
     ],
     []),
 
-  ('center_tax', 512, 'Your dole comes in, plus a crisis loan, amounting to {reg1} pence.', 'none', [
+  ('center_tax', 512, 'Your dole comes in, plus a crisis loan, amounting to {reg1} yen.', 'none', [
       (str_clear, 3),
       (try_begin),
         (party_slot_eq, '$current_town', 7, 'trp_player'),
@@ -5137,7 +5137,7 @@ game_menus = [
           (ge, ':var_6', 0),
           (str_store_string, 11, '@ You see the uniforms of {s7} lurking around.'),
         (else_try),
-          (str_store_string, 11, '@ The townsfolk here have driven out the Neds, and are free of gangs.'),
+          (str_store_string, 11, '@ The townsfolk here have driven out the Chinpira, and are free of gangs.'),
         (try_end),
       (try_end),
       (str_clear, 12),
@@ -5513,7 +5513,7 @@ game_menus = [
             (party_get_num_companions, ':var_1', 'p_main_party'),
             (store_div, reg1, ':var_1', 4),
             (val_add, reg1, 1),
-            (str_store_string, 1, '@ ({reg1} pence per night)'),
+            (str_store_string, 1, '@ ({reg1} yen per night)'),
             (store_troop_gold, ':var_2', 'trp_player'),
             (neg|ge, ':var_2', reg1),
             (assign, ':var_0', 0),
@@ -5630,7 +5630,7 @@ game_menus = [
         ]),
     ]),
 
-  ('town_tournament_won', 512, 'You have won the tournament of {s3}! You are filled with pride as the crowd cheers your name. In addition to honour, fame and glory, you earn a prize of {reg9} pence. {s8}', 'none', [
+  ('town_tournament_won', 512, 'You have won the tournament of {s3}! You are filled with pride as the crowd cheers your name. In addition to honour, fame and glory, you earn a prize of {reg9} yen. {s8}', 'none', [
       (str_store_party_name, 3, '$current_town'),
       (call_script, 'script_change_troop_renown', 'trp_player', 20),
       (call_script, 'script_change_player_relation_with_center', '$current_town', 1),
@@ -5642,7 +5642,7 @@ game_menus = [
       (try_begin),
         (gt, '$g_tournament_bet_win_amount', 0),
         (assign, reg8, ':var_0'),
-        (str_store_string, 8, '@Moreover, you earn {reg8} pence from the clever bets you placed on yourself...'),
+        (str_store_string, 8, '@Moreover, you earn {reg8} yen from the clever bets you placed on yourself...'),
       (try_end),
       (troop_add_gold, 'trp_player', ':var_0'),
       (assign, ':var_1', 0),
@@ -5851,7 +5851,7 @@ game_menus = [
         ]),
     ]),
 
-  ('tournament_bet', 0, 'The odds against you are {reg5} to {reg6}.{reg1? You have already bet {reg1} pence on yourself, and if you win, you will earn {reg2} pence.:} How much do you want to bet?', 'none', [
+  ('tournament_bet', 0, 'The odds against you are {reg5} to {reg6}.{reg1? You have already bet {reg1} yen on yourself, and if you win, you will earn {reg2} yen.:} How much do you want to bet?', 'none', [
       (assign, reg1, '$g_tournament_bet_placed'),
       (store_add, reg2, '$g_tournament_bet_win_amount', '$g_tournament_bet_placed'),
       (call_script, 'script_get_win_amount_for_tournament_bet'),
@@ -5878,35 +5878,35 @@ game_menus = [
       ('bet_100_denars', [
           (store_troop_gold, ':var_0', 'trp_player'),
           (ge, ':var_0', 100),
-        ], '100 pence.', [
+        ], '100 yen.', [
           (assign, '$temp', 100),
           (jump_to_menu, 'mnu_tournament_bet_confirm'),
         ]),
       ('bet_50_denars', [
           (store_troop_gold, ':var_0', 'trp_player'),
           (ge, ':var_0', 50),
-        ], '50 pence.', [
+        ], '50 yen.', [
           (assign, '$temp', 50),
           (jump_to_menu, 'mnu_tournament_bet_confirm'),
         ]),
       ('bet_20_denars', [
           (store_troop_gold, ':var_0', 'trp_player'),
           (ge, ':var_0', 20),
-        ], '20 pence.', [
+        ], '20 yen.', [
           (assign, '$temp', 20),
           (jump_to_menu, 'mnu_tournament_bet_confirm'),
         ]),
       ('bet_10_denars', [
           (store_troop_gold, ':var_0', 'trp_player'),
           (ge, ':var_0', 10),
-        ], '10 pence.', [
+        ], '10 yen.', [
           (assign, '$temp', 10),
           (jump_to_menu, 'mnu_tournament_bet_confirm'),
         ]),
       ('bet_5_denars', [
           (store_troop_gold, ':var_0', 'trp_player'),
           (ge, ':var_0', 5),
-        ], '5 pence.', [
+        ], '5 yen.', [
           (assign, '$temp', 5),
           (jump_to_menu, 'mnu_tournament_bet_confirm'),
         ]),
@@ -5915,7 +5915,7 @@ game_menus = [
         ]),
     ]),
 
-  ('tournament_bet_confirm', 0, 'If you bet {reg1} pence, you will earn {reg2} pence if you win the tournament. Is that all right?', 'none', [
+  ('tournament_bet_confirm', 0, 'If you bet {reg1} yen, you will earn {reg2} yen if you win the tournament. Is that all right?', 'none', [
       (call_script, 'script_get_win_amount_for_tournament_bet'),
       (assign, ':var_0', reg0),
       (val_mul, ':var_0', '$temp'),
@@ -6024,7 +6024,7 @@ game_menus = [
         ]),
     ]),
 
-  ('collect_taxes_complete', 512, "You've collected {reg3} pence in taxes from {s3}. {s19} will be expecting you to take the money to him.", 'none', [
+  ('collect_taxes_complete', 512, "You've collected {reg3} yen in taxes from {s3}. {s19} will be expecting you to take the money to him.", 'none', [
       (str_store_party_name, 3, '$current_town'),
       (quest_get_slot, ':var_0', 'qst_collect_taxes', 6),
       (str_store_troop_name, 19, ':var_0'),
@@ -6048,7 +6048,7 @@ game_menus = [
         ]),
     ]),
 
-  ('collect_taxes_failed', 512, "You could collect only {reg3} pence as tax from {s3} before the revolt broke out. {s1} won't be happy, but some silver will placate him better than nothing at all...", 'none', [
+  ('collect_taxes_failed', 512, "You could collect only {reg3} yen as tax from {s3} before the revolt broke out. {s1} won't be happy, but some silver will placate him better than nothing at all...", 'none', [
       (str_store_party_name, 3, '$current_town'),
       (quest_get_slot, ':var_0', 'qst_collect_taxes', 6),
       (str_store_troop_name, 1, ':var_0'),
@@ -6238,12 +6238,12 @@ game_menus = [
   ('train_peasants_against_bandits_attack_result', 4608, '{s9}', 'none', [
       (try_begin),
         (eq, '$g_battle_result', 1),
-        (str_store_string, 9, '@The Neds are broken!You have booted their baws good and proper.'),
+        (str_store_string, 9, '@The Chinpira are broken! You have sent them running back down the alley.'),
         (call_script, 'script_succeed_quest', 'qst_train_peasants_against_bandits'),
         (jump_to_menu, 'mnu_train_peasants_against_bandits_success'),
       (else_try),
         (call_script, 'script_fail_quest', 'qst_train_peasants_against_bandits'),
-        (str_store_string, 9, '@Try as you might, you could not defeat the Neds. Laughing, they burn the pub to the ground to punish the landlord, and then leave the burning building behind to go to Bonkers.'),
+        (str_store_string, 9, '@Try as you might, you could not defeat the Chinpira. Laughing, they wreck the izakaya to punish the owner and vanish into the neon night.'),
         (set_background_mesh, 'mesh_pic_looted_village'),
       (try_end),
     ],
@@ -6260,7 +6260,7 @@ game_menus = [
         ]),
     ]),
 
-  ('train_peasants_against_bandits_success', 512, "The Neds are shitin' it! Those few who remain run off with their dinners between their arse-cheeks, terrified of the pub and it's new-found champion. The landlord has little left in the way of wealth after his ordeal, but he offers you all you can eat and drink to show his gratitude.", 'none', [
+  ('train_peasants_against_bandits_success', 512, "The Chinpira panic and scatter down the side streets, terrified of the izakaya's new champion. The owner has little left to offer, but the neighborhood won't forget what you did.'s new-found champion. The landlord has little left in the way of wealth after his ordeal, but he offers you all you can eat and drink to show his gratitude.", 'none', [
       (party_clear, 'p_temp_party'),
       (call_script, 'script_end_quest', 'qst_train_peasants_against_bandits'),
       (call_script, 'script_change_player_relation_with_center', '$g_encountered_party', 4),
@@ -6332,7 +6332,7 @@ game_menus = [
         ]),
     ]),
 
-  ('center_reports', 0, 'Town Name: {s1}^Rent Income: {reg1} pence^Tariff Income: {reg2} pence^Food Stock: for {reg3} days', 'none', [
+  ('center_reports', 0, 'Town Name: {s1}^Rent Income: {reg1} yen^Tariff Income: {reg2} yen^Food Stock: for {reg3} days', 'none', [
       (party_get_slot, ':var_0', '$g_encountered_party', 53),
       (call_script, 'script_center_get_food_consumption', '$g_encountered_party'),
       (assign, ':var_1', reg0),
@@ -6533,21 +6533,21 @@ game_menus = [
           (assign, reg6, ':var_11'),
           (str_store_item_name, 4, ':var_9'),
           (str_store_party_name, 5, ':var_10'),
-          (str_store_string, 3, '@^Buying {s4} here and selling it at {s5} would bring a profit of {reg6} pence per item.{s3}'),
+          (str_store_string, 3, '@^Buying {s4} here and selling it at {s5} would bring a profit of {reg6} yen per item.{s3}'),
         (try_end),
         (try_begin),
           (ge, ':var_6', 0),
           (assign, reg6, ':var_8'),
           (str_store_item_name, 4, ':var_6'),
           (str_store_party_name, 5, ':var_7'),
-          (str_store_string, 3, '@^Buying {s4} here and selling it at {s5} would bring a profit of {reg6} pence per item.{s3}'),
+          (str_store_string, 3, '@^Buying {s4} here and selling it at {s5} would bring a profit of {reg6} yen per item.{s3}'),
         (try_end),
         (try_begin),
           (ge, ':var_3', 0),
           (assign, reg6, ':var_5'),
           (str_store_item_name, 4, ':var_3'),
           (str_store_party_name, 5, ':var_4'),
-          (str_store_string, 3, '@^Buying {s4} here and selling it at {s5} would bring a profit of {reg6} pence per item.{s3}'),
+          (str_store_string, 3, '@^Buying {s4} here and selling it at {s5} would bring a profit of {reg6} yen per item.{s3}'),
         (try_end),
         (str_store_string, 2, '@{reg3?You find:{s1} finds} out the following:^{s3}'),
       (try_end),
@@ -6558,7 +6558,7 @@ game_menus = [
         ]),
     ]),
 
-  ('sneak_into_town_suceeded', 0, 'Disguised in the overalls of a workie, you fool the Police and make your way into the place.', 'none', [],
+  ('sneak_into_town_suceeded', 0, 'Disguised in a dockworker jumpsuit, you slip past the Osaka Police and make your way into the district.', 'none', [],
     [
       ('continue', [], 'Continue...', [
           (assign, '$sneaked_into_town', 1),
@@ -6627,7 +6627,7 @@ game_menus = [
         ]),
     ]),
 
-  ('enemy_offer_ransom_for_prisoner', 0, '{s2} offers you a sum of {reg12} pence in silver if you are willing to sell him {s1}.', 'none', [
+  ('enemy_offer_ransom_for_prisoner', 0, '{s2} offers you a sum of {reg12} yen in silver if you are willing to sell him {s1}.', 'none', [
       (call_script, 'script_calculate_ransom_amount_for_troop', '$g_ransom_offer_troop'),
       (assign, reg12, reg0),
       (str_store_troop_name, 1, '$g_ransom_offer_troop'),
@@ -7550,7 +7550,7 @@ game_menus = [
         ]),
     ]),
 
-  ('notification_one_faction_left', 0, 'Glasgow Conquered by One Faction^^{s1} has defeated all rivals and stands as the sole kingdom.', 'none', [
+  ('notification_one_faction_left', 0, 'Osaka Conquered by One Faction^^{s1} has defeated all rivals and stands as the sole kingdom.', 'none', [
       (str_store_faction_name, 1, '$g_notification_menu_var1'),
       (set_fixed_point_multiplier, 100),
       (position_set_x, 0, 65),
