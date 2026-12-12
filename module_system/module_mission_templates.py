@@ -7,6 +7,96 @@ from header_music import *
 from header_items import *
 from module_constants import *
 
+from header_triggers import *
+
+# QoL: Battle Continuation & Free Death Camera triggers
+gosc_deathcam_init = (
+  ti_before_mission_start, 0, 0, [],
+  [
+    (assign, '$g_dmod_camera_active', 0),
+    (assign, '$g_dmod_battle_cont', 0),
+  ])
+
+gosc_deathcam_activate = (
+  0, 0, ti_once,
+  [
+    (main_hero_fallen),
+  ],
+  [
+    (assign, ':allies', 0),
+    (try_for_agents, ':agent'),
+      (agent_is_alive, ':agent'),
+      (agent_is_human, ':agent'),
+      (agent_is_ally, ':agent'),
+      (val_add, ':allies', 1),
+    (try_end),
+    (gt, ':allies', 0),
+    (assign, '$g_dmod_battle_cont', 1),
+    (assign, '$g_dmod_camera_active', 1),
+    (display_message, '@You have been knocked out! Battle continues -- WASD/Arrows: move camera, Q/E: down/up, Shift: fast, TAB: retreat.', 0xFFFFAA00),
+    (mission_cam_get_position, pos47),
+    (position_move_z, pos47, 200),
+    (mission_cam_set_mode, 1),
+    (mission_cam_set_position, pos47),
+  ])
+
+gosc_deathcam_control = (
+  0, 0, 0,
+  [
+    (main_hero_fallen),
+    (eq, '$g_dmod_camera_active', 1),
+  ],
+  [
+    (assign, ':spd', 35),
+    (try_begin),
+      (key_is_down, key_left_shift),
+      (assign, ':spd', 100),
+    (try_end),
+    (store_mul, ':neg_spd', ':spd', -1),
+    (mission_cam_get_position, pos47),
+    (try_begin),
+      (this_or_next|key_is_down, key_w),
+      (key_is_down, key_up),
+      (position_move_y, pos47, ':spd'),
+    (try_end),
+    (try_begin),
+      (this_or_next|key_is_down, key_s),
+      (key_is_down, key_down),
+      (position_move_y, pos47, ':neg_spd'),
+    (try_end),
+    (try_begin),
+      (this_or_next|key_is_down, key_d),
+      (key_is_down, key_right),
+      (position_move_x, pos47, ':spd'),
+    (try_end),
+    (try_begin),
+      (this_or_next|key_is_down, key_a),
+      (key_is_down, key_left),
+      (position_move_x, pos47, ':neg_spd'),
+    (try_end),
+    (try_begin),
+      (this_or_next|key_is_down, key_e),
+      (key_is_down, key_space),
+      (position_move_z, pos47, ':spd'),
+    (try_end),
+    (try_begin),
+      (this_or_next|key_is_down, key_q),
+      (key_is_down, key_left_control),
+      (position_move_z, pos47, ':neg_spd'),
+    (try_end),
+    (mission_cam_set_position, pos47),
+  ])
+
+gosc_deathcam_tab = (
+  ti_tab_pressed, 0, 0,
+  [
+    (main_hero_fallen),
+    (eq, '$battle_won', 0),
+  ],
+  [
+    (question_box, 'str_do_you_want_to_retreat'),
+  ])
+
 mission_templates = [
   ('town_default', 0, -1, 'Default town visit',
     [
@@ -876,7 +966,6 @@ mission_templates = [
           (store_mission_timer_a, reg1),
           (ge, reg1, 10),
           (all_enemies_defeated, 5),
-          (neg|main_hero_fallen, 0),
           (set_mission_result, 1),
           (display_message, 'str_msg_battle_won'),
           (assign, '$battle_won', 1),
@@ -896,6 +985,14 @@ mission_templates = [
       (1, 4, ti_once,
         [
           (main_hero_fallen),
+          (assign, ':allies_alive', 0),
+          (try_for_agents, ':ag'),
+            (agent_is_alive, ':ag'),
+            (agent_is_human, ':ag'),
+            (agent_is_ally, ':ag'),
+            (val_add, ':allies_alive', 1),
+          (try_end),
+          (eq, ':allies_alive', 0),
         ],
         [
           (assign, '$pin_player_fallen', 1),
@@ -939,6 +1036,10 @@ mission_templates = [
           (eq, '$g_presentation_battle_active', 1),
           (call_script, 'script_update_order_panel_statistics_and_map'),
         ]),
+      gosc_deathcam_init,
+      gosc_deathcam_activate,
+      gosc_deathcam_control,
+      gosc_deathcam_tab,
     ]),
 
   ('village_attack_bandits', 2, 8, 'You lead your men to battle.',
@@ -1134,7 +1235,6 @@ mission_templates = [
           (store_mission_timer_a, reg1),
           (ge, reg1, 10),
           (all_enemies_defeated, 5),
-          (neg|main_hero_fallen, 0),
           (set_mission_result, 1),
           (display_message, 'str_msg_battle_won'),
           (assign, '$battle_won', 1),
@@ -1159,6 +1259,14 @@ mission_templates = [
       (1, 4, ti_once,
         [
           (main_hero_fallen),
+          (assign, ':allies_alive', 0),
+          (try_for_agents, ':ag'),
+            (agent_is_alive, ':ag'),
+            (agent_is_human, ':ag'),
+            (agent_is_ally, ':ag'),
+            (val_add, ':allies_alive', 1),
+          (try_end),
+          (eq, ':allies_alive', 0),
         ],
         [
           (assign, '$pin_player_fallen', 1),
@@ -1186,6 +1294,10 @@ mission_templates = [
           (eq, '$g_presentation_battle_active', 1),
           (call_script, 'script_update_order_panel_statistics_and_map'),
         ]),
+      gosc_deathcam_init,
+      gosc_deathcam_activate,
+      gosc_deathcam_control,
+      gosc_deathcam_tab,
     ]),
 
   ('besiege_inner_battle_castle', 2, -1, 'You attack the walls of the castle...',
@@ -1493,7 +1605,6 @@ mission_templates = [
           (store_mission_timer_a, reg1),
           (ge, reg1, 10),
           (all_enemies_defeated, 2),
-          (neg|main_hero_fallen, 0),
           (set_mission_result, 1),
           (display_message, 'str_msg_battle_won'),
           (assign, '$battle_won', 1),
@@ -1515,6 +1626,14 @@ mission_templates = [
       (1, 4, ti_once,
         [
           (main_hero_fallen),
+          (assign, ':allies_alive', 0),
+          (try_for_agents, ':ag'),
+            (agent_is_alive, ':ag'),
+            (agent_is_human, ':ag'),
+            (agent_is_ally, ':ag'),
+            (val_add, ':allies_alive', 1),
+          (try_end),
+          (eq, ':allies_alive', 0),
         ],
         [
           (assign, '$pin_player_fallen', 1),
@@ -1542,6 +1661,10 @@ mission_templates = [
         [
           (display_message, 'str_use_baggage_for_inventory'),
         ]),
+      gosc_deathcam_init,
+      gosc_deathcam_activate,
+      gosc_deathcam_control,
+      gosc_deathcam_tab,
     ]),
 
   ('castle_attack_walls_belfry', 2, -1, 'You attack the walls of the castle...',
@@ -1721,7 +1844,6 @@ mission_templates = [
           (store_mission_timer_a, reg1),
           (ge, reg1, 10),
           (all_enemies_defeated, 5),
-          (neg|main_hero_fallen, 0),
           (set_mission_result, 1),
           (display_message, 'str_msg_battle_won'),
           (assign, '$battle_won', 1),
@@ -1755,6 +1877,14 @@ mission_templates = [
       (1, 4, ti_once,
         [
           (main_hero_fallen),
+          (assign, ':allies_alive', 0),
+          (try_for_agents, ':ag'),
+            (agent_is_alive, ':ag'),
+            (agent_is_human, ':ag'),
+            (agent_is_ally, ':ag'),
+            (val_add, ':allies_alive', 1),
+          (try_end),
+          (eq, ':allies_alive', 0),
         ],
         [
           (assign, '$pin_player_fallen', 1),
@@ -1813,6 +1943,10 @@ mission_templates = [
           (call_script, 'script_cf_siege_assign_men_to_belfry'),
         ],
         []),
+      gosc_deathcam_init,
+      gosc_deathcam_activate,
+      gosc_deathcam_control,
+      gosc_deathcam_tab,
     ]),
 
   ('castle_attack_walls_ladder', 2, -1, 'You attack the walls of the castle...',
@@ -1982,7 +2116,6 @@ mission_templates = [
           (store_mission_timer_a, reg1),
           (ge, reg1, 10),
           (all_enemies_defeated, 5),
-          (neg|main_hero_fallen, 0),
           (set_mission_result, 1),
           (display_message, 'str_msg_battle_won'),
           (assign, '$battle_won', 1),
@@ -2016,6 +2149,14 @@ mission_templates = [
       (1, 4, ti_once,
         [
           (main_hero_fallen),
+          (assign, ':allies_alive', 0),
+          (try_for_agents, ':ag'),
+            (agent_is_alive, ':ag'),
+            (agent_is_human, ':ag'),
+            (agent_is_ally, ':ag'),
+            (val_add, ':allies_alive', 1),
+          (try_end),
+          (eq, ':allies_alive', 0),
         ],
         [
           (assign, '$pin_player_fallen', 1),
@@ -2052,6 +2193,10 @@ mission_templates = [
           (display_message, 'str_cant_use_inventory_now'),
         ],
         []),
+      gosc_deathcam_init,
+      gosc_deathcam_activate,
+      gosc_deathcam_control,
+      gosc_deathcam_tab,
     ]),
 
   ('castle_visit', 0, -1, 'Castle visit',

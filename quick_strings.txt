@@ -1,4 +1,4 @@
-545
+546
 qstr_Next_Page Next_Page
 qstr_Candidate_#1:_{s1} Candidate_#1:_{s1}
 qstr_Candidate_#2:_{s1} Candidate_#2:_{s1}
@@ -234,6 +234,7 @@ qstr_You_raid_the_chest_f You_raid_the_chest,_finding_a_ton_of_cash_in_many_diff
 qstr_The_chest_contains_n The_chest_contains_nothing_but_a_book_which_seems_to_be_written_in_another_language,_or_in_code.__Some_sort_of_Satanic_Bible?__It's_hard_to_tell.__Maybe_someone_you_meet_will_know...
 qstr_You_find_a_note._It_ You_find_a_note._It_says:_OUR_HOUR_APPROACHETH._WHEN_FLANGED,_THE_LAZY_GOD_OF_DRUNKENNESS_AWAKES,_HE_WILL_FINISH_THIS_MOD_EVENTUALLY...__A_feeling_of_disgust_at_his_arrogance_and_laziness_fills_you.
 qstr_Cannot_leave_now. Cannot_leave_now.
+qstr_You_have_been_knocke You_have_been_knocked_out!_Battle_continues_--_WASD/Arrows:_move_camera,_Q/E:_down/up,_Shift:_fast,_TAB:_retreat.
 qstr_Tutorial Tutorial
 qstr_You_must_stay_behind You_must_stay_behind_the_line_on_the_ground!_Point_is_not_counted.
 qstr_{s4}:_M{reg3}_2M{reg {s4}:_M{reg3},_2M{reg4},_PC{reg5},_2PC{reg6},_PM{reg7}
