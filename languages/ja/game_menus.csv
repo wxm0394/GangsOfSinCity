@@ -1,0 +1,1167 @@
+menu_start_game_1|大阪へようこそ。難波や西成のネオン街に出かける前に、あなたが何者であるかを教えてください。
+mno_start_male|...ああ、娘みたいだね、なんて言ってるの？
+mno_start_female|いや、でも、ああ、あなたの喉を正しく起動してください、イェーパイ！
+mno_go_back|生意気な野郎。  クソッ、もう休みだ。
+menu_start_phase_2|大阪で大変な夜を過ごした後、あなたは道頓堀の裏路地で目を覚まし、無一文になり、自分の名を上げたくてうずうずしていました。 5 つの敵対する勢力が都市を分断しており、通りはそれらを征服するのに十分な大胆な者のものです。
+mno_continue|続けて...
+mno_tutorial_cheat|浮気！
+menu_start_game_3|大阪カスタムバトル — ライブ勢力名簿^^あなたの勢力:{s1}^敵の勢力:{s2}^戦闘規模:{s3}^戦場:{s4}
+mno_cb_cycle_player_fac|派閥を変更する ({s1})
+mno_cb_cycle_enemy_fac|敵の勢力を変更 ({s2})
+mno_cb_cycle_size|戦闘サイズの変更 ({s3})
+mno_cb_cycle_scene|戦場を変更 ({s4})
+mno_cb_start_battle|大阪カスタムバトル開始！
+mno_choose_scene|シーンセレクター
+mno_go_back|戻る
+menu_tutorial|いつものように、地元の人々が武器を使って訓練しているジムに近づきます。ここで練習することはできますが、WWE の動きを試みると徹底的に嘲笑されるでしょう。
+mno_tutorial_1|チュートリアル #1: 基本的な動きと武器の選択。{s1}
+mno_tutorial_2|チュートリアル #2: 盾を使って戦う。{s2}
+mno_tutorial_3|チュートリアル #3: シールドなしで戦う。{s3}
+mno_tutorial_3b|チュートリアル 3b
+mno_tutorial_4|チュートリアル #4: 馬に乗る。{s4}
+mno_tutorial_5|チュートリアル #5: 兵士の一団を指揮する。{s5}
+mno_go_back_dot|戻ってください。
+menu_reports|キャラクター名声:{reg5}^名誉評価:{reg6}^パーティー士気:{reg8}^パーティー人数制限:{reg7}^
+mno_cheat_faction_orders|チート: 派閥の命令。
+mno_view_character_report|キャラクターレポートを表示します。
+mno_view_party_size_report|パーティの規模レポートを表示します。
+mno_view_morale_report|党の士気レポートを表示します。
+mno_view_character_report|NPCのステータスチェック。
+mno_view_faction_relations_report|派閥関係レポートを表示します。
+mno_resume_travelling|旅行を再開します。
+menu_custom_battle_2|{s16}
+mno_custom_battle_go|バトル開始！
+mno_leave_custom_battle_2|セットアップに戻る
+menu_custom_battle_end|戦いは終わった。{s1}あなたの側は{reg5}人の敵をノックアウトし、{reg6}を失いました。あなたは個人的に{reg7}人の男性を殴りました。
+mno_continue|続けてください。
+menu_start_character_1|あなたは何年も前に生まれましたが、まったく成長していないとしても、あまり成長していません。あなたのお父さんは...
+mno_start_noble|検察会計。
+mno_start_merchant|保守党の有権者。
+mno_start_guard|警察官。
+mno_start_forester|ソージャー。
+mno_start_nomad|ジプシー。
+mno_start_thief|アルキーです。
+mno_go_back|戻る
+menu_start_character_2|{s10}^^あなたは、テレビを見ることができるようになるとすぐに、世界について学び始めました。あなたは幼少期を次のように過ごしました...
+mno_page|学生です。
+mno_apprentice|YTSの男の子です。
+mno_stockboy|GAMEの店員。
+mno_urchin|通りのチンピラ。
+mno_nomad|ジプシーの子供。
+mno_go_back|戻ってください。
+menu_start_character_3|{s11}^^そして、若者として、いつものことですが、人生はさらに悪化しました。あなたは...になった
+mno_squire|警察官。
+mno_lady|婦人警官。
+mno_troubadour|バンドの歌手。
+mno_student|修士課程の学生です。
+mno_peddler|麻薬の売人。
+mno_craftsman|造船所の暴走族。
+mno_poacher|たかり屋。
+mno_go_back|戻ってください。
+menu_start_character_4|{s12}^^しかしすぐに信用危機に見舞われ、あなたは独立することを決意しました。この決断を下した理由は...
+mno_revenge|共産主義の苦悩。
+mno_death|DVDの紛失。
+mno_wanderlust|お酒。
+mno_disown|家から追い出される。
+mno_greed|ファニーと現金への欲望。
+mno_go_back|戻ってください。
+menu_choose_skill|{s13}
+mno_begin_adventuring|大阪へ向かいます！
+mno_go_back_dot|戻ってください。
+menu_past_life_explanation|{s3}
+mno_view_next|{s5}
+mno_continue|続けて...
+mno_go_back_dot|戻ってください。
+menu_auto_return|このメニューは自動的に呼び出し元に戻ります。
+menu_morale_report|{s1}
+mno_continue|続けて...
+menu_faction_orders|{s9}
+mno_faction_orders_next_faction|次の派閥を選択します。
+mno_faction_orders_defend|フォースディフェンス。
+mno_faction_orders_gather|軍隊を強制的に集めます。
+mno_faction_orders_increase_time|最後の攻撃時間を24時間延長します。
+mno_faction_orders_rethink|再考を強いてください。
+mno_faction_orders_rethink_all|すべての派閥に再考を強制する。
+mno_go_back_dot|戻ってください。
+menu_character_report|{s9}
+mno_continue|続けて...
+menu_party_size_report|{s1}
+mno_continue|続けて...
+menu_faction_relations_report|{s1}
+mno_continue|続けて...
+menu_camp|あなたはキャンプを設営しました。あなたは何をしたいですか？
+mno_camp_action_1|チート: 歩き回ってください。
+mno_camp_action|何か。
+mno_camp_wait_here|ブートについてはヒン。
+mno_camp_cheat|チートメニュー！
+mno_resume_travelling|Git が動いています。
+menu_camp_cheat|チートを選択してください:
+mno_camp_cheat_1|プレイヤーの名声を高めます。
+mno_camp_action_4|キャンプメニューに戻ります。
+menu_camp_action|アクションを選択してください:
+mno_camp_recruit_prisoners|囚人たちをあなたのギャングに強制的に参加させます。
+mno_action_read_book|読む本を選択してください（学生みたいに）。
+mno_action_modify_banner|チート: バナーを変更します。
+mno_action_retire|嫌な奴から引退してください。
+mno_camp_action_4|キャンプメニューに戻ります。
+menu_camp_recruit_prisoners|少し触らせてもらえるなら、囚人たちに大阪の酒を勧めます。{s18}
+mno_camp_recruit_prisoners_accept|持って行ってください。
+mno_camp_recruit_prisoners_reject|それらを拒否してください。
+mno_continue|戻ってください。
+menu_camp_no_prisoners|募集できる囚人はいません。
+mno_continue|続けて...
+menu_camp_action_read_book|読む本を選択してください:
+mno_action_read_book_1|{s1}.
+mno_action_read_book_2|{s1}.
+mno_action_read_book_3|{s1}.
+mno_action_read_book_4|{s1}.
+mno_action_read_book_5|{s1}.
+mno_action_read_book_6|{s1}.
+mno_action_read_book_7|{s1}.
+mno_camp_action_4|キャンプメニューに戻ります。
+menu_camp_action_read_book_start|{s1}
+mno_continue|続けて...
+menu_retirement_verify|あなたは{reg0}日目です。あなたの現在の運勢は{reg1}です。本当に退職してもよろしいですか？
+mno_retire_yes|はい。
+mno_retire_no|いいえ。
+menu_end_game|決断が下され、あなたはばかげたライフスタイルを放棄し、民間のパートナーと落ち着く決意をします。あなたは武器と麻薬を売り払い、年金基金の残りをかき集めて、老人ホームに乗り込みます...
+mno_end_game_bye|別れ。
+menu_pay_day|{s1}.
+mno_continue|続けて...
+menu_cattle_herd|あなたは、鞭打ちをしている女性の束に遭遇します。
+mno_cattle_drive_away|車に乗せてもらえることを期待して、娘たちを追っていきます。
+mno_cattle_stop|お嬢さんたちに少し待ってと言ってください。
+mno_cattle_kill|あなたの穂を少し剃ってください。
+mno_leave|離れる。
+menu_cattle_herd_kill|何匹のバードをシャグしたいですか？
+mno_cattle_kill_1|1つ。
+mno_cattle_kill_2|二。
+mno_cattle_kill_3|三つ。
+mno_cattle_kill_4|4つ目。
+mno_cattle_kill_5|五。
+mno_go_back_dot|戻ってください。
+menu_cattle_herd_kill_end|これは読まないほうがいいよ。
+menu_arena_duel_fight|あなたとあなたの対戦相手は名誉のために戦う準備をしています。
+mno_continue|続けて...
+menu_simple_encounter|{s2}{reg10}の選手が{reg11}との戦いに適しています。  ひどいよ、相棒。
+mno_encounter_attack|インタエ・サムを入手してください。
+mno_encounter_order_attack|あなた抜きで攻撃するよう部下たちに命令してください。腰が悪いと伝えてください。
+mno_encounter_leave|いや、相棒。私はオフスキーです。
+mno_encounter_retreat|仲間をマルキーに任せて逃げましょう。
+mno_encounter_surrender|降伏。
+menu_encounter_retreat_confirm|最も良心がない党員 ({reg2}) として、{reg3?you devise:{s3}は、あなたとあなたの息子たちを命からがら逃げ出し、{reg4}の若者たちを残して彼らを追い出す計画を立てます。
+mno_leave_behind|続けてください。面白いでしょうね。
+mno_dont_leave_behind|いや、相棒。ウィー・デイビーのお母さんには、私が彼の面倒を見るとは言いません。
+menu_encounter_retreat|あなたは、自分たちの部下{reg4}に、彼らが自分たちの尻を引き渡されることをよく知っていて、攻撃するように言います。
+mno_continue|続けて...
+menu_order_attack_begin|君たちの若者たちは少し戦おうとしているんだ。
+mno_order_attack_begin|クソくらえ、クソッ！
+mno_call_back|折り返し電話してください。
+menu_order_attack_2|{s4}^^あなたの死傷者:{s8}^^敵の死傷者:{s9}
+mno_order_attack_continue|若者たちに戦い続けるよう命じてください。
+mno_order_retreat|彼らに全力で逃げるように言いなさい。
+mno_continue|続けて...
+menu_battle_debrief|{s11}^^あなたの死傷者:{s8}{s10}^^敵の死傷者:{s9}
+mno_continue|続けて...
+menu_total_victory|これは読まないほうがいいです...{s9}
+mno_continue|続けて...
+menu_enemy_slipped_away|{s17}
+mno_continue|続けて...
+menu_total_defeat|これは読まないほうがいいよ...
+menu_permanent_damage|{s0}
+mno_s0|{s0}
+menu_pre_join|{s2}と{s1}の間に大きなラミーに遭遇します。あなたはそう決めます...
+mno_pre_join_help_attackers|{s2}と並んで立ち往生してください。
+mno_pre_join_help_defenders|{s1}を手伝ってください。
+mno_pre_join_leave|しばらく様子を見て、豚が現れる前に逃げましょう。
+menu_join_battle|あなたは{s1}に対して{s2}を助けています。あなたには、{reg11}との戦いに適した{reg10}人がいます。
+mno_join_attack|アタックサム！
+mno_join_order_attack|あなたが見ている間、若者たちに味方と一緒に攻撃するように命令し、笑ってください。
+mno_join_leave|完全なファンギナのように逃げてください。
+menu_join_order_attack|{s4}^^あなたの死傷者:{s8}^^味方の死傷者:{s9}^^敵の死傷者:{s10}
+mno_continue|続けて...
+menu_zendar|人民宮殿に入ります。
+mno_zendar_enter| 
+mno_zendar_tavern| 
+mno_zendar_merchant| 
+mno_zendar_arena| 
+mno_town_1_leave| 
+menu_salt_mine|森の奥へ進むと、木々が間引き始め、風は虚ろで悲しげな音色を帯びてきます。あなたは、今では探検しようとする人がほとんどいない場所に近づいています。かつて大阪都市圏にサービスを提供していた発電所ですが、多くの人が亡くなった恐ろしい火災以来放棄されました。君の若者たちは君の中について来ないだろう。彼らはそれをレンガ造りにしている。  注: 自分の信じられないほどの愚かさと無力さのせいでこのシーンで行き詰まった場合は、Tab キーを押して終了してください。
+mno_enter|入力。
+mno_leave|離れる。
+menu_four_ways_inn|フォー・ウェイズ・インに到着します。
+mno_enter|入力。
+mno_leave|離れる。
+menu_test_scene|テストシーンに入ります。
+mno_enter|入力。
+mno_leave|離れる。
+menu_battlefields|フィールドを選択してください...
+mno_enter_f1|フィールド1
+mno_enter_f2|フィールド2
+mno_enter_f3|フィールド3
+mno_enter_f4|フィールド4
+mno_enter_f5|フィールド5
+mno_leave|離れる。
+menu_dhorak_keep|不毛の荒野を見下ろす山賊の拠点であるドーラック砦。
+mno_enter|入力。
+mno_leave|離れる。
+menu_join_siege_outside|{s1}は{s2}による攻撃を受けています。
+mno_approach_besiegers|包囲キャンプに近づきます。
+mno_pass_through_siege|包囲線を通過し、{s1}に入ります。
+mno_leave|離れる。
+menu_cut_siege_without_fight|誰も知らない近道を通ってこっそり侵入します。
+mno_continue|続けて...
+menu_besiegers_camp_with_allies|{s1}は引き続き攻撃を受けています。{s2}の男性たちはカラオケで休憩中です。あなたとあなたの男性は歓迎されています。
+mno_talk_to_siege_commander|リーダーに会えるように頼んでください。
+mno_join_siege_with_allies|次の攻撃に参加してください。
+mno_join_siege_stay_back|あなたが酔っている間に、若者たちに次の襲撃に参加するように命令してください。
+mno_leave|離れる。
+menu_castle_outside|あなたは外にいる{s2}。{s11}{s3}{s4}
+mno_approach_gates|これらの通りに近づいてください。
+mno_town_sneak|立派な社会人に変装して潜入してみます。
+mno_castle_start_siege|{reg6?town:castle}を攻撃します。
+mno_cheat_castle_start_siege|チート:{reg6?town:castle}を包囲する ...
+mno_castle_leave|離れる。
+mno_castle_cheat_interior|浮気！インテリア。
+mno_castle_cheat_exterior|浮気！外観。
+mno_castle_cheat_town_walls|浮気！市壁。
+menu_castle_guard|あなたはそのエリアに近づきます。ここであなたは不安を感じます。
+mno_request_shelter|エリアに入ります。
+mno_request_meeting_commander|このエリアのボスとの面会をリクエストしてください。
+mno_guard_leave|離れる。
+menu_castle_entry_granted|あなたは誰にも邪魔されずになんとかエリアに入ることができます。
+mno_continue|続けて...
+menu_castle_entry_denied|ASBO の 1 つがこのエリアに近づくことを禁止しています。これ以上近づくと深刻な問題が発生します。
+mno_continue|続けて...
+menu_castle_meeting|誰と話したいですか?
+mno_guard_meet_s5|{s5}.
+mno_guard_meet_s5|{s5}.
+mno_guard_meet_s5|{s5}.
+mno_guard_meet_s5|{s5}.
+mno_forget_it|ああ、くそー。
+menu_castle_meeting_selected|これらの通りのボスとの面会を求めるあなたの要求はパブを通じて伝えられ、最終的に{s6}は中立地域で面会することに同意します。
+mno_continue|続けて...
+menu_castle_besiege|あなたは{s1}を攻撃しています。{s2}{s3}
+mno_siege_request_meeting|これらの通りのボスとの会合を求めてください。
+mno_wait_24_hours|明日まで待ってください。
+mno_castle_lead_attack|暴動を始めましょう。
+mno_attack_stay_back|あなたが下がっている間、若者たちに攻撃するように命令してください...
+mno_build_ladders|恐れずに攻撃できるほど酔ってください。
+mno_build_siege_tower|攻城塔を建てます。
+mno_cheat_castle_lead_attack|チート: インスタントビルド装備。
+mno_lift_siege|その場を離れてください。
+menu_siege_attack_meets_sally|守備側があなたと戦うために出てきます。
+mno_continue|続けて...
+menu_castle_besiege_inner_battle|{s1}
+mno_continue|続けて...
+menu_construct_ladders|酒耐性が最も高いパーティーメンバー ({reg2}) として、{reg3?you estimate:{s3}は、最高のパフォーマンスで戦えるほど酔うまでに{reg4}時間かかると推定しています。
+mno_build_ladders_cont|やってみろよ。
+mno_go_back|戻ってください。
+menu_construct_siege_tower|最も高い臆病評価 ({reg2}) を持つパーティーメンバーとして、{reg3?you estimate:{s3}は、十分な勇気を得るには{reg4}時間かかると推定しています。
+mno_build_siege_tower_cont|構築を開始します。
+mno_go_back|戻ってください。
+menu_castle_attack_walls_simulate|{s4}^^あなたの死傷者:{s8}^^敵の死傷者:{s9}
+mno_continue|続けて...
+menu_castle_attack_walls_with_allies_simulate|{s4}^^あなたの死傷者:{s8}^^味方の死傷者:{s9}^^敵の死傷者:{s10}
+mno_continue|続けて...
+menu_castle_taken_by_friends|ここには何も見るべきものはありません。
+menu_castle_taken|{s3}はあなたの軍隊の手に落ち、あなたはその地域を完全に制御できるようになりました。{reg1? It would seem that there is nothing stopping you from taking these streets for yourself...:}
+mno_continue|続けて...
+menu_castle_taken_2|{s3}はあなたの軍隊の手に落ち、あなたはその場所を完全に制御できるようになりました。あなたの勝利について{s9}に知らせる時が来ました。{s5}
+mno_castle_taken_claim|{s3}を獲得するようリクエストしてください。
+mno_castle_taken_no_claim|見返りを求めないでください。
+menu_requested_castle_granted_to_player|ソーシャルワーカー{s3}からメッセージを受け取ります。^^{reg4?She:He}は、あなたは完全に負けであり、全員の時間と労力の無駄であると判断し、自分でチャンスをつかむためにあなたを解放しました。
+mno_continue|続けてください。
+menu_requested_castle_granted_to_another|君主{s3}からメッセージを受け取ります。^^「{s2}の攻略におけるあなたの勇敢な努力を聞いて、とてもうれしく思いました。あなたの勝利は私たち全員の心を喜ばせました。また、あなたは私に城の所有権を与えてほしいと要求しましたが、あなたはすでに私の領地に重要な土地を所有しているため、それは私には叶えられないのではないかと心配しています。代わりに、あなたのキャンペーン費用として{reg6}円を送金しましたが、{s2}円は{s5}に譲ります。」
+mno_accept_decision|決定を受け入れます。
+mno_leave_faction|あなたは不当な扱いを受けました！君主への誓いを放棄してください！
+menu_leave_faction|宣誓を放棄することは重大な行為です。あなたの領主はあなたを非難し、あなたの土地と所有物を没収するかもしれません。ただし、あなたが自分の意志でそれらを返した場合、彼は戦わずして裏切りを放置する可能性があります。
+mno_leave_faction_give_back|宣誓を放棄し、所有物を放棄してください。
+mno_leave_faction_hold|誓いを放棄し、{s2}を含む自分の土地を保持してください。
+mno_leave_faction_cancel|忠実さを保ち、決定を受け入れてください。
+menu_give_center_to_player|あなたの領主はあなたの領土を拡張することを申し出ています!{s1}は、あなたの忠実な奉仕の対価として{s2}をあなたの所有物に加えて喜んで与えるという言葉を送ります。あなたの答えは何ですか?
+mno_give_center_to_player_accept|申し出を受け入れます。
+mno_give_center_to_player_reject|拒否する。あなたは{s2}を保持することに興味がありません。
+menu_give_center_to_player_2|簡単な儀式を経て、あなたは{s2}{reg3? and its bound village {s4}:} の新しい領主として正式に確認されます。{reg3?They:It}はあなたの領土の重要な一部となるでしょう。そこでは、個人の不動産から地代や収入を請求したり、民衆から兵士を徴兵したり、必要に応じて土地を管理したりできるようになりました。しかし、法と秩序の維持だけでなく、領地や国民を危害から守ることも求められます。
+mno_continue|続けて...
+menu_oath_fulfilled|あなたは{s1}と一定期間奉仕する契約を結んでいます。契約は終了しました。あなたは何をしますか？
+mno_renew_oath|{s1}との契約をもう 1 か月間更新してください。
+mno_dont_renew_oath|束縛から解放されましょう。
+menu_siege_started_defender|{s1} is launching an assault against {s2}. You have {reg10} troops fit for battle against the enemy's {reg11}. You decide to...
+mno_siege_defender_join_battle|戦いに参加してください。
+mno_siege_defender_troops_join_battle|あなたがリラックスしている間、若者たちには立ち往生するように伝えてください。
+menu_siege_join_defense|{s4}^^あなたの死傷者:{s8}^^味方の死傷者:{s9}^^敵の死傷者:{s10}
+mno_continue|続けて...
+menu_enter_your_own_castle|あなたが近づくと、地元の人たちがあなたを見つけ、歓迎し、{lord/lady}のために酒を飲み始めます。
+mno_continue|続けて...
+menu_village|{s10}{s11}{s6}{s7}
+mno_village_manage|:).
+mno_recruit_volunteers|何人かの若者を募集します。
+mno_village_center|居酒屋の駐車場へ行きます。
+mno_village_talk_elder|地元のボス（村の長老）と話します。
+mno_village_buy_food|バーテンダーからスクランを購入します。
+mno_village_attack_bandits|野蛮人を攻撃してください！
+mno_village_wait|このパブでベンダーに行ってください。
+mno_collect_taxes_qst|{s1}により{reg5?Continue collecting taxes:Collect taxes}。
+mno_train_peasants_against_bandits_qst|農民を訓練します。
+mno_village_hostile_action|女のように行動してください。
+mno_village_reports|浮気！レポートを表示します。
+mno_village_leave|離れてください...
+menu_village_hostile_action|どんな卑劣な行動を考えていましたか？
+mno_village_take_food|バーテンダーに無料の食べ物と飲み物を提供するよう強制します。
+mno_village_steal_cattle|地元の男たちの妻やガールフレンドとチャットしましょう。
+mno_village_loot|パブをゴミ箱にして、クソ野郎を焼き払ってください。
+mno_forget_it|どうでも。
+menu_recruit_volunteers|{s18}
+mno_continue|続けて...
+mno_recruit_them|募集します({reg6}円)。
+mno_forget_it|どうでも。
+menu_village_hunt_down_fugitive_defeated|逃亡者からの激しい一撃であなたは地面に叩きつけられ、視界が回転して暗転します。時間が経ちます。再び目を開けると、体はボロボロで血まみれになっていますが、幸いなことに致命的な傷はないようです。
+mno_continue|続けて...
+menu_village_infest_bandits_result|{s9}
+mno_continue|続けて...
+menu_village_infestation_removed|歌にふさわしいパブの乱闘で、あなたとあなたの仲間はろくでなしどもをラウンジから追い出し、老人たちが再び安全にドミノ倒しできるようにします。世界的な金融崩壊の後、家主には富がほとんど残されていませんが、見つけられるものはすべて提供しています。
+mno_village_bandits_defeated_accept|彼の最後の持ち物を持って行きましょう。
+mno_village_bandits_defeated_cont|独善的かつ独善的な表情で拒否する。
+menu_center_manage|{s19}^{reg6?^^You are currently building {s7}。建物は{reg8}日{reg9?s:}後に完成します。:}
+mno_center_build_manor|荘園を建てる。
+mno_center_build_fish_pond|工場を建てます。
+mno_center_build_watch_tower|監視塔を建てます。
+mno_center_build_school|学校を建てましょう。
+mno_center_build_messenger_post|メッセンジャーポストを構築します。
+mno_center_build_prisoner_tower|囚人の塔を建てます。
+mno_go_back_dot|戻ってください。
+menu_center_improve|{s19}レンガ積みの GNVQ を持つパーティーメンバー ({reg2}) として、{reg3?you reckon:{s3}は、{s4}を建設するには{reg5}円かかり、{reg6}日かかると考えています。
+mno_improve_cont|続けてください。
+mno_forget_it|忘れて。
+mno_improve_not_enough_gold|それには十分なお金がありません。
+menu_town_bandits_failed|{s4} {s5}
+mno_continue|続けて...
+menu_town_bandits_succeeded|酔っぱらった野郎どもと同じように、ケツの穴があなたの前に倒れるのです！間もなく、攻撃者のほとんどが意識不明、半意識、またはエクシーズのせいで意識が高まった状態で横たわる中、あなたは一人で路上に立っています。彼らの記録を検索すると、以前の刺し傷の被害者のものと思われる現金が見つかりました。それとも、あなたの夜にふさわしい終わりを用意したい誰かが彼らに与えたのでしょうか?
+mno_continue|続けて...
+menu_village_steal_cattle_confirm|顔の傷が最も少ないメンバー ({reg2}) として、{reg3?you reckon:{s1}は、{reg4}人の男の芽を盗むことができると考えています。
+mno_village_steal_cattle_confirm|続けてください。
+mno_forget_it|忘れて。
+menu_village_steal_cattle|{s1}
+mno_continue|続けて...
+menu_village_take_food_confirm|このような刺客たちに、貴重なミンスパイや炭酸の強いラガーを強制したり脅したりするのは難しいだろう。少なくとも1時間はかかると思います。
+mno_village_take_food_confirm|どうぞ。
+mno_forget_it|忘れて。
+menu_village_take_food|居酒屋の店主がしぶしぶ熱々のたこ焼きと大阪の酒を出してくる。
+mno_take_supplies|全部取ってください。
+mno_let_them_keep_it|彼らにそれを持たせてください。
+menu_village_start_attack|怒っている人々の中には道具を手に取り、あなたの邪悪な売春婦に抵抗する準備をしている人もいます。彼らは最近ホームベースに行ったようです。
+mno_village_raid_attack|充電してください。
+mno_village_raid_leave|このパブは放っておいてください。
+menu_village_loot_no_resist|ここの嫌な奴らは数が少なくて怯えていて、すぐに嫌になって目の前から走っていきます。パブはあなたの思いのままです。
+mno_village_loot|パブを略奪し、その場所に放火します。
+mno_village_raid_leave|このパブは放っておいてください。
+menu_village_loot_complete|あなたの命令に従って、あなたの軍隊はパブを攻撃し、価値のあるものすべてを切り取り、その後建物にたいまつを放ちます。見つかったコインや貴重品から、{reg1}円の取り分が得られます。
+mno_continue|続けて...
+menu_village_loot_defeat|勇気と決意をもって戦い、パブの常連たちはなんとか団結してチームを追い払います。
+mno_continue|続けて...
+menu_village_loot_continue|このパブを騒ぎ続けたいですか?
+mno_disembark_yes|そうそう。
+mno_disembark_no|いやー。
+menu_close|何もない。
+menu_center_tax|あなたのドルに加えて、{reg1}円の危機融資が入ります。
+mno_continue|続けて...
+menu_town|{s10}{s11}{s12}{s13}
+mno_castle_castle|メインホワイエへ行きます。
+mno_join_tournament|:).
+mno_town_castle|ボスを訪ねてください。
+mno_town_center|ちょっとしたことをしてみましょう。
+mno_town_tavern|パブに行ってください。
+mno_town_talk_mayor|街のボス（ギルドマスター）と話す。
+mno_town_talk_tavernkeeper|パブの家主（酒場の主人）と話してください。
+mno_town_merchant|:).
+mno_town_arena|:).
+mno_town_dungeon|決してしないでください：刑務所に入ります。
+mno_castle_inspect|周りを散歩してみましょう。
+mno_trade_with_merchants|:).
+mno_walled_center_manage|:).
+mno_castle_station_troops|豚が現れた場合に備えて、何人かの若者をここに残しておいてください...
+mno_castle_wait|ここでしばらくお待ちください{s1}。
+mno_town_alley|チート: 路地に行きます。
+mno_collect_taxes_qst|{s1}により{reg5?Continue collecting taxes:Collect taxes}。
+mno_town_leave|離れてください...
+mno_castle_cheat_interior|浮気！インテリア。
+mno_castle_cheat_town_exterior|浮気！外観。
+mno_castle_cheat_dungeon|浮気！刑務所。
+mno_castle_cheat_town_walls|浮気！市壁。
+mno_cheat_town_start_siege|チート:{reg6?town:castle}を包囲する ...
+mno_center_reports|浮気！レポートを表示します。
+mno_sail_from_port|港から出航します。
+menu_town_tournament_lost|あなたはトーナメントから除外されました。
+mno_continue|続けて...
+menu_town_tournament_won|{s3}のトーナメントで優勝しました!群衆があなたの名前を応援するとき、あなたは誇りに満ちています。名誉、名声、栄光に加えて、{reg9}円の賞金を獲得します。{s8}
+mno_continue|続けて...
+menu_town_tournament_won_by_another|この日無敗を保った唯一の{reg3?fighter:man}として、{s1}がリストを獲得し、このトーナメントの栄光を勝ち取ります。
+mno_continue|続けて...
+menu_town_tournament|{s1}あなたはトーナメントの Tier{reg0}にいます。残り{reg1}人の参加者がいます。次のラウンドでは、{reg2}チームがそれぞれ{reg3}{reg4?fighters:fighter}ずつ参加します。
+mno_tournament_view_participants|参加者を表示します。
+mno_tournament_bet|自分自身に賭けてみましょう。
+mno_tournament_join_next_fight|次のラウンドで戦います。
+mno_leave_tournament|トーナメントから棄権する。
+menu_tournament_withdraw_verify|トーナメントから撤退してもよろしいですか?
+mno_tournament_withdraw_yes|はい。これは無意味な愛情です。
+mno_tournament_withdraw_no|いいえ、勝利の可能性がある限りはそうではありません!
+menu_tournament_bet|あなたに対するオッズは{reg5}～{reg6}です。自分に{reg1? You have already bet {reg1}円、勝てば{reg2}円を獲得できます。:} いくら賭けますか?
+mno_bet_100_denars|100円。
+mno_bet_50_denars|50円。
+mno_bet_20_denars|20円。
+mno_bet_10_denars|10円。
+mno_bet_5_denars|5円。
+mno_go_back_dot|戻ってください。
+menu_tournament_bet_confirm|{reg1}円を賭けた場合、トーナメントに勝てば{reg2}円を獲得できます。それでいいですか？
+mno_tournament_bet_accept|どうぞ。
+mno_tournament_bet_cancel|忘れて。
+menu_tournament_participants|あなたは叫び声の一人にトーナメント参加者の名前を尋ねます。それらは:^{s11}
+mno_go_back_dot|戻ってください。
+menu_collect_taxes|最高の貿易スキルを持つパーティーメンバー ({reg2}) として、{reg3?you expect:{s1}はここから税金を徴収するのに{reg4}日かかると予想しています...
+mno_start_collecting|収集を開始します。
+mno_collect_later|後まで延期してください。
+menu_collect_taxes_complete|{s3}から{reg3}円の税金を徴収しました。{s19}はあなたが彼にお金を持っていくことを期待しているでしょう。
+mno_continue|続けて...
+menu_collect_taxes_rebels_killed|あなたの素早い行動と剛腕で反乱を鎮圧することに成功しました。確かに、あなたに反抗する心を持っている人は、これ以降はそのことをよく考えるでしょう。
+mno_continue|続けて...
+menu_collect_taxes_failed|反乱が起こる前は{s3}から税金として{reg3}円しか徴収できませんでした。{s1}は幸せではないでしょうが、何もないよりは銀貨があったほうが彼を落ち着かせるでしょう...
+mno_continue|続けて...
+menu_collect_taxes_revolt_warning|{s3}の人々はあなたの要求に激怒しており、それは単なる強奪だと非難しています。非常に落ち着きがなくなり、押し続けるとひどい反応を示す可能性があります。
+mno_continue_collecting_taxes|それらを無視して続行してください。
+mno_halve_taxes|コレクションを半分に減らすことに同意します。 ({s1}は動揺するかもしれません)
+menu_collect_taxes_revolt|{s3}で税金を徴収しているときに中断されました。怒った{reg9?peasants:townsmen}の大群が法外な税金について叫び、松明や武器を振りながら行進している。どうやら彼らはあなたと戦うことを狙っているようです！
+mno_continue|続けて...
+menu_train_peasants_against_bandits|最も厳しい評判を持つパーティーメンバー ({reg2}) として、{reg3?you expect:{s1}は、練習用にいくつかのバウバッグを準備するのに{reg4}時間かかると予想しています。
+mno_make_preparation|それがどのように行われるかを彼らに見せてください。
+mno_train_later|後まで延期してください。
+menu_train_peasants_against_bandits_ready|怠惰な野郎たちに、刺す、斬る、歩道を踏み鳴らすという基本的な練習をさせます。あなたは、{reg0}{reg1?have:has}十分なボトルがあり、{reg1?are:is}あればスクエアゴーに挑戦できると考えています。
+mno_peasant_start_practice|練習試合を開始します。
+menu_train_peasants_against_bandits_training_result|{s0}
+mno_continue|続けて...
+menu_train_peasants_against_bandits_attack|あなたがまたひどい樹液を飲む準備をしていると、パブの男があなたに駆け寄ってきて、イージットのように叫びました。トラブルメーカーたちが{s3)に戻ってきて、沼地でウィー・タムを脅迫しています。用心棒は、そこに入って、彼と新しく訓練されたパブの常連たちが生きているシテを蹴り飛ばすのを手伝ってほしいと懇願します。
+mno_peasants_against_bandits_attack_resist|戦いの準備をしてください！
+menu_train_peasants_against_bandits_attack_result|{s9}
+mno_continue|続けて...
+menu_train_peasants_against_bandits_success|チンピラたちは居酒屋の新たなチャンピオンを恐れてパニックになり、脇道に散り散りになった。オーナーには提供できるものはほとんど残っていないが、近所はあなたのやったことを忘れないだろう。新しく見つけたチャンピオンだ。家主には試練の後にほとんど財産が残っていませんでしたが、感謝の気持ちを込めて食べ飲み放題を提供してくれました。
+mno_village_bandits_defeated_accept|ステーキとウィスキーに夢中になってください。
+mno_village_bandits_defeated_cont|あなたは白騎士のような厄介者であると言って拒否してください。
+menu_disembark|下船したいですか？
+mno_disembark_yes|はい。
+mno_disembark_no|いいえ。
+menu_ship_reembark|乗り出したいですか？
+mno_reembark_yes|はい。
+mno_reembark_no|いいえ。
+menu_center_reports|町名：{s1}^家賃収入：{reg1}円^関税収入：{reg2}円^食料備蓄：{reg3}日分
+mno_to_price_and_productions|価格と生産量を表示します。
+mno_go_back_dot|戻ってください。
+menu_price_and_production|生産量:^{s1}^^価格要因:^{s2}
+mno_go_back_dot|戻ってください。
+menu_town_trade|あなたは市場へ向かいます。
+mno_assess_prices|現地価格を査定します。
+mno_trade_with_arms_merchant|武器商人と取引する。
+mno_trade_with_armor_merchant|鎧商人と取引します。
+mno_trade_with_horse_merchant|馬商人と取引します。
+mno_trade_with_goods_merchant|物品商人と取引します。
+mno_back_to_town_menu|戻ってください。
+menu_town_trade_assessment_begin|地元全域で交易品の価格についていくつかの議論が行われているのを耳にします。あなたは注意深く耳を傾け、最良の取引を見つけようとします。
+mno_continue|続けて...
+menu_town_trade_assessment|最も高い貿易スキル ({reg2}) を持つパーティー メンバーとして、{reg3?you try to figure out:{s1}は、貿易に最適な商品を見つけようとします。{s2}
+mno_continue|続けて...
+menu_sneak_into_town_suceeded|港湾労働者のジャンプスーツを着て変装したあなたは、大阪警察の前をすり抜けて地区に入ります。
+mno_continue|続けて...
+menu_sneak_into_town_caught|こっそり侵入しようとすると、地元住民の 1 人があなたに気づき、顔を覚えていました。この地域のあらゆる厄介者があなたに襲いかかる前に、あなたはそれのために走らなければなりません!
+mno_sneak_caught_fight|戦って脱出してください！
+mno_sneak_caught_surrender|諦めてください。
+menu_sneak_into_town_caught_dispersed_guards|襲撃者を追い払い、顔を覆ってから逃走すると、迷路のような街路で簡単に追っ手を失います。
+mno_continue|続けて...
+menu_sneak_into_town_caught_ran_away|九死に一生を得ています。
+mno_continue|続けて...
+menu_enemy_offer_ransom_for_prisoner|{s2}は、{s1}を売ってくれるなら、{reg12}円の銀貨を提供します。
+mno_ransom_accept|申し出を受け入れます。
+mno_ransom_reject|申し出を拒否します。
+menu_training_ground|あなたはフェンスの穴からケニーの庭に忍び込みます。君はバカだね、息子。
+mno_camp_trainer|マスターと話してください。
+mno_camp_train_melee|スパーリング練習。
+mno_camp_train_archery|遠距離武器の練習 (この MOD では機能しません)。
+mno_camp_train_mounted|乗馬の練習 (この MOD では機能しません)。
+mno_go_to_track|チート: トラックに移動します。
+mno_go_to_range|チート: 範囲内に移動します。
+mno_leave|離れる。
+menu_training_ground_selection_details_melee_1|何人の相手と対戦しますか？
+mno_camp_train_melee_num_men_1|1つ。
+mno_camp_train_melee_num_men_2|二。
+mno_camp_train_melee_num_men_3|三つ。
+mno_camp_train_melee_num_men_4|4つ目。
+mno_go_back_dot|キャンセル。
+menu_training_ground_selection_details_melee_2|対戦相手 #{reg1}を選択してください:
+mno_s0|{s0}
+mno_s0|{s0}
+mno_s0|{s0}
+mno_s0|{s0}
+mno_s0|{s0}
+mno_s0|{s0}
+mno_s0|{s0}
+mno_s0|{s0}
+mno_s0|{s0}
+mno_s0|{s0}
+mno_s0|{s0}
+mno_s0|{s0}
+mno_s0|{s0}
+mno_s0|{s0}
+mno_s0|{s0}
+mno_s0|{s0}
+mno_s0|{s0}
+mno_s0|{s0}
+mno_s0|{s0}
+mno_s0|{s0}
+mno_training_ground_selection_details_melee_random|ランダムに選択します。
+mno_go_back_dot|戻ってください。
+menu_training_ground_selection_details_mounted|どのような武器を使ってトレーニングしたいですか？
+mno_camp_train_mounted_details_1|片手武器。
+mno_camp_train_mounted_details_2|ポールアーム。
+mno_camp_train_mounted_details_3|弓。
+mno_camp_train_mounted_details_4|投擲武器。
+mno_go_back_dot|戻ってください。
+menu_training_ground_selection_details_ranged_1|どのような遠距離武器を使ってトレーニングしたいですか?
+mno_camp_train_ranged_weapon_bow|弓と矢。
+mno_camp_train_ranged_weapon_crossbow|クロスボウ。
+mno_camp_train_ranged_weapon_thrown|投げナイフ。
+mno_go_back_dot|戻ってください。
+menu_training_ground_selection_details_ranged_2|どの範囲で練習したいですか？
+mno_camp_train_ranged_details_1|10ヤード。
+mno_camp_train_ranged_details_2|20ヤード。
+mno_camp_train_ranged_details_3|30ヤード。
+mno_camp_train_ranged_details_4|40ヤード。
+mno_camp_train_ranged_details_5|50ヤード。
+mno_camp_train_ranged_details_6|60ヤード。
+mno_camp_train_ranged_details_7|70ヤード。
+mno_go_back_dot|戻ってください。
+menu_training_ground_description|{s0}
+mno_continue|続けて...
+menu_training_ground_training_result|{s7}{s2}
+mno_continue|続けて...
+menu_marshall_selection_candidate_ask|{s15}は間もなく{s23}の新しいマーシャルを選択します。何人かの領主があなたの名前を候補者として挙げています。
+mno_marshall_candidate_accept|{s15}に、あなたがマーシャルとして働く意欲があることを学びましょう。
+mno_marshall_candidate_reject|最近は忙しすぎるとみんなに伝えてください。
+menu_captivity_avoid_wilderness|突然、あなたの周りの世界が真っ暗になります。数時間後、意識を取り戻し、落ちた場所にいることに気づきます。敵はあなたを死んだものとみなしてそこに置き去りにしたに違いありません。しかし、致命的な傷はなかったようで、気分は最悪ですが、まだ歩くことができることがわかりました。あなたは立ち上がって、パーティーの他の生存者を探してみます。
+menu_captivity_start_wilderness|スタブ
+menu_captivity_start_wilderness_surrender|スタブ
+menu_captivity_start_wilderness_defeat|あなたはただこぶを打っただけです。
+menu_captivity_start_castle_surrender|スタブ
+menu_captivity_start_castle_defeat|スタブ
+menu_captivity_start_under_siege_defeat|あなたの敵はあなたを捕虜にします。
+menu_captivity_wilderness_taken_prisoner|あなたの敵はあなたを捕虜にします。
+mno_continue|続けて...
+menu_captivity_wilderness_check|スタブ
+menu_captivity_end_wilderness_escape|カメラ付き携帯電話の動画がネット上に公開されると幸せに叩かれるという辛い日々を過ごした後、あなたはチャンスを見つけて捕虜から逃げ出します。
+mno_continue|続けて...
+menu_captivity_castle_taken_prisoner|あなたはすぐにポリスに囲まれ、武器を奪われてしまいます。呪いと蹴りで、彼らはあなたを独房に放り込み、そこであなたを再び解放する前に眠らなければなりません。
+mno_continue|続けて...
+menu_captivity_rescue_lord_taken_prisoner|正体を現す前に、できるだけ長く変装したままになります。看守たちは激怒し、あなたを容赦なく殴打した後、あなたを独房に戻します。いつまで続くかは神のみぞ知るです...
+mno_continue|続けて...
+menu_captivity_castle_check|スタブ
+menu_captivity_end_exchanged_with_prisoner|幸いなことに、今日はオールドファームの試合があり、警察は入手できるすべての監房スペースを必要とします。彼らはお尻を蹴り上げてあなたを縄張りにします。
+mno_continue|続けて...
+menu_captivity_end_propose_ransom|太陽の当たらないじめじめした監房の中で、声を張り上げて憎しみに満ちた宗派賛歌を長時間歌い続けることになる。突然、駅の警備員の一人が、ある申し出を持ってあなたの監房に入ってきました。彼は、黙って行儀よくするなら、あなたを解放すると提案します。あなたはそう決めます...
+mno_captivity_end_ransom_accept|申し出を受け入れます。
+mno_captivity_end_ransom_deny|断って、もっと大きな声で歌いましょう。
+menu_captivity_castle_remain|独房の暗闇の中でさらに日数が経過します。看守の蹴りや仲間の囚人からの性的誘惑に耐えながら、トニックワインの不足で栄養不足の体がどんどん消耗していくのを眺めながら、できる限りの困難を乗り越えます...
+mno_continue|続けて...
+menu_kingdom_army_quest_report_to_army|{s8}は、あなたに彼の新しい軍事作戦に参加してほしいとの連絡を送りました。少なくとも{reg13}人の兵力を軍隊に連れてくる必要があり、足りない場合は急いでさらに兵力を集めるように指示されます。
+mno_continue|続けて...
+menu_kingdom_army_quest_messenger|{s8}は、実行する必要があるタスクについてあなたと話したいという言葉を送ります。彼はあなたにできるだけ早く会いに来るように頼んでいます。
+mno_continue|続けて...
+menu_kingdom_army_quest_join_siege_order|{s8}は、全面攻撃の準備として、あなたが{s9}の包囲に参加するようにとの連絡を送ります。あなたの軍隊はどんな犠牲を払ってでも{s9}を奪う必要があります。
+mno_continue|続けて...
+menu_kingdom_army_follow_failed|あなたは命令に背き、{s8}に従うことができませんでした。彼は怒りに任せてあなたを軍隊から解散させ、あなたの行動は決して忘れられないと厳しい警告を送りました。
+mno_continue|続けて...
+menu_invite_player_to_faction_without_center|友情のオファーを受け取ります!^^{s8}の{s9}が、あなたに直筆の手紙を持ってくるようランナーを送りました。読めればいいのに！あなたの友人は、その手紙には、あなたが{s9}の{lord/lady}の友人になる栄誉を与えられると書かれており、その代わりに{s8}に会って敵と戦うのを手伝う必要がある、ただしボスとしての地位は提供していない、と伝えています。彼にそれを突き飛ばすように言ったら、彼はすぐに怒るでしょう...
+mno_faction_accept|受け入れる！
+mno_faction_reject|招待を断ります。
+menu_invite_player_to_faction|友情のオファーを受け取ります!^^{s8}の{s9}が、あなたに直筆の手紙を持ってくるようランナーを送りました。読めればいいのに！あなたの友人は、その手紙には、あなたが{s9}の{lord/lady}の友人になる栄誉を与えられると書かれており、その代わりに{s8}に会って敵と戦うのを手伝う必要がある、ただしボスとしての地位は提供していない、と伝えています。彼にそれを突き飛ばすように言ったら、彼はすぐに怒るでしょう...
+mno_faction_accept|受け入れる！
+mno_faction_reject|招待を断ります。
+menu_invite_player_to_faction_accepted|彼の仲間になるには、{s3}と一緒にお酒を飲まなければなりません。まず彼を見つけなければなりません。{s5}
+mno_continue|続けて...
+menu_question_peace_offer|和平協定を受け取ります^^{s1}はあなたに和平協定を提案します。あなたの答えは何ですか?
+mno_peace_offer_accept|受け入れる
+mno_peace_offer_reject|拒否する
+menu_notification_player_faction_active|あなたは今、誰にも忠誠を尽くすことなく、何も知らない狂気の成り上がり野郎として、暴徒の名前でエリアを所有しています。楽しんでください。しかし、この地の支配者たちがあらゆる手段を使ってあなたを追い出そうとすることを忘れないでください。ポリスの保護がなければ、人生は非常に難しいと感じるかもしれません。
+mno_continue|続けて...
+menu_notification_player_faction_deactive|あなたはもう土地を所有していません。
+mno_continue|続けて...
+menu_notification_center_under_siege|{s1}は{s3}の{s2}によって包囲されました!
+mno_continue|続けて...
+menu_notification_village_raided|敵が領地を荒廃させました^^{s1}が{s3}の{s2}によって襲撃されました!
+mno_continue|続けて...
+menu_notification_village_raid_started|あなたの村が攻撃を受けています!^^{s2}の{s3}は{s1}を無駄にしています。
+mno_continue|続けて...
+menu_notification_one_faction_left|大阪を 1 つの勢力によって征服^^{s1}がすべてのライバルを破り、唯一の王国として地位を確立しました。
+mno_continue|続けて...
+menu_notification_oath_renounced_faction_defeated|あなたの旧勢力は敗北しました^^{s1}との戦いに勝利しました!これで、あなたが彼らへの誓いを放棄した後に始まったあなたの闘争は終わります。
+mno_continue|続けて...
+menu_notification_center_lost|不動産が失われました^^あなたは{s1}から{s2}に負けました。
+mno_continue|続けて...
+menu_notification_troop_left_players_faction|裏切り！^^{s1}は{s2}を脱退し、{s3}に加わりました。
+mno_continue|続けて...
+menu_notification_troop_joined_players_faction|朗報です！^^{s1}は{s2}を脱退し、{s3}に加わりました。
+mno_continue|続けて...
+menu_notification_war_declared|宣戦布告^^{s1}が{s2}に対して宣戦布告しました!
+mno_continue|続けて...
+menu_notification_peace_declared|和平協定^^{s1}と{s2}が和平しました！
+mno_continue|続けて...
+menu_notification_faction_defeated|ファクション排除^^{s1}はもうありません!
+mno_continue|続けて...
+menu_notification_rebels_switched_to_faction|反乱成功^^あなたの反乱は勝利です!あなたの派閥は現在、{s11}の称号に対する唯一の主張を持ち、{s12}が単一の統治者となります。
+mno_continue|続けて...
+menu_kill_local_merchant_begin|あなたは被害者を見つけて後を追い、彼が角を曲がって暗い路地に入るのを観察します。これは間違いなく彼を攻撃する最高のチャンスとなるでしょう。
+mno_continue|続けて...
+menu_auto_return_to_map|スタブ
+menu_choose_scenes_0|シーンを選択してください: (ページ 1/33)
+mno_back|戻ってください。
+mno_next|次は...
+mno_choose_scene_0|キャンプシーン: 自動エントリーポイントを生成
+mno_choose_scene_1|キャンプシーンの競馬場: 自動エントリーポイントを生成
+mno_choose_scene_2|Castle 10 外観: 生成
+mno_choose_scene_3|Castle 10 内部: 屋内
+mno_choose_scene_4|Castle 10 刑務所: 屋内
+mno_choose_scene_5|Castle 11 外観: 生成
+mno_choose_scene_6|Castle 11 内部: 屋内
+mno_choose_scene_7|Castle 11 刑務所: 屋内
+mno_choose_scene_8|Castle 12 外観: 生成
+mno_choose_scene_9|Castle 12 内部: 屋内
+mno_choose_scene_10|Castle 12 刑務所: 屋内
+mno_choose_scene_11|Castle 13 外観: 生成
+mno_choose_scene_12|Castle 13 内部: 屋内
+menu_choose_scenes_13|シーンを選択してください: (ページ 2/33)
+mno_back|戻ってください。
+mno_next|次は...
+mno_previous|以前...
+mno_choose_scene_13|Castle 13 刑務所: 屋内
+mno_choose_scene_14|Castle 14 外観: 生成
+mno_choose_scene_15|Castle 14 内部: 屋内
+mno_choose_scene_16|Castle 14 刑務所: 屋内
+mno_choose_scene_17|Castle 15 外観: 生成
+mno_choose_scene_18|Castle 15 内部: 屋内
+mno_choose_scene_19|Castle 15 刑務所: 屋内
+mno_choose_scene_20|Castle 16 外観: 生成
+mno_choose_scene_21|Castle 16 内部: 屋内
+mno_choose_scene_22|Castle 16 刑務所: 屋内
+mno_choose_scene_23|Castle 17 外観: 生成
+mno_choose_scene_24|Castle 17 内部: 屋内
+mno_choose_scene_25|Castle 17 刑務所: 屋内
+menu_choose_scenes_26|シーンを選択してください: (ページ 3/33)
+mno_back|戻ってください。
+mno_next|次は...
+mno_previous|以前...
+mno_choose_scene_26|Castle 18 外観: 生成
+mno_choose_scene_27|Castle 18 内部: 屋内
+mno_choose_scene_28|Castle 18 刑務所: 屋内
+mno_choose_scene_29|Castle 19 外観: 生成
+mno_choose_scene_30|Castle 19 内部: 屋内
+mno_choose_scene_31|Castle 19 刑務所: 屋内
+mno_choose_scene_32|城 1 の外観: 生成
+mno_choose_scene_33|城1内部：屋内
+mno_choose_scene_34|城 1 刑務所: 屋内
+mno_choose_scene_35|Castle 20 外観: 生成
+mno_choose_scene_36|Castle 20 内部: 屋内
+mno_choose_scene_37|Castle 20 刑務所: 屋内
+mno_choose_scene_38|Castle 21 外観: 生成
+menu_choose_scenes_39|シーンを選択してください: (ページ 4/33)
+mno_back|戻ってください。
+mno_next|次は...
+mno_previous|以前...
+mno_choose_scene_39|Castle 21 内部: 屋内
+mno_choose_scene_40|キャッスル 21 刑務所: 屋内
+mno_choose_scene_41|Castle 22 外観: 生成
+mno_choose_scene_42|Castle 22 内部: 屋内
+mno_choose_scene_43|Castle 22 刑務所: 屋内
+mno_choose_scene_44|Castle 23 外観: 生成
+mno_choose_scene_45|Castle 23 内部: 屋内
+mno_choose_scene_46|Castle 23 刑務所: 屋内
+mno_choose_scene_47|Castle 24 外観: 生成
+mno_choose_scene_48|Castle 24 内部: 屋内
+mno_choose_scene_49|Castle 24 刑務所: 屋内
+mno_choose_scene_50|Castle 25 外観: 生成
+mno_choose_scene_51|Castle 25 内部: 屋内
+menu_choose_scenes_52|シーンを選択してください: (ページ 5/33)
+mno_back|戻ってください。
+mno_next|次は...
+mno_previous|以前...
+mno_choose_scene_52|Castle 25 刑務所: 屋内
+mno_choose_scene_53|Castle 26 外観: 生成
+mno_choose_scene_54|Castle 26 内部: 屋内
+mno_choose_scene_55|Castle 26 刑務所: 屋内
+mno_choose_scene_56|Castle 27 外観: 生成
+mno_choose_scene_57|Castle 27 内部: 屋内
+mno_choose_scene_58|Castle 27 刑務所: 屋内
+mno_choose_scene_59|Castle 28 外観: 生成
+mno_choose_scene_60|Castle 28 内部: 屋内
+mno_choose_scene_61|Castle 28 刑務所: 屋内
+mno_choose_scene_62|Castle 29 外観: 生成
+mno_choose_scene_63|Castle 29 内部: 屋内
+mno_choose_scene_64|Castle 29 刑務所: 屋内
+menu_choose_scenes_65|シーンを選択してください: (6/33 ページ)
+mno_back|戻ってください。
+mno_next|次は...
+mno_previous|以前...
+mno_choose_scene_65|Castle 2 外観: 生成
+mno_choose_scene_66|城 2 内部: 屋内
+mno_choose_scene_67|Castle 2 刑務所: 屋内
+mno_choose_scene_68|Castle 30 外観: 生成
+mno_choose_scene_69|Castle 30 内部: 屋内
+mno_choose_scene_70|Castle 30 刑務所: 屋内
+mno_choose_scene_71|Castle 31 外観: 生成
+mno_choose_scene_72|Castle 31 内部: 屋内
+mno_choose_scene_73|Castle 31 刑務所: 屋内
+mno_choose_scene_74|Castle 32 外観: 生成
+mno_choose_scene_75|Castle 32 内部: 屋内
+mno_choose_scene_76|Castle 32 刑務所: 屋内
+mno_choose_scene_77|Castle 33 外観: 生成
+menu_choose_scenes_78|シーンを選択してください: (ページ 7/33)
+mno_back|戻ってください。
+mno_next|次は...
+mno_previous|以前...
+mno_choose_scene_78|Castle 33 内部: 屋内
+mno_choose_scene_79|Castle 33 刑務所: 屋内
+mno_choose_scene_80|Castle 34 外観: 生成
+mno_choose_scene_81|Castle 34 内部: 屋内
+mno_choose_scene_82|Castle 34 刑務所: 屋内
+mno_choose_scene_83|Castle 35 外観: 生成
+mno_choose_scene_84|Castle 35 内部: 屋内
+mno_choose_scene_85|Castle 35 刑務所: 屋内
+mno_choose_scene_86|Castle 36 外観: 生成
+mno_choose_scene_87|Castle 36 内部: 屋内
+mno_choose_scene_88|Castle 36 刑務所: 屋内
+mno_choose_scene_89|Castle 37 外観: 生成
+mno_choose_scene_90|Castle 37 内部: 屋内
+menu_choose_scenes_91|シーンを選択してください: (8/33 ページ)
+mno_back|戻ってください。
+mno_next|次は...
+mno_previous|以前...
+mno_choose_scene_91|Castle 37 刑務所: 屋内
+mno_choose_scene_92|Castle 38 外観: 生成
+mno_choose_scene_93|Castle 38 インテリア: 生成
+mno_choose_scene_94|Castle 38 刑務所: 屋内
+mno_choose_scene_95|Castle 39 外観: 生成
+mno_choose_scene_96|Castle 39 内部: 屋内
+mno_choose_scene_97|Castle 39 刑務所: 屋内
+mno_choose_scene_98|Castle 3 外観: 生成
+mno_choose_scene_99|城 3 内部: 屋内
+mno_choose_scene_100|Castle 3 刑務所: 屋内
+mno_choose_scene_101|Castle 40 外観: 生成
+mno_choose_scene_102|Castle 40 内部: 屋内
+mno_choose_scene_103|Castle 40 刑務所: 屋内
+menu_choose_scenes_104|シーンを選択してください: (9/33 ページ)
+mno_back|戻ってください。
+mno_next|次は...
+mno_previous|以前...
+mno_choose_scene_104|Castle 4 外観: 生成
+mno_choose_scene_105|城 4 内部: 屋内
+mno_choose_scene_106|Castle 4 刑務所: 屋内
+mno_choose_scene_107|Castle 5 外観: 生成
+mno_choose_scene_108|城 5 内部: 屋内
+mno_choose_scene_109|Castle 5 刑務所: 屋内
+mno_choose_scene_110|Castle 6 外観: 生成
+mno_choose_scene_111|城6内部：屋内
+mno_choose_scene_112|Castle 6 刑務所: 屋内
+mno_choose_scene_113|Castle 7 外観: 生成
+mno_choose_scene_114|Castle 7 内部: 屋内
+mno_choose_scene_115|Castle 7 刑務所: 屋内
+mno_choose_scene_116|Castle 8 外観: 生成
+menu_choose_scenes_117|シーンを選択してください: (10/33 ページ)
+mno_back|戻ってください。
+mno_next|次は...
+mno_previous|以前...
+mno_choose_scene_117|Castle 8 内部: 屋内
+mno_choose_scene_118|Castle 8 刑務所: 屋内
+mno_choose_scene_119|Castle 9 外観: 生成
+mno_choose_scene_120|Castle 9 内部: 屋内
+mno_choose_scene_121|Castle 9 刑務所: 屋内
+mno_choose_scene_122|会話シーン
+mno_choose_scene_123|ドーラクキープ：生成
+mno_choose_scene_124|フィールド 1: 生成
+mno_choose_scene_125|フィールド 2: 生成
+mno_choose_scene_126|フィールド 3: 生成
+mno_choose_scene_127|フィールド 4: 生成
+mno_choose_scene_128|フィールド 5: 生成
+mno_choose_scene_129|四方旅館: 生成
+menu_choose_scenes_130|シーンを選択してください: (11/33 ページ)
+mno_back|戻ってください。
+mno_next|次は...
+mno_previous|以前...
+mno_choose_scene_130|初心者用グラウンド：屋内
+mno_choose_scene_131|クイックバトル1：生成
+mno_choose_scene_132|クイックバトル2:生成
+mno_choose_scene_133|クイックバトル3：生成
+mno_choose_scene_134|クイックバトル4:生成
+mno_choose_scene_135|クイックバトル5：生成
+mno_choose_scene_136|クイックバトル6:生成
+mno_choose_scene_137|クイックバトル7：生成
+mno_choose_scene_138|ランダムシーン: 自動エントリポイントを生成
+mno_choose_scene_139|ランダムシーン砂漠: 自動エントリポイントを生成
+mno_choose_scene_140|ランダム シーンの砂漠の森: 自動エントリ ポイントを生成
+mno_choose_scene_141|ランダム シーン プレーン: 自動エントリ ポイントを生成
+mno_choose_scene_142|ランダムシーン平原林: 自動エントリポイントを生成
+menu_choose_scenes_143|シーンを選択してください: (12/33 ページ)
+mno_back|戻ってください。
+mno_next|次は...
+mno_previous|以前...
+mno_choose_scene_143|ランダムなシーンの雪: 自動エントリ ポイントを生成
+mno_choose_scene_144|ランダム シーンの雪の森: 自動エントリ ポイントを生成
+mno_choose_scene_145|ランダムシーン草原: 生成
+mno_choose_scene_146|ランダム シーンの草原の森: 自動エントリ ポイントを生成
+mno_choose_scene_147|reserved10
+mno_choose_scene_148|reserved11
+mno_choose_scene_149|予約12: 屋内
+mno_choose_scene_150|予約済み4: 生成
+mno_choose_scene_151|予約済み5: 生成
+mno_choose_scene_152|予約6: 生成
+mno_choose_scene_153|予約済み7: 生成
+mno_choose_scene_154|予約済み8: 生成
+mno_choose_scene_155|予約9: 屋内
+menu_choose_scenes_156|シーンを選択してください: (13/33 ページ)
+mno_back|戻ってください。
+mno_next|次は...
+mno_previous|以前...
+mno_choose_scene_156|岩塩坑: 生成する
+mno_choose_scene_157|テストシーン: 生成
+mno_choose_scene_158|幸せなイノシシ: 屋内
+mno_choose_scene_159|タウン 10 路地: 生成
+mno_choose_scene_160|タウン 10 アリーナ: 生成
+mno_choose_scene_161|タウン10城：生成
+mno_choose_scene_162|タウン 10 センター: 生成
+mno_choose_scene_163|タウン 10 刑務所: 屋内
+mno_choose_scene_164|タウン10店：屋内
+mno_choose_scene_165|タウン10居酒屋：屋内
+mno_choose_scene_166|タウン 10 の壁: 生成
+mno_choose_scene_167|タウン 11 路地: 生成
+mno_choose_scene_168|タウン 11 アリーナ: 生成
+menu_choose_scenes_169|シーンを選択してください: (14/33 ページ)
+mno_back|戻ってください。
+mno_next|次は...
+mno_previous|以前...
+mno_choose_scene_169|タウン11城：屋内
+mno_choose_scene_170|タウン 11 センター: 生成
+mno_choose_scene_171|タウン 11 刑務所: 屋内
+mno_choose_scene_172|タウン11店：屋内
+mno_choose_scene_173|タウン11居酒屋：屋内
+mno_choose_scene_174|タウン 11 の壁: 生成
+mno_choose_scene_175|町12路地:生成
+mno_choose_scene_176|タウン 12 アリーナ: 生成
+mno_choose_scene_177|タウン12城：屋内
+mno_choose_scene_178|タウン 12 センター: 生成
+mno_choose_scene_179|タウン 12 刑務所: 屋内
+mno_choose_scene_180|タウン12店：屋内
+mno_choose_scene_181|タウン12居酒屋：屋内
+menu_choose_scenes_182|シーンを選択してください: (15/33 ページ)
+mno_back|戻ってください。
+mno_next|次は...
+mno_previous|以前...
+mno_choose_scene_182|タウン 12 ウォール: 生成
+mno_choose_scene_183|町13路地:生成
+mno_choose_scene_184|タウン 13 アリーナ: 生成
+mno_choose_scene_185|タウン13城：屋内
+mno_choose_scene_186|タウン 13 センター: 生成
+mno_choose_scene_187|タウン 13 刑務所: 屋内
+mno_choose_scene_188|タウン13店：屋内
+mno_choose_scene_189|タウン13居酒屋：屋内
+mno_choose_scene_190|タウン 13 の壁: 生成
+mno_choose_scene_191|タウン 14 路地: 生成
+mno_choose_scene_192|タウン 14 アリーナ: 生成
+mno_choose_scene_193|タウン14城：屋内
+mno_choose_scene_194|タウン 14 センター: 生成
+menu_choose_scenes_195|シーンを選択してください: (16/33 ページ)
+mno_back|戻ってください。
+mno_next|次は...
+mno_previous|以前...
+mno_choose_scene_195|タウン 14 刑務所: 屋内
+mno_choose_scene_196|タウン14店：屋内
+mno_choose_scene_197|タウン14居酒屋：屋内
+mno_choose_scene_198|タウン 14 の壁: 生成
+mno_choose_scene_199|タウン 15 路地: 生成
+mno_choose_scene_200|タウン 15 アリーナ: 生成
+mno_choose_scene_201|タウン15城：屋内
+mno_choose_scene_202|タウン 15 センター: 生成
+mno_choose_scene_203|タウン 15 刑務所: 屋内
+mno_choose_scene_204|タウン15店：屋内
+mno_choose_scene_205|タウン15居酒屋：屋内
+mno_choose_scene_206|タウン 15 の壁: 生成
+mno_choose_scene_207|町16路地:生成
+menu_choose_scenes_208|シーンを選択してください: (17/33 ページ)
+mno_back|戻ってください。
+mno_next|次は...
+mno_previous|以前...
+mno_choose_scene_208|タウン 16 アリーナ: 生成
+mno_choose_scene_209|タウン16城：屋内
+mno_choose_scene_210|タウン 16 センター: 生成
+mno_choose_scene_211|タウン 16 刑務所: 屋内
+mno_choose_scene_212|タウン16店：屋内
+mno_choose_scene_213|タウン16居酒屋：屋内
+mno_choose_scene_214|タウン 16 の壁: 生成
+mno_choose_scene_215|タウン 17 路地: 生成
+mno_choose_scene_216|タウン 17 アリーナ: 生成
+mno_choose_scene_217|タウン17城：屋内
+mno_choose_scene_218|タウン 17 センター: 生成
+mno_choose_scene_219|タウン 17 刑務所: 屋内
+mno_choose_scene_220|タウン17店：屋内
+menu_choose_scenes_221|シーンを選択してください: (18/33 ページ)
+mno_back|戻ってください。
+mno_next|次は...
+mno_previous|以前...
+mno_choose_scene_221|タウン17居酒屋：屋内
+mno_choose_scene_222|タウン 17 の壁: 生成
+mno_choose_scene_223|町18路地:生成
+mno_choose_scene_224|タウン 18 アリーナ: 生成
+mno_choose_scene_225|町18城：生成
+mno_choose_scene_226|タウン 18 センター: 生成
+mno_choose_scene_227|タウン 18 刑務所: 屋内
+mno_choose_scene_228|タウン18店：屋内
+mno_choose_scene_229|タウン18居酒屋：屋内
+mno_choose_scene_230|タウン 18 の壁: 生成
+mno_choose_scene_231|タウン 19 路地: 生成
+mno_choose_scene_232|タウン 19 センター: 生成
+mno_choose_scene_233|タウン19店：屋内
+menu_choose_scenes_234|シーンを選択してください: (19/33 ページ)
+mno_back|戻ってください。
+mno_next|次は...
+mno_previous|以前...
+mno_choose_scene_234|タウン19居酒屋：屋内
+mno_choose_scene_235|タウン 19 の壁: 生成
+mno_choose_scene_236|町1の路地: 生成
+mno_choose_scene_237|タウン 1 アリーナ: 生成
+mno_choose_scene_238|町1城：屋内
+mno_choose_scene_239|タウン 1 センター: 生成
+mno_choose_scene_240|タウン 1 刑務所: 屋内
+mno_choose_scene_241|タウン1店：屋内
+mno_choose_scene_242|町1の居酒屋：屋内
+mno_choose_scene_243|タウン 1 の壁: 生成
+mno_choose_scene_244|タウン 2 路地: 生成
+mno_choose_scene_245|タウン 2 アリーナ: 生成
+mno_choose_scene_246|タウン2城：屋内
+menu_choose_scenes_247|シーンを選択してください: (20/33 ページ)
+mno_back|戻ってください。
+mno_next|次は...
+mno_previous|以前...
+mno_choose_scene_247|タウン 2 センター: 生成
+mno_choose_scene_248|タウン 2 刑務所: 屋内
+mno_choose_scene_249|タウン2店：屋内
+mno_choose_scene_250|タウン 2 居酒屋: 屋内
+mno_choose_scene_251|タウン 2 の壁: 生成
+mno_choose_scene_252|町 3 路地: 生成
+mno_choose_scene_253|タウン 3 アリーナ: 生成
+mno_choose_scene_254|タウン3城：屋内
+mno_choose_scene_255|タウン 3 センター: 生成
+mno_choose_scene_256|タウン 3 刑務所: 屋内
+mno_choose_scene_257|町3店：屋内
+mno_choose_scene_258|タウン 3 居酒屋: 屋内
+mno_choose_scene_259|タウン 3 の壁: 生成
+menu_choose_scenes_260|シーンを選択してください: (21/33 ページ)
+mno_back|戻ってください。
+mno_next|次は...
+mno_previous|以前...
+mno_choose_scene_260|タウン 4 路地: 生成
+mno_choose_scene_261|タウン 4 アリーナ: 生成
+mno_choose_scene_262|タウン4城：屋内
+mno_choose_scene_263|タウン 4 センター: 生成
+mno_choose_scene_264|タウン 4 刑務所: 屋内
+mno_choose_scene_265|タウン4店：屋内
+mno_choose_scene_266|タウン 4 居酒屋: 屋内
+mno_choose_scene_267|タウン 4 ウォール: 生成
+mno_choose_scene_268|タウン 5 路地: 生成
+mno_choose_scene_269|タウン5アリーナ:生成
+mno_choose_scene_270|タウン5城：屋内
+mno_choose_scene_271|タウン 5 センター: 生成
+mno_choose_scene_272|タウン 5 刑務所: 屋内
+menu_choose_scenes_273|シーンを選択してください: (22/33 ページ)
+mno_back|戻ってください。
+mno_next|次は...
+mno_previous|以前...
+mno_choose_scene_273|タウン5店：屋内
+mno_choose_scene_274|タウン 5 居酒屋: 屋内
+mno_choose_scene_275|タウン5の壁：生成
+mno_choose_scene_276|タウン 6 路地: 生成
+mno_choose_scene_277|タウン6アリーナ:生成
+mno_choose_scene_278|タウン6城：屋内
+mno_choose_scene_279|タウン 6 センター: 生成
+mno_choose_scene_280|タウン 6 刑務所: 屋内
+mno_choose_scene_281|タウン6店：屋内
+mno_choose_scene_282|タウン 6 居酒屋: 屋内
+mno_choose_scene_283|タウン6の壁：生成
+mno_choose_scene_284|タウン 7 路地: 生成
+mno_choose_scene_285|タウン 7 アリーナ: 生成
+menu_choose_scenes_286|シーンを選択してください: (23/33 ページ)
+mno_back|戻ってください。
+mno_next|次は...
+mno_previous|以前...
+mno_choose_scene_286|タウン 7 城: 屋内
+mno_choose_scene_287|タウン 7 センター: 生成
+mno_choose_scene_288|タウン 7 刑務所: 屋内
+mno_choose_scene_289|タウン7店：屋内
+mno_choose_scene_290|タウン 7 居酒屋: 屋内
+mno_choose_scene_291|タウン 7 ウォール: 生成
+mno_choose_scene_292|町8路地:生成
+mno_choose_scene_293|タウン 8 アリーナ: 生成
+mno_choose_scene_294|タウン8城：屋内
+mno_choose_scene_295|タウン 8 センター: 生成
+mno_choose_scene_296|タウン 8 刑務所: 屋内
+mno_choose_scene_297|タウン8店：屋内
+mno_choose_scene_298|タウン8居酒屋：屋内
+menu_choose_scenes_299|シーンを選択してください: (24/33 ページ)
+mno_back|戻ってください。
+mno_next|次は...
+mno_previous|以前...
+mno_choose_scene_299|タウン 8 ウォール: 生成
+mno_choose_scene_300|タウン 9 路地: 生成
+mno_choose_scene_301|タウン9アリーナ:生成
+mno_choose_scene_302|タウン9城：屋内
+mno_choose_scene_303|タウン 9 センター: 生成
+mno_choose_scene_304|タウン 9 刑務所: 屋内
+mno_choose_scene_305|タウン9店：屋内
+mno_choose_scene_306|タウン9居酒屋：屋内
+mno_choose_scene_307|タウン9の壁：生成
+mno_choose_scene_308|訓練場: 生成
+mno_choose_scene_309|訓練場競馬場 1: 生成
+mno_choose_scene_310|訓練場競馬場 2: 生成
+mno_choose_scene_311|訓練場競馬場 3: 生成
+menu_choose_scenes_312|シーンを選択してください: (25/33 ページ)
+mno_back|戻ってください。
+mno_next|次は...
+mno_previous|以前...
+mno_choose_scene_312|訓練場競馬場 4: 生成
+mno_choose_scene_313|訓練場競馬場 5: 生成
+mno_choose_scene_314|訓練場遠距離近接攻撃 1: 生成
+mno_choose_scene_315|訓練場遠距離近接 2: 生成
+mno_choose_scene_316|訓練場遠距離近接攻撃 3: 生成
+mno_choose_scene_317|訓練場遠距離近接攻撃 4: 生成
+mno_choose_scene_318|訓練場遠距離近接 5: 生成
+mno_choose_scene_319|チュートリアル 1: 屋内
+mno_choose_scene_320|チュートリアル 2: 屋内
+mno_choose_scene_321|チュートリアル 3: 屋内
+mno_choose_scene_322|チュートリアル 4: 生成
+mno_choose_scene_323|チュートリアル 5: 生成
+mno_choose_scene_324|村1：生成
+menu_choose_scenes_325|シーンを選択してください: (26/33 ページ)
+mno_back|戻ってください。
+mno_next|次は...
+mno_previous|以前...
+mno_choose_scene_325|村10：生成
+mno_choose_scene_326|村11：生成
+mno_choose_scene_327|村12：生成
+mno_choose_scene_328|村13：生成
+mno_choose_scene_329|村14：生成
+mno_choose_scene_330|村15：生成
+mno_choose_scene_331|村16：生成
+mno_choose_scene_332|村17：生成
+mno_choose_scene_333|村18：生成
+mno_choose_scene_334|村19：生成
+mno_choose_scene_335|村2：生成
+mno_choose_scene_336|村20：生成
+mno_choose_scene_337|村21：生成
+menu_choose_scenes_338|シーンを選択してください: (27/33 ページ)
+mno_back|戻ってください。
+mno_next|次は...
+mno_previous|以前...
+mno_choose_scene_338|村22：生成
+mno_choose_scene_339|村23：生成
+mno_choose_scene_340|村24：生成
+mno_choose_scene_341|村25：生成
+mno_choose_scene_342|村26：生成
+mno_choose_scene_343|村27：生成
+mno_choose_scene_344|村28：生成
+mno_choose_scene_345|村29：生成
+mno_choose_scene_346|村3：生成
+mno_choose_scene_347|村30：生成
+mno_choose_scene_348|村31：生成
+mno_choose_scene_349|村32：生成
+mno_choose_scene_350|村33：生成
+menu_choose_scenes_351|シーンを選択してください: (28/33 ページ)
+mno_back|戻ってください。
+mno_next|次は...
+mno_previous|以前...
+mno_choose_scene_351|村34：生成
+mno_choose_scene_352|村35：生成
+mno_choose_scene_353|村36：生成
+mno_choose_scene_354|村37：生成
+mno_choose_scene_355|村38：生成
+mno_choose_scene_356|村39：生成
+mno_choose_scene_357|村4：生成
+mno_choose_scene_358|村40：生成
+mno_choose_scene_359|村41：生成
+mno_choose_scene_360|村42：生成
+mno_choose_scene_361|村43：生成
+mno_choose_scene_362|村44：生成
+mno_choose_scene_363|村45：生成
+menu_choose_scenes_364|シーンを選択してください: (29/33 ページ)
+mno_back|戻ってください。
+mno_next|次は...
+mno_previous|以前...
+mno_choose_scene_364|村46：生成
+mno_choose_scene_365|村47：生成
+mno_choose_scene_366|村48：生成
+mno_choose_scene_367|村49：生成
+mno_choose_scene_368|村5：生成
+mno_choose_scene_369|村50：生成
+mno_choose_scene_370|村51：生成
+mno_choose_scene_371|村52：生成
+mno_choose_scene_372|村53：生成
+mno_choose_scene_373|村54：生成
+mno_choose_scene_374|村55：生成
+mno_choose_scene_375|村56：生成
+mno_choose_scene_376|村57：生成
+menu_choose_scenes_377|シーンを選択してください: (30/33 ページ)
+mno_back|戻ってください。
+mno_next|次は...
+mno_previous|以前...
+mno_choose_scene_377|村58：生成
+mno_choose_scene_378|村59：生成
+mno_choose_scene_379|村6：生成
+mno_choose_scene_380|村60：生成
+mno_choose_scene_381|村61：生成
+mno_choose_scene_382|村62：生成
+mno_choose_scene_383|村63：生成
+mno_choose_scene_384|村64：生成
+mno_choose_scene_385|村65：生成
+mno_choose_scene_386|村66：生成
+mno_choose_scene_387|村67：生成
+mno_choose_scene_388|村68：生成
+mno_choose_scene_389|村69：生成
+menu_choose_scenes_390|シーンを選択してください: (31/33 ページ)
+mno_back|戻ってください。
+mno_next|次は...
+mno_previous|以前...
+mno_choose_scene_390|村7：生成
+mno_choose_scene_391|村70：生成
+mno_choose_scene_392|村71：生成
+mno_choose_scene_393|村72：生成
+mno_choose_scene_394|村73：生成
+mno_choose_scene_395|村74：生成
+mno_choose_scene_396|村75：生成
+mno_choose_scene_397|村76：生成
+mno_choose_scene_398|村77：生成
+mno_choose_scene_399|村78：生成
+mno_choose_scene_400|村79：生成
+mno_choose_scene_401|村8：生成
+mno_choose_scene_402|村80：生成
+menu_choose_scenes_403|シーンを選択してください: (32/33 ページ)
+mno_back|戻ってください。
+mno_next|次は...
+mno_previous|以前...
+mno_choose_scene_403|村81：生成
+mno_choose_scene_404|村82：生成
+mno_choose_scene_405|村83：生成
+mno_choose_scene_406|村84：生成
+mno_choose_scene_407|村85：生成
+mno_choose_scene_408|村86：生成
+mno_choose_scene_409|村87：生成
+mno_choose_scene_410|村88：生成
+mno_choose_scene_411|村89：生成
+mno_choose_scene_412|村9：生成
+mno_choose_scene_413|村90：生成
+mno_choose_scene_414|ゼンダーアリーナ: 生成
+mno_choose_scene_415|ゼンダーセンター: 生成
+menu_choose_scenes_416|シーンを選択してください: (33/33 ページ)
+mno_back|戻ってください。
+mno_previous|以前...
+mno_choose_scene_416|ゼンダー商人：屋内

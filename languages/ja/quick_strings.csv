@@ -1,0 +1,557 @@
+qstr_Next_Page|次のページ
+qstr_Candidate_#1:_{s1}|候補 #1:{s1}
+qstr_Candidate_#2:_{s1}|候補 #2:{s1}
+qstr_{s3}_of_{s4}_wishes_|{s4}の{s3}は新しい元帥を選出したいと考えており、家臣たちに相談を求めています。{s1}と{s2}が有力な候補です。
+qstr_Continue...|続けて...
+qstr_Who_do_you_wish_to_s|あなたは誰を応援したいですか？
+qstr_{s1}|{s1}
+qstr_{s1}_gives_his_suppo|{s1}は{s2}をサポートします。
+qstr_Number_of_Supporters|サポーターの数:{reg0}
+qstr_{s2}_has_heard_his_v|{s2}は家臣たちの助言を聞きました。彼は{s1}を{s3}のマーシャルとして選択します。
+qstr_Action|アクション
+qstr_Mount|マウント
+qstr_Attack_Type|攻撃タイプ
+qstr_Hold_This_Position|この位置を保持
+qstr_Follow_Me|フォローミー
+qstr_Charge|チャージ
+qstr_Advance|前進
+qstr_Fall_Back|フォールバック
+qstr_Stand_Closer|スタンドクローザー
+qstr_Spread_Out|広げて
+qstr_Stand_Ground|スタンドグラウンド
+qstr_Dismount|降車
+qstr_Use_Any_Weapon|あらゆる武器を使用する
+qstr_Use_Blunt_Weapons|鈍器を使用する
+qstr_Hold_Your_Fire|ホールド・ユア・ファイア
+qstr_Fire_At_Will|自由に発射
+qstr_Us|私たち
+qstr_Enemies|敵
+qstr_Ready|準備完了
+qstr_Wounded|負傷者
+qstr_Dead|死んだ
+qstr_Allies|同盟国
+qstr_Number_of_men_knocke|倒された男性の数:{reg1}
+qstr_Number_of_men_left:_|残っている男性の数:{reg1}
+qstr_Opponents_Beaten:_{r|倒された相手:{reg1}
+qstr_Opponents_Remaining:|残りの対戦相手:{reg1}
+qstr_Remain_in_retirement|退職のままです。
+qstr_Go_back_to_the_adven|冒険に戻りましょう。
+qstr_You_have_retired_at_|{reg5}日間の冒険を経て、レベル{reg4}で引退しました。
+qstr_Effect_on_Score|スコアへの影響
+qstr_Settlements_owned_by|あなたが所有する決済:{reg0}
+qstr_{reg0?+:}{reg0}|{reg0?+:}{reg0}
+qstr_Friendly_Settlements|友好的な居住地:{reg0}
+qstr_Hostile_Settlements:|敵対的な居住地:{reg0}
+qstr_{reg0}|{reg0}
+qstr_Friendly_Lords:_{reg|友好的な領主:{reg0}
+qstr_Enemy_Lords:_{reg0}|敵の領主:{reg0}
+qstr_Victories:_{reg0}|勝利数:{reg0}
+qstr_Defeats:_{reg0}|敗北:{reg0}
+qstr_Quests_Completed:_{r|完了したクエスト:{reg0}
+qstr_Companions_Found:_{r|見つかった仲間:{reg0}
+qstr_Companions_Lost/Depa|行方不明/出発した仲間:{reg0}
+qstr_Wealth:_{reg0}_yen|富：{reg0}円
+qstr_Inventory:_{reg0}_ye|在庫:{reg0}円
+qstr_Renown:_{reg0}|名声:{reg0}
+qstr_Experience:_{reg0}|経験値:{reg0}
+qstr_Days_Passed:_{reg0}|経過日数:{reg0}
+qstr_Difficulty:_{reg0}%|難易度:{reg0}%
+qstr_{reg3?+:}{reg0}|{reg3?+:}{reg0}
+qstr_TOTAL_SCORE:_{reg0}|合計スコア:{reg0}
+qstr_{s1}_of_{s3}_was_def|{s3}の{s1}は戦闘で敗れましたが、なんとか逃げ延びました。
+qstr_DEBUG:_{s1}_no_longe|デバッグ:{s1}はパーティーを率いなくなりました。
+qstr_DEBUG:_{s1}_is_no_lo|デバッグ:{s1}はもう囚人ではありません。
+qstr_DEBUG:_{s1}_is_now_a|デバッグ:{s1}は現在プレイヤーの捕虜です。
+qstr_DEBUG:_{s1}_is_now_a_|デバッグ:{s1}は現在{s2}の囚人です。
+qstr_+{reg1}_to_party_mor|+{reg1}パーティーの士気向上
+qstr_Requires_{reg1}_inte|読むには{reg1}の知性が必要です
+qstr_Reading_Progress:_{r|読書の進行状況:{reg1}%
+qstr_wound_treament|傷の治療
+qstr_trainer|トレーナー
+qstr_surgery|手術
+qstr_+1_to_{s1}_while_in_|在庫がある間は +1 から{s1}
+qstr_Move_here|ここに移動
+qstr_View_notes|メモを見る
+qstr__{s61}| {s61}
+qstr_ERROR:_More_than_15_|エラー:{s1}には 15 を超える交易ルートが指定されています。
+qstr_{reg4}_killed_{reg5}|{reg4}死亡、{reg5}負傷
+qstr_killed|殺された
+qstr_wounded|負傷した
+qstr_{reg3?{reg3}:}_{s1}_|{reg3?{reg3}:} {s1} ({s2})
+qstr_{s0}_{reg3?{reg3}:}_|{s0}, {reg3?{reg3}:} {s1} ({s2})
+qstr_{s0}^{reg3?{reg3}:}_|{s0}^{reg3?{reg3}:} {s1} ({s2})
+qstr_{s0}^TOTAL:_{reg3}__|{s0}^合計:{reg3}({s2})
+qstr_None|なし
+qstr_^None|^なし
+qstr_nothing|何もない
+qstr_{reg0}_village{reg1?|{reg0}村{reg1?s:}
+qstr_{reg0}_castle{reg1?s|{reg0}城{reg1?s:}
+qstr_{reg0}_castle{reg1?s:|{reg0}城{reg1?s:}と{s0}
+qstr_{reg0}_town{reg1?s:}|{reg0}町{reg1?s:}
+qstr_{reg0}_town{reg1?s:}_|{reg0}タウン{reg1?s:}と{s0}
+qstr_{reg0}_town{reg1?s:}_{|{reg0}町{reg1?s:}、{s0}
+qstr_Your_opponents_are_r|対戦相手は戦いの準備ができています。
+qstr_Try_to_destroy_as_ma|できるだけ多くのターゲットを破壊してください。トラックをクリアするまでの時間は 2 分半です。
+qstr_Stay_behind_the_line|地上のラインの後ろにいて、ターゲットを撃ちます。無駄なショットをしないようにしてください。
+qstr_Battle_Advantage_=_{|戦闘有利 ={reg0}。
+qstr_{s9}_wants_you_to_re|{s9}は、追って通知があるまで軍隊の追跡を再開することを望んでいます。
+qstr__Being_Raided_|(襲撃されている)
+qstr__Looted_|(略奪)
+qstr__Under_Siege_|(包囲下)
+qstr_The_village_of_{s1}_|{s1}の村が{s2}によって略奪されました。
+qstr_{s3}_is_no_longer_un|{s3}はもはや包囲下にありません。
+qstr_Enemies_spotted_near|{s1}付近で敵を発見。
+qstr_{s1}_has_been_besieg|{s1}は{s3}の{s2}によって包囲されました。
+qstr_{s1}_is_chosen_as_th|{s1}が{s2}のマーシャルとして選ばれます。
+qstr_{s1}_is_the_new_mars|{s1}は{s2}の新しいマーシャルです。
+qstr_{s1}_decided_to_do_n|{s1}は何もしないことに決めました。
+qstr_{s1}_decided_to_gath|{s1}は軍隊を集めることにしました。
+qstr_{s1}_decided_to_besi|{s1}は{s2}を包囲することを決定しました。
+qstr_{s1}_decided_to_raid|{s1}は{s2}を襲撃することにしました。
+qstr_{s1}_decided_to_atta|{s1}は{s2}を攻撃することにしました。
+qstr_{s1}_decided_to_attac|{s1}は{s2}の周囲の敵を攻撃することにしました。
+qstr_You_gained_{reg12}_r|あなたは{reg12}の名声を獲得しました。
+qstr_You_lose_{reg12}_ren|あなたは{reg12}の名声を失います。
+qstr_Your_relation_with_{|{s1}との関係は改善されました。
+qstr_Your_relation_with_{s|{s1}との関係は悪化しました。
+qstr_You_gain_honour.|あなたは名誉を得るのです。
+qstr_You_lose_honour.|名誉を失います。
+qstr_{s1}_has_declared_wa|{s1}は{s2}に対して宣戦布告しました。
+qstr_{s1}_and_{s2}_have_m|{s1}と{s2}は和解しました。
+qstr_{s2}_{reg3?was:is_cu|{s2}{reg3?was:is currently}で{s3}。
+qstr_{s2}_{reg3?was:is}_t|{s2}{reg3?was:is}は{s4}{reg3?: at the moment}の近くの{s3}と{reg4?she:he}{reg3?was:should be}に旅行中です。
+qstr_{s2}_{reg3?was:is}_i|{s2}{reg3?was:is}は荒野にあり、{reg4?she:he}{reg3?was:should be}は{s3}{reg3?: at the moment}に近い。
+qstr_{s2}_{reg3?was:is}_b|{s2}{reg3?was:is}は{s3}で監禁されています。
+qstr_{s2}_{reg3?was:has_b|{s2}{reg3?was:has been}が{reg4?her:his}の敵に捕らえられました。
+qstr_{reg3?{s2}_s_locatio|{reg3?{s2}の場所は不明です:{s2}がどこにあるのかわかりません}。
+qstr_{s6}_has_joined_your|{s6}があなたのパーティーに加わりました
+qstr_You_now_owe_{reg2}_y|あなたは現在{s1}に対して{reg2}円の借金を負っています。
+qstr_Renown_value_for_thi|この戦闘の名声値は{reg8}です。
+qstr_You_have_run_into_a_|罠にはまってしまいました！
+qstr_You_are_attacked_by_|山賊の集団に襲われています！
+qstr_Holding|保持
+qstr_Following|フォロー中
+qstr_Charging|充電中
+qstr_Advancing|前進中
+qstr_Falling_Back|フォールバック
+qstr_Standing_Closer|近くに立って
+qstr_Spreading_Out|広がる
+qstr_Standing|立っている
+qstr_N/A|該当なし
+qstr_Free|無料
+qstr_Any_Weapon|あらゆる武器
+qstr_Blunt_Weapons|鈍器
+qstr_Infantry__{reg1}_|歩兵 ({reg1})
+qstr_Archers__{reg2}_|射手 ({reg2})
+qstr_Cavalry__{reg3}_|騎兵 ({reg3})
+qstr_{reg4}|{reg4}
+qstr_{reg5}|{reg5}
+qstr_{reg6}|{reg6}
+qstr_{reg7}|{reg7}
+qstr_{reg8}|{reg8}
+qstr_{reg9}|{reg9}
+qstr_{reg10}|{reg10}
+qstr_{reg11}|{reg11}
+qstr_{reg12}|{reg12}
+qstr_{s1}_Rebels|{s1}反乱軍
+qstr_Given_by:_{s62}|提供者:{s62}
+qstr_Given_on:_{s60}|与えられた日:{s60}
+qstr_You_have_{reg0}_days|このクエストを完了するまでの期限は{reg0}日です。
+qstr_This_quest_has_been_|このクエストは終了しました。{s59}に話しかけて完了してください。
+qstr_This_quest_has_been_s|このクエストは正常に完了しました。{s59}に話しかけて報酬を受け取りましょう。
+qstr_This_quest_has_faile|このクエストは失敗しました。{s59}に話しかけて状況を説明してください。
+qstr_At_the_time_quest_wa|クエストが与えられた時点:^{s1}
+qstr_{s4}_is_in_{s5}|{s4}は{s5}にあります
+qstr_{s1}_is_infested_by_|{s1}は盗賊に襲われています。
+qstr_nowhere|どこにもない
+qstr_{s7}_and_{s8}|{s7}と{s8}
+qstr_{s7}_{s8}|{s7}, {s8}
+qstr_noone|誰もいない
+qstr_{s9}_and_{s10}|{s9}と{s10}
+qstr_{s9}_{s10}|{s9}, {s10}
+qstr_{s11}_and_{s12}|{s11}と{s12}
+qstr_{s11}_{s12}|{s11}, {s12}
+qstr_{s5}_is_ruled_by_{s6|{s5}は{s6}によって支配されます。^{s8}を占めます。^その家臣は{s10}です。^{s5}は{s12}と戦争中です。
+qstr_{s5}_has_been_defeat|{s5}は敗北しました！
+qstr_{s5}_has_a_strength_|{s5}の男性の強さは合計{reg1}人です。
+qstr_{s54}_is_a_claimant_|{s54}は{s56}の王位請求者です。
+qstr_{s57}_and_{s58}|{s57}と{s58}
+qstr_{s57}_{s58}|{s57}, {s58}
+qstr_{reg3?She:He}|{reg3?She:He}
+qstr_^{s59}|^{s59}
+qstr_{reg6?:{reg4?{s54}_i|{reg6?:{reg4?{s54}は{s56}の支配者です。^:{s54}は{s56}の{s55}の家臣です。^}}名声:{reg5}。^{reg9?{reg3?She:He}は{s58}の{reg3?lady:lord}です。:{reg3?She:He}には領地がありません。}{s59}
+qstr_The_last_time_you_sa|最後に{reg1?her:him}、{s1}を見たとき
+qstr_The_last_time_you_he|{reg1?her:him}、{s1}について最後に聞いたのはいつか
+qstr_The_town_of_{s50}|{s50}の街
+qstr_The_village_of_{s50}|{s52}の近くの{s50}の村
+qstr_{s50}|{s50}
+qstr_{s51}_belongs_to_{s1|{s51}は{s2}の{s1}に属します。^
+qstr_{s2}It_has_no_villag|{s2}村はありません。^
+qstr_{s2}{reg0?Its_villag|{s2}{reg0?Its villages are:Its village is} {s8}.^
+qstr_{s2}Its_prosperity_i|{s2}その繁栄は:{s50}
+qstr_Current_garrison_con|現在の守備隊は{reg5}人の男性で構成されています。^{reg6}日分の食料在庫があります。
+qstr_Very_Poor|非常に悪い
+qstr_Poor|貧しい
+qstr_Average|平均
+qstr_Rich|豊かな
+qstr_Very_Rich|とてもリッチ
+qstr_Manor|マナー
+qstr_A_manor_lets_you_res|荘園を利用すると、村で休むことができ、休んでいる間、兵士に半分の賃金を支払うことができます。
+qstr_Mill|ミル
+qstr_A_mill_increases_vil|工場は村の繁栄を 5% 増加させます。
+qstr_Watch_Tower|ものみの塔
+qstr_A_watch_tower_lets_t|監視塔があれば、村人たちはより早く警報を発することができます。敵が村を略奪するのにかかる時間が 25% 増加します。
+qstr_School|学校
+qstr_A_shool_increases_th|ショールは毎月あなたに対する村人の忠誠度を +1 増加させます。
+qstr_Messenger_Post|メッセンジャーポスト
+qstr_A_messenger_post_let|メッセンジャーポストを使用すると、たとえここから遠く離れていても、敵が近くにいるときはいつでも住民がメッセージを送信できます。
+qstr_Prison_Tower|プリズンタワー
+qstr_A_prison_tower_reduc|刑務所の塔があると、ここに捕らえられた捕虜が無事に逃亡する可能性が減ります。
+qstr_Prosperity_of_{s2}_h|{s2}の繁栄は{s3}から{s4}に変わりました。
+qstr_{s4}_looks_upset.|{s4}は動揺しているようだ。
+qstr_your_party|あなたのパーティー
+qstr_{reg0?One_of_your_pr|{s3}のうち{reg0?One of your prisoners, :}{s1}が捕虜から脱出しました!
+qstr_You_brought_{reg3}_h|あなたは{reg3}頭の牛を{s1}に連れて行きました。
+qstr_I_heard_that_there_w|もうすぐ{s62}でトーナメントがあると聞きました。
+qstr_I_heard_that_one_can|{s62}が{s63}でとても安く買えると聞きました。
+qstr_I_heard_that_they_pa|{s62}を{s63}で非常に高い値段で買うと聞きました。
+qstr_Log_entry_{reg3}:_ty|ログエントリ{reg3}:{reg4}と入力します
+qstr_Center:_{s4}|センター:{s4}
+qstr_Troop:_{s4}|部隊:{s4}
+qstr_Lord:_{s4}|主:{s4}
+qstr_Ally_party_is_presen|味方パーティーが存在します
+qstr_{s4}_is_present_at_e|{s4}がイベントに参加しています
+qstr_Event_#{reg5}_type_{|イベント番号{reg5}、タイプ{reg6}、時間{reg8}: 軍隊オブジェクトに対するプレイヤーの王国の関係 ={reg7}
+qstr_Event_#{reg5}_type_{r|イベント番号{reg5}、タイプ{reg6}、時間{reg8}: プレイヤーの王国と中心オブジェクトの勢力との関係 ={reg7}
+qstr_Event_#{reg5}_type_{re|イベント番号{reg5}、タイプ{reg6}、時間{reg8}: プレイヤーの王国と派閥オブジェクトの関係 ={reg7}
+qstr_Event_#{reg5}_type_{reg|イベント番号{reg5}、タイプ{reg6}、時間{reg8}。関連する王国関係はありません
+qstr_Event_#{reg5}_type_{reg6|イベント番号{reg5}、タイプ{reg6}、時間{reg8}。無所属のプレイヤー
+qstr_Elapsed_hours:_{reg7|経過時間:{reg7}
+qstr_Reputation_type:_{s1|評判タイプ:{s15}
+qstr_Entries_up_to_#{reg5|#{reg5}までのエントリはスキップされました
+qstr_You_raid_the_chest_f|あなたは宝箱を捜索し、さまざまな通貨で大量の現金と多数の偽造パスポートを見つけました。なぜカルト信者はこんなものを持っているのでしょうか？  わかってるよ、相棒。
+qstr_The_chest_contains_n|チェストの中には、別の言語か暗号で書かれたと思われる本だけが入っています。  悪魔の聖書のようなものでしょうか？  わかりにくいですね。  もしかしたら会った人なら分かるかも知れませんが…
+qstr_You_find_a_note._It_|メモを見つけます。そこにはこう書かれています：私たちの時間は近づいています。フランジに付けられたとき、酔っぱらいの怠惰な神が目覚め、彼は最終的にこのモードを終了するでしょう...彼の傲慢さと怠惰に対する嫌悪感があなたを満たします。
+qstr_Cannot_leave_now.|今は出発できません。
+qstr_You_have_been_knocke|あなたはノックアウトされました！戦闘は継続します -- WASD/矢印: カメラの移動、Q/E: 下/上、Shift: 高速、TAB: 後退。
+qstr_Tutorial|チュートリアル
+qstr_You_must_stay_behind|地上では列の後ろに留まらなければなりません！ポイントはカウントされません。
+qstr_Street_Outlaws__Hang|ストリートアウトローズ（半グレ＆チンピラ）
+qstr_Small__20_vs_20_|小 (20 対 20)
+qstr_Medium__40_vs_40_|中 (40 対 40)
+qstr_Large__70_vs_70_|大 (70 対 70)
+qstr_Massive__100_vs_100_|大規模 (100 対 100)
+qstr_Umeda_Street|梅田通り
+qstr_Nishinari_Backstreet|西成裏通り
+qstr_Juso_Stronghold_Sieg|十三要塞包囲戦
+qstr_Osaka_Port_Docks|大阪港ふ頭
+qstr_Namba_All_Out_Riot|難波総暴動
+qstr_{s4}:_M{reg3}_2M{reg|{s4}: 男性{reg3}、2M{reg4}、PC{reg5}、2PC{reg6}、午後{reg7}
+qstr_Ready_to_deploy:_{s1|デプロイの準備完了:{s1}vs{s2}({s3}) 、{s4}。^すべての部隊は、実際の大阪キャンペーンの武器、銃器、鎧を使用します。
+qstr_You_came_into_the_wo|あなたは{reg3?daughter:son}の特権を持ってこの世に生まれましたが、家族の出自にもかかわらず、恩知らずのクソ野郎のせいでよく警察とトラブルになりました。  幸いなことに、あなたのお父さんは密室で握手したため、あなたの犯罪はいずれも法廷に​​持ち込まれることはありませんでした。
+qstr_You_were_born_the_{r|あなたは、安全な保守党の議席を求めて常にあちこちを移動していた筋金入りの保守党員の{reg3?daughter:son}として生まれました。  あなたの両親が他の人よりも裕福で、あなたにできる限りの教育を与えたという事実にもかかわらず、あなたは依然としてデイリー・メールを読み、それが社説であると信じています。あなたは主に、中世のアルダーマストンの格好をして、フリーメーソンのロッジの奥の部屋でヤギを飼う瞬間のために生きています。
+qstr_As_a_child_your_fami|子供の頃、あなたの家族は父親の給料と、賄賂、裏金、犯罪者の財産の没収などで稼いだものでわずかな生計を立てていました。それは簡単な存在ではありませんでした、そしてあなたは多くの教育を受けるには太りすぎましたが、パイントグラスを手に持っているかどうかにかかわらず、パブで自分自身を守る方法と、他人の弱みから1ポンドまたは2ポンドを稼ぐ方法を学びました。
+qstr_{reg3?daughter:son}|{reg3?daughter:son}
+qstr_You_were_the_{reg3?d|あなたは、女王のシリングで暮らし、生計を立てるために必要な国ならどこへでも侵略して暮らす家族の{reg3?daughter:son}でした。国王に対するこの揺るぎない忠誠心にもかかわらず、あなたはソ連の恥をさらすであろう軍の宿舎に収容され、何らかのトラブルに巻き込まれるとすぐに見捨てられたり、中傷されたりしました。
+qstr_You_were_a_child_of_|あなたはロマ族の子供で、ファイフの乾燥した草原全体に広がるキャラバンの拠点に住んでいた放浪の遊牧民の部族に生まれました。他のジプシーと同じように、あなたの家族は燃えているタイヤの入った樽を何よりも崇拝しており、あなたが歩き方を覚えるよりも前に、冷蔵庫のフライチップの作り方を教えてくれました。
+qstr_As_the_{reg3?daughte|アルキーの{reg3?daughter:son}として、あなたは「正式な」教育をほとんど受けていませんでした。代わりに、あなたは幼少期を通じてずっと路上に出て、盗み方を覚えるまで物乞いをし、戦い方を覚えるまで盗みを繰り返しました。この長い年月のおかげで、あなたは都会的で賢くなりましたが、一方で、遺伝的に強い渇望も残り、そのせいでまったくの愚か者のように振る舞うことがよくありました。
+qstr_As_a_{reg3?girl:boy}|{reg3?girl:boy}として子供時代を終えたあなたは、私立の寄宿学校で暮らすために送られました。そこでの最初のレッスンは謙虚さであり、第 6 形態の前で裸にされ、パドルで激しく殴られ、その後、コミュニティの地元の中心人物たちから虐待を受けました。しかし、コンピュータ ゲームやゴシップ、さらには偉業や触手レイプを描いたアニメやエロアニメから、あなたはすぐに紛争と競争に満ちた大人の世界について学び始めました。また、アラゴルンの真似をして棒でお互いを殴り合う他の生徒たちの LARP からも学びました。
+qstr_As_a_{reg3?girl:boy}_|{reg3?girl:boy}として幼少期を過ごしたあなたは、地元の職人のもとで職業を学ぶために訓練を受けました。何年もお茶を淹れ、書籍販売業者に電話をかけてきた後、彼はあなたが資格を取得したときに全額を払いたくなかったため、あなたを手放しました。
+qstr_As_a_{reg3?girl:boy}_g|{reg3?girl:boy}として子供時代を終えたあなたは、GAME に就職し、何年も何も知らずに座って仕事を手に入れました。あなたはすぐに EA ゲームを販売し、より良い取引ができたと顧客に思わせる技術に熟達しました。
+qstr_As_a_{reg3?girl:boy}_gr|{reg3?girl:boy}が幼少期から成長するにつれて、あなたは街頭に出て、生き残るために必要なことは何でもしました。あなたは物乞いをし、泥棒をし、収入を得るためにサインをし、この暴力的な世界でその日その日を生き、常に法律の一歩先、内務大臣の三歩先を行きました。
+qstr_As_a_{reg3?girl:boy}_gro|{reg3?girl:boy}として子供時代を終えたあなたは、自分の四輪バイクで大平原を走り、フィドルとツイストのやり方を学びました。お腹が空くこともあったけど、それでもデブ野郎になったね。あなたの動脈も、あなたが狂った人生に成長するにつれ、虐待によって硬くなり始めました{reg3?woman:man}。
+qstr_{reg3?daughter:man}|{reg3?daughter:man}
+qstr_When_you_joined_the_|ポリスに入ったとき、あなたは6年間武器を使って練習し、激しい攻撃に対処する方法と、それを受け止める方法を学びました。あなたはタム・マグロウに対する義務と、いつか彼の代わりを務めるかもしれない人々に対する義務について教えられました。あなたも独善的な git になりました。
+qstr_{reg3?woman:man}|{reg3?woman:man}
+qstr_Though_the_distincti|あなたにとってその違いは突然に感じられましたが、途中のどこかであなたは{s13}になり、あなたの周りの世界全体が変わったように見えました。実際、あなたは巡査部長には決してなれないことを除けば、あらゆる点で警官とまったく同じになりました。
+qstr_You_set_out_on_your_|あなたは、お父さんが買ってくれた楽器と、トム・ヨークの下手な声真似以外は何も持たずに独り立ちしました。人々があなたの天才性を評価できず、暗い夜が多かった悲しい人生でしたが、あなたはたった一人でドルでなんとか生き延びました。年月が経つにつれて、あなたはまだ若いふりをするのが上手になり、サイコパスの境界線にあるドラマーを扱うのがさらに上手になりました。
+qstr__You_found_yourself_|あなたは、ある大都市の大学で修士号を取得し、心理学、メディア、4Chan を学びました。しかし、あなたの教訓のすべてがポルノサイトで学んだわけではありません。マスターズの女がいかにまだただの女であるかを観察することができました。
+qstr_Heeding_the_call_of_|あなたは公道の呼びかけに耳を傾け、学校から学校へと移動し、偽の麻薬を売買しました。裕福な暮らしではありませんでしたが、あなたは最もけちな 12 歳の子供たちにも値切り交渉をする達人になり、良い値段を付けさせました。すぐに、あなたはスカーフェイスのように邸宅を買うのに適した立場になるだろうと知っていました...
+qstr_You_ran_with_the_Osa|あなたは大阪湾暴徒と一緒に埠頭や高速道路を走り、多勢に無勢で戦い、アスファルトの上で生き残る方法を学びました。そして、彼らの家々の引き出しを調べました。時間が経つにつれて、あなたは仕事の達人になり、2 つ離れた部屋からポルノ DVD を嗅ぎ分けることができ、さらに離れた部屋からは騙されやすい裕福な年金受給者になりました。お腹に食べ物を入れて、薪を燃やしていれば、自分の太ったお尻と成長しつつある妻を誇りに思うことができるでしょう。
+qstr__Dissatisfied_with_c|庶民がコインを必死に奪い合うことに不満を抱き、あなたは自分の家族の財政を管理し、自尊心は地に落ち、その恩恵を自分自身で助けることに決めました。お金を取った、お金を取った、ママの財布からお金を取った！
+qstr_Only_you_know_exactl|あなたがこれまでの人生を放棄し、狂人になった原因を正確に知っているのはあなただけです。それでも、抑圧されたプロレタリアートの怒りが心の中で明るく燃え上がっていたので、それは難しい選択ではありませんでした。あなたは復讐したいのです。あなたは正義を望んでいます。南米の人々に対して行われたことは取り消すことができず、これらの借金は冷たく堅い現金でのみ支払うことができます...あなたに支払う必要があります。犯罪などを通じて。  すぐに！
+qstr_No_one_knows_exactly|あなたの友人があなたにミラーズ・クロッシングを返さなかった原因を正確に知る人は誰もいません。言えることは、ガブリエル・バーンの思い出があまりにも近くて痛ましいので、もう一度彼を見るのが耐えられなかったということだけだ。エクストラやすべてが入っていました...コーエン兄弟の解説...おそらく新しい生活は忘れるのに役立ちます...
+qstr_Only_you_know_exactly|あなたがなぜ嫌になったのかを正確に知っているのはあなただけです。今日が何日なのかすらわかりませんが、酒を飲む夢があなたの人生を支配しています。どこか遠くのパブに憧れているのか、それともただ単に開いたボトルと20本のオカマが欲しいだけなのか、自分の頭の中に留まることに耐えられなくなった。それで最善の道を選んだのですね...
+qstr_Your_Dad_is_like_tha|あなたのお父さんは、ブロンスキー・ビートの「スモール・タウン・ボーイ」ビデオに出てくるあの人のような人です。  右のお尻の穴。ただし、後戻りできないことはわかっています。戻ることは何もありません。あなたが持っていた家が何であれ、今はもうなくなっています。そして、あなたは広い世界の中で誇りを持って生きているという事実に直面しなければなりません。一人で沈むか泳ぐか...ブロンスキー・ビートの「Small Town Boy」のビデオで泳いでいる若者のように。
+qstr_Only_you_know_exactly_|あなたがそのような厄介者になった原因を正確に知っているのはあなただけです。他の人たちにとっては、あなたが今、個人的な利益だけを動機にしていることは明らかです。あなたは裕福になり、権力を持ち、尊敬され、恐れられるようになりたいと思っています。  近所の人たちみたいにガゼボが欲しいんだよ。あなたは他の人が急いでフェラする人になりたいのです。あなたは人々に自分の名前を知ってもらいたいと思っており、その名前が話されるたびにオルガスムのように震えます。あなたはすべてを望んでいます、そしてあなたはそれを手に入れることを誰にも止められません...クソ野郎。
+qstr_Back_to_the_beginnin|最初に戻る...
+qstr_View_next_segment...|次のセグメントを表示...
+qstr___| -
+qstr__| 
+qstr__+| +
+qstr_^No_food:___{reg7}|^食事なし: -{reg7}
+qstr_^Wage_debt:___{reg6}|^賃金債務: -{reg6}
+qstr_Current_party_morale|現在の党の士気は{reg5}です。^現在のパーティの士気修正値:^^基本士気: +50^パーティの規模:{s2}{reg1}^リーダーシップ:{s3}{reg2}^食べ物の種類:{s4}{reg3}{s5}{s6}^最近の出来事:{s7}{reg4}^合計:{reg5}
+qstr_Defending|守備
+qstr_Gathering_army|集結する軍隊
+qstr_Besieging_{s11}|包囲中{s11}
+qstr_Raiding_{s11}|襲撃{s11}
+qstr_Attacking_enemies_ar|{s11}周辺の敵を攻撃
+qstr_No_one|誰もいない
+qstr_{s9}{s10}^Current_st|{s9}{s10}^現在の状態:{s11}^マーシャル:{s12}^前回の攻撃以降:{reg1}時間^攻撃最大フォロワー数:{reg2}^^
+qstr_Selected_faction_is:|選択された派閥:{s10}^^{s9}
+qstr_You_are_currently_re|現在{s8}を読んでいます。
+qstr_You_are_not_reading_|あなたは本を一冊も読んでいません。
+qstr_none|none
+qstr_{s5}_and_{s6}|{s5}と{s6}
+qstr_{s5}_{s6}|{s5}, {s6}
+qstr_Renown:_{reg2}.^Hono|名声:{reg2}。^名誉評価:{reg3}。^友達:{s8}。^敵:{s6}。^{s9}
+qstr_Your_estates_are:_{s|あなたの財産は:{s8}です。^{s9}
+qstr_You_are_a_lord_of_{s|あなたは{s8}の領主です。^{s9}
+qstr_Current_party_size_l|現在のパーティーの人数制限は{reg5}です。^現在のパーティーサイズ修正値:^^基本サイズ: +10^リーダーシップ:{s2}{reg1}^カリスマ性:{s3}{reg2}^名声:{s4}{reg3}^合計:{reg5}
+qstr_Loyal|忠実な
+qstr_Devoted|献身的な
+qstr_Fond|好き
+qstr_Gracious|礼儀正しい
+qstr_Friendly|フレンドリー
+qstr_Supportive|協力的な
+qstr_Favorable|有利
+qstr_Cooperative|協同組合
+qstr_Accepting|受け入れる
+qstr_Indifferent|無関心
+qstr_Suspicious|怪しい
+qstr_Grumbling|不平不満
+qstr_Hostile|敵対的
+qstr_Resentful|憤慨している
+qstr_Angry|怒っている
+qstr_Hateful|憎たらしい
+qstr_Revengeful|復讐心
+qstr_Vengeful|復讐に燃える
+qstr_{s2}^{s4}:_{reg1}__{|{s2}^{s4}: {reg1} ({s3})
+qstr_Your_relation_with_t|派閥との関係は次のとおりです:^{s2}
+qstr_Player_renown_is_inc|プレイヤーの名声が100増加します。
+qstr_{reg1}_{s1}_{reg2?ac|{reg1}{s1}{reg2?accept:accepts}オファー。
+qstr_No_one_accepts_the_o|誰もその申し出を受け入れません。
+qstr_You_start_reading_{s|{s2}を読み始めます。数ページ読むと、この本から多くのことを学べると感じるでしょう。あなたはそれを近くに置いて、時間があるときにいつでも読むことに決めました。
+qstr_You_flip_through_the|{s2}のページをめくってみると、文章が複雑でわかりにくいことがわかります。どれだけ試しても、すぐに頭が痛くなり、その試みを断念せざるを得なくなります。
+qstr_You_paid_{reg3}_of_y|あなたは、{reg4}ドルのうち{reg3}を彼らに支払いました。{reg5}円残っています。
+qstr_Your_debt_to_the_lad|若者たちへの借金は{reg3}円でしたが、あなたの手元には{reg4}円しかありませんでした。未払いの金額{reg5}円がクレジットカードの借金に追加されます。あなたの友達はあなたに腹を立てています。
+qstr_This_week_s_wages:_{|今週の給料:{reg6}円^以前の借金:{reg2}円^支払総額:{reg3}円^現在の資産:{reg4}円^^{s1}
+qstr_Villagers|村人
+qstr_You_have_encountered|{s1}に遭遇しました。
+qstr_You_have_engaged_{s1|彼らが{s3}を襲撃している間に、あなたは{s1}と交戦しました。
+qstr_You_were_caught_by_{|君の仲間たちが{s3}を襲撃している間に、君は{s1}に捕まった。
+qstr_You_were_victorious!|あなたは勝利しました！
+qstr_Battle_was_lost._You|戦いは負けた。君はシテだよ。
+qstr_Your_pals_carry_you_|仲間たちがあなたを戦いから遠ざけてくれます。あなたは二等賞を獲得しました、相棒。
+qstr_You_have_trounced_th|あなたは野郎たちを打ち負かしました。
+qstr_You_have_run_away_li|あなたは逃げ出した、小さな娘のように。
+qstr_^^Ally_Casualties:{s|^^味方の死傷者:{s0}
+qstr_{s1}_of_{s3}_managed|{s3}の{s1}はなんとか逃げました。
+qstr_{s17}|{s17}
+qstr_Victory_comment._Pla|勝利コメント。プレイヤーは孤独だった
+qstr_Ordinary_victory_com|普通の勝利コメント。選手は少なくとも40パーセントの力を提供した。
+qstr_Player_participation|選手参加コメント。敵の初期戦力は少なくとも 1k でした。
+qstr_No_victory_comment._|勝利コメントなし。戦闘は小規模で、プレイヤーが提供したのは同盟軍の戦力の 40% 未満でした
+qstr_Your_knuckles_got_cr|喧嘩で指の関節が潰れてしまいました。体力が1減ります。
+qstr_You_took_a_nasty_boo|あなたは卑劣なブーツを巨根に履かせたので、あなたは残りの人生でぐったりとしたコックを持つことになります。あなたはすべての自尊心を失います。
+qstr_A_knock_on_the_head_|頭を打っただけで脳が破壊され、以前よりもさらに愚かになってしまいました。知力が1減ります。
+qstr_My_luck_is_fucked...|私の運はめちゃくちゃです...
+qstr_I_ve_started_thinkin|私は年金計画について考え始め、モールス信号を見始めました。
+qstr_No_matter!_I_m_insan|関係ない！私は正気じゃない！
+qstr_What_did_I_do_to_des|私がこれに値するようなことをしたでしょうか？
+qstr_I_suppose_it_ll_make|少なくとも良い話にはなると思うのですが…
+qstr_Player_retreats_from|プレイヤーが戦闘から撤退
+qstr_{s9}_wants_you_to_fo|{s9}は、追って通知があるまでチームをフォローしてほしいと考えています。
+qstr_{s8}_of_{s9}|{s8}/{s9}
+qstr__You_feel_at_home_he|ここではくつろいでいただけます。
+qstr__You_see_the_tags_of|近くの壁に{s7}のタグが貼られています。
+qstr__This_place_seems_to|この場所は閑散としているようだ。
+qstr__You_see_the_marking|近くの壁に{s7}のマークが見えます。
+qstr__The_people_here_are|ここの人々はすべての争いにうんざりしており、ギャングを追い出しました。
+qstr_The_area_s_food_stor|この地域の食料品店はあと{reg3}日間続くはずです。
+qstr_The_area_s_food_store|この地域の食料品店は底をつき、守備陣はおいしい大きなケバブに飢えている。
+qstr_You_re_preparing_to_|あなたはこれらの通りを攻撃する準備をしています。{reg9}時間以内に準備が整うはずです。
+qstr_Your_forces_are_buil|あなたの軍隊は勇気を高めています。彼らは、必要な飲酒を完了するにはさらに{reg9}時間かかると見積もっています。
+qstr_You_are_ready_to_att|いつでも攻撃できる準備ができています。
+qstr_Your_men_have_now_dr|あなたの部下はもう十分に飲酒しており、気分が安定し始めています。
+qstr_As_a_last_resort_you|最後の手段として、壁に背を向けるまで後退します。あなたと残りの若者たちはここで絶望的な戦いを繰り広げることになります。今負けたら、彼らはあなたの弓を剥ぎ取るつもりです。
+qstr_You_ve_been_driven_a|あなたは壁から追い出されました。今、攻撃者たちがその地域に押し寄せています。もし彼らを阻止することができれば、この通りを制御し続けることができるかもしれません。
+qstr_You_ve_breached_the_|最初の防御を突破しましたが、頑固な奴らは戦い続けます。彼らの作戦基地を攻撃する前に、彼らに対処する必要があります。
+qstr_The_streets_are_your|街路はあなたのものですが、残りの守備隊は屋内に退却しました。彼らを追い詰める必要があります。
+qstr_The_remaining_defend|残りの守備隊は可能な限り後退した。奴らを殺せ！  全員殺せ！
+qstr_However_since_you_ar|ただし、あなたは{s9}の{man/follower}を宣誓したものではないため、彼があなたをこの{reg8?town:castle}の{lord/lady}として認識する可能性はありません。
+qstr_The_enemy_has_been_f|敵は撤退を余儀なくされました。攻撃は終わったが、包囲は続いている。
+qstr__This_pub_and_the_su|このパブと周囲の通りはギャングの支配下にあります。
+qstr__You_remember_that_t|このパブとその周囲の通りは{s7}によって経営されているのを覚えていますか。
+qstr__This_pub_is_indepen|このパブは独立系です。家主は警察もギャングも大嫌いだ。
+qstr__{s3}__{reg9}_.| {s3} ({reg9}).
+qstr__The_pub_is_infested|パブには{reg8}{s35}が蔓延しています。
+qstr__The_pub_has_been_fi|パブは焼夷弾の爆撃を受けました。焼け落ちた小型車両の間を通り過ぎると、数人の昔ながらの人々が散り散りになっていきます。
+qstr__The_pub_is_being_at|パブが襲撃されています。
+qstr_No_one_here_seems_to|ここにはあなたのパーティーに参加する気のある人は誰もいないようです。彼らはあなたを変人だと思っています。
+qstr_One_{s3}_volunteers_|1 人の{s3}があなたをフォローすることを志願しています。
+qstr_{reg5}_{s3}_voluntee|{reg5}{s3}自主的にフォローしてください。
+qstr_Try_as_you_might_you|どんなに頑張っても、野郎どもをパブから追い出すことはできないだろう。実際、あなたはひどい蹴りを受けて、パブも全焼させられました。  ケツの穴、え？彼らはあなたを自分の血と小便のプールに沈めたままにして、笑いながら走り去ります。
+qstr_village|村
+qstr_town|町
+qstr_castle|城
+qstr_{s0}|{s0}
+qstr_{s18}_{s0}|{s18}, {s0}
+qstr_The_{s17}_has_no_imp|{s17}には何の改善もありません。
+qstr_The_{s17}_has_the_fo|{s17}には次の改良点があります:{s18}。
+qstr_The_assasins_beat_yo|暗殺者たちはあなたを打ちのめし、あなたを死んだままにしておきます。 。
+qstr_You_have_fallen._The|あなたは落ちました。奴らはすぐにあなたの体を調べて、見つけられるすべてのコインを探し、そして夜の中に消えます。彼らは、たとえかろうじてあなたを生かしておきました。
+qstr_Luckily_some_of_your|幸いなことに、あなたが戻ってこないとき、仲間の何人かがあなたを探しに来て、あなたが道端に横たわっているのを発見します。彼らはあなたを安全な場所に急いで連れて行き、傷を手当てします。
+qstr_Luckily_some_passing|幸いなことに、通りすがりの町民があなたが道端に倒れているのを見つけ、ただ酔っているだけではないことに気づきました。
+qstr_You_fail_to_pull_any|いつものように、芽を抜くのに失敗します。パブ全体があなたの哀れさを静かに嘲笑しています。
+qstr_Your_persistent_hara|あなたの執拗な嫌がらせにより、{reg17}フィットバーズはパブのラウンジから追い出されます。
+qstr_You_are_at_{s2}.|あなたは{s2}にいます。
+qstr__You_feel_at_home_her|ここではくつろいでいただけます。それはあなたの場所です。  あなたはこれらの通りをコントロールします。
+qstr__You_see_the_markings|近くの壁に{s7}のマークが見えます。
+qstr__You_feel_safe_here.|ここなら安心です。
+qstr__You_see_the_uniform|{s7}の制服が辺りに潜んでいるのが見えます。
+qstr__The_townsfolk_here_|ここの町民はチンピラを追い出し、ギャングとは無縁だ。
+qstr__You_successfully_sn|無事侵入に成功しました。
+qstr_{s13}_There_is_a_str|{s13}ここにはピッシュの強い臭いが漂っています。
+qstr___{reg1}_yen_per_nig|(1泊{reg1}円)
+qstr_Moreover_you_earn_{r|さらに、あなたは自分自身に賭けた賢明な賭けから{reg8}円を獲得します...
+qstr_Victory_is_yours!_Yo|勝利はあなたのものです！この乱闘には勝利しましたが、次のラウンドに備える必要があります。
+qstr_You_have_been_bested|この乱戦ではあなたは負けましたが、司会者はあなたのスキルと勇気を認め、次のラウンドに参加することを許可すると宣言しました。
+qstr_{s11}^{s12}|{s11}^{s12}
+qstr_You_were_beaten._The|あなたは殴られました。パブの客たちはあなたのことを大笑いしていますが、それも不思議ではありません...
+qstr_After_beating_your_l|最後の対戦相手をボロボロに叩きのめした後、あなたはパブの客たちに、もし一発でも食らったら大金を受け取ることになると説明します。
+qstr_The_Chinpira_are_bro|チンピラが壊れた！あなたは彼らを路地に走らせました。
+qstr_Try_as_you_might_you_|どう頑張ってもチンピラには勝てませんでした。笑いながら、彼らは店主を罰するために居酒屋を破壊し、ネオンの夜に消えた。
+qstr_{s1}_s_Ship|{s1}の船
+qstr_^{s3}_=_{reg1}{s1}|^{s3} = {reg1}{s1}
+qstr_^{s3}_=_{reg1}{s2}|^{s3} = {reg1}{s2}
+qstr_However_{reg3?You_ar|しかし、{reg3?You are:{s1}は利益を生む交易品を見つけることができません。
+qstr_^Buying_{s4}_here_an|ここで^を{s4}で買って{s5}で売ると、1個あたり{reg6}円の利益が得られます。{s3}
+qstr_{reg3?You_find:{s1}_|{reg3?You find:{s1}は次のことを見つけます:^{s3}
+qstr_{s2}^{reg1}_{s1}_ear|{s2}^{reg1}{s1}{reg0}の経験値を獲得しました。
+qstr_{s2}^{s1}_earned_an_|{s2}^{s1}は追加の{reg0}の経験値を獲得しました。
+qstr_^You_earned_{reg0}_e|^経験値{reg0}を獲得しました。{s2}
+qstr_The_training_didn_t_|トレーニングはまったくうまくいきませんでした。
+qstr_The_training_didn_t_g|トレーニングはあまりうまくいきませんでした。
+qstr_The_training_went_qu|トレーニングはとてもうまくいきました。
+qstr_The_training_went_ve|トレーニングはとてもうまくいきました。
+qstr_The_training_went_pe|トレーニングは完璧に進みました。
+qstr_{s13}_asked_you_to_r|{s13}は、少なくとも{reg13}の軍隊を率いて報告するようあなたに依頼しました。
+qstr_{s13}_ordered_you_to|{s13}はあなたに{s14}に対する攻撃に参加するよう命令しました。
+qstr_Find_and_speak_with_|{s4}の{s3}を見つけて話しかけ、彼に敬意を表します。
+qstr_you|あなた
+qstr_Breaking_camp...|キャンプを破る…
+qstr_Current_wealth:_{reg|現在の資産:{reg1}
+qstr_Your_party_is_spotte|あなたのパーティーは{s1}に発見されています。
+qstr_Party_has_nothing_to|パーティーには食べるものがない！
+qstr_{reg1}_{s1}_{reg2?ha|{reg1}{s1}{reg2?have:has}は夜中にあなたのパーティーから逃げました。
+qstr_{s1}_of_{s3}_has_bee|{s3}の{s1}が捕らわれの身から解放されました。
+qstr_Building_of_{s0}_in_|{s4}の{s0}の建物が完成しました。
+qstr_{s1}_has_won_the_tou|{s1}が{s2}でトーナメントに優勝しました。
+qstr_{s1}_is_infested_by_b|{s1}は山賊（夜）に出没します。
+qstr_{s1}_is_no_longer_in|{s1}は盗賊（夜）にはびこりません。
+qstr_{s1}_is_holding_a_to|{s1}がトーナメントを開催しています。
+qstr_You_pay_for_accommod|宿泊費はあなたが支払います。
+qstr__Your_tactics_skill_|戦術スキルが1増加しました。
+qstr__Your_persuasion_ski|説得スキルが1増加しました。
+qstr__Your_leadership_ski|リーダースキルが1増加しました。
+qstr__Your_intelligence_h|あなたの知力は1増加しました。
+qstr__Your_trade_skill_ha|トレードスキルが1増加しました。
+qstr__Your_weapon_master_|ウェポンマスタースキルが1上昇しました。
+qstr__Your_engineer_skill|エンジニアスキルが1上昇しました。
+qstr_You_have_finished_re|{s1}を読み終わりました。{s2}
+qstr_Book_Read|本を読んだ
+qstr_You_must_follow_{s1}|{s1}をフォローする必要があります!
+qstr_You_must_follow_{s1}!|{s1}をフォローする必要があります!これが最後の警告です!
+qstr_{s1}_is_scouted.|{s1}がスカウトされました。
+qstr_{s1}_has_switched_fr|{s1}は{s2}から{s3}に切り替わりました。
+qstr_{reg65?my_Lady:my_Lo|{reg65?my Lady:my Lord}
+qstr_{reg65?My_Lady:My_Lo|{reg65?My Lady:My Lord}
+qstr_{reg65?madame:sir}|{reg65?madame:sir}
+qstr_{reg65?Madame:Sir}|{reg65?Madame:Sir}
+qstr_Fuck_you_lookin__it_|くそー、見てるよ、{mate/girlie}。写真を撮っておけば長持ちします。
+qstr_Lucky_for_you_you_ca|幸運なことに、あなたは私を良い気分にさせてくれました。ああ、やめて、やめてから飛び降りるつもりはありません。
+qstr_You_startin_oan_me_y|あなたは私に命令し始めています、あなたはパイですか？何かしたいですか？スクエアゴー！ハウド・マ・ジャイケ！
+qstr_we_have_made_very_li|これまでのところほとんど進歩がありません
+qstr_we_have_suceeded_in_|私たちはある程度の地位を築くことには成功しましたが、まだまだ道のりは長いです
+qstr_we_have_become_a_sig|私たちは大きな戦力になっており、勝利のチャンスは均等にあります
+qstr_we_are_winning_the_w|私たちは戦争に勝ちつつありますが、敵はまだ抵抗しています。
+qstr_we_are_on_the_verge_|私たちは勝利の瀬戸際にいます。残りの敵は脅威ではありませんが、それでも追い詰める必要があります。
+qstr__no_fiefs_|(領地なし)
+qstr__fiefs:_{s0}_|(領地:{s0})
+qstr_{playername}_when_we|{playername}、私たちが長い散歩を始めたとき、私をサポートする勇気のある人はほとんどいませんでした。そして、私の目的のために命を危険にさらすことをいとわない人はさらに少ないでしょう。しかし、あなたは私の敵に身を投げることに一瞬たりとも躊躇しませんでした。私たちは一緒に多くのことを乗り越えてきましたが、すべての希望を失いそうになったときもありました。しかし、神の助けにより、私たちは勝利しました。私は今、あなたの会社を辞めて、当然のことながら私のものを手に入れる時が来ました。これから私は{s3}を統治するという重責を果たしていきます。まだまだ多くの課題が待ち受けていますが、それらを乗り越えるために皆さんのご協力を期待しています。そしてもちろん、あなたはこれからも私の第一の家臣であり続けるでしょう。
+qstr_{s6}_has_joined_your_|{s6}がパーティーに加わりました。
+qstr_I_am_{s4}_the_Boss_o|私は{s4}、{s6}のボスです
+qstr_I_am_{s4}_a_member_o|私は{s4}、{s6}のメンバーです
+qstr_{s9}{reg5?_and_the_l|{s9}{reg5? and the lord of {s8}.:.
+qstr_Your_mission_is_comp|あなたの任務は完了しました。{s9}は追って通知があるまで軍隊の追跡を再開することを望んでいます。
+qstr_{s13}_asked_you_to_g|{s13}さんは、{reg3}頭の牛を集めて届けるように頼んできました。
+qstr_{s9}_wants_you_to_fol|{s9}は、追って通知があるまで、あなたに軍隊に従うよう望んでいます。
+qstr_{s9}_asked_you_to_sc|{s9}は、{s13}、{s14}、{s15}を偵察してから報告するように依頼しました。
+qstr_{s16}_and_{s17}|{s16}と{s17}
+qstr_{s16}_{s17}|{s16}, {s17}
+qstr_Very_well_I_will_acc|よろしい、もう一度厳粛な誓いを立てる準備ができているなら、私はあなたを私の仲間に戻します。
+qstr_A_pardon_will_only_b|恩赦は、あなたが私に{s17}を譲り渡す意思がある場合にのみ可能です。私の条件に同意しますか?
+qstr_No._There_is_no_chan|いいえ、私たちの間に平和が訪れる可能性はありません。私は興味がありません。
+qstr_We_are_not_at_war_wi|私たちは誰とも戦争をしているわけではありません。
+qstr_We_are_at_war_with_{|私たちは{s12}と戦争中です。
+qstr_Prior_argument_effec|事前議論効果:{reg6}、反逆確率:{reg7}
+qstr_Rebellion_chance__30|ライバルからの反乱確率 -30 ={reg7}
+qstr_Consistency_check:_{|一貫性チェック:{reg10}/{reg11}
+qstr_Current_argument_eff|現在の議論効果:{reg6}、反乱確率:{reg7}
+qstr_Persuasion_effect:_{|説得効果：{reg6}、反逆確率：{reg7}
+qstr_Personal_relation_ef|人間関係効果:{reg6}、反逆確率:{reg7}
+qstr_Rebellion_check:_{re|反逆チェック:{reg6}
+qstr_You_promised_to_help|あなたは、{s13}が{s14}の王位を主張するのを手伝うと約束しました。
+qstr_{s9}_asked_you_to_ta|{s9}さんは、{s13}へのメッセージを受け取るように依頼しました。  このクエストが与えられたとき、{s13}は{s4}にあると考えられていました。
+qstr_{s9}_asked_you_to_tak|{s9}さんは、{s15}の{s13}さんにメッセージを送ってほしいと頼まれました。  あなたがこのクエストを与えられたとき、{s13}は{s4}にあったと考えられています。
+qstr_{s11}_asked_you_to_e|{s11}さんは、{s17}{s13}を{s14}まで護衛してほしいと頼んできました。
+qstr_{s13}_asked_you_to_d|{s13}は、{s15}の村を占拠している山賊に対処してから報告するように依頼しました。
+qstr_{s9}_asked_you_to_ra|{s9}は、{reg1}{s14}を育てて連れてくるように頼みました。
+qstr_{s9}_asked_you_to_co|{s9}は、{s3}から税金を徴収するように依頼しました。彼は、あなたが集めたお金の 5 分の 1 をそこに置いていくと申し出ました。
+qstr_{s9}_asked_you_to_hu|{s9}は、{s4}という名前の逃亡者を追跡するようあなたに依頼しました。彼は現在{s3}にいると考えられています。
+qstr_{s9}_asked_you_to_as|{s9}は、{s3}で地元の商人を暗殺するようあなたに依頼しました。
+qstr_{s9}_has_asked_you_t|{s9}は、{s13}のスパイと会うようあなたに依頼しました。
+qstr_{s9}_asked_you_to_ca|{s9}は、{s13}との戦争を引き起こすために、{reg13}キャラバンを捕らえて略奪するようにあなたに依頼しました。
+qstr_{s9}_asked_you_to_cat|{s9}は、逃亡した農奴の 3 つのグループを捕まえて、生きて息をしている状態で{s4}に連れ戻すように依頼しました。彼は、3 つのグループすべてが{s3}に向かって進んでいると述べました。
+qstr_{s11}_asked_you_to_f|{s11}は、{s12}から去るスパイを追跡するようあなたに依頼しました。途中でスパイに見られないように注意してください。そうしないと、スパイが不審に思って引き返す可能性があります。スパイが共犯者と会ったら、あなたは彼らを捕まえて{s11}に連れて帰ります。
+qstr_{s11}_asked_you_to_c|{s11}は、{s13}の領主、任意の領主を捕らえ、その後、安全に保管するために犠牲者を{s11}に引きずり戻すように依頼しました。
+qstr_{s9}_asked_you_to_le|{s9}さんは、あなたのコンパニオン{s3}を 1 週間貸してほしいと頼まれました。
+qstr_{s9}_asked_you_to_col|{s9}さんは、{reg4}円{s3}円の借金を取り立ててほしいと頼まれました。  このクエストが与えられたとき、{s3}は{s4}でした。
+qstr_{s11}_gave_you_a_fak|{s11}は、{s13}をだまして家臣{s16}を追放させるための偽の手紙をあなたに渡しました。あなたは{s14}の近くに行き、{s15}の一人に手紙を渡し、彼の命令が本物であると信じて彼を使者として町に送り込むことになります。
+qstr_{s9}_has_requested_y|{s9}は、{reg1}{s3}を捕虜として連れてくるようあなたに依頼しました。
+qstr_Lend_your_experience|経験豊富な外科医{s3}を{s1}に貸してください。
+qstr_Then_take_it_with_my|それなら、永遠の感謝を込めて受け取ってください。あなたは貴族です{man/woman}。私が困っていたときにあなたが助けてくれたことを決して忘れません。
+qstr_Forgive_me_{playerna|ごめんなさい、{playername}、しかし、それを受け入れることを強く主張しなければなりません。私にとってお金はほとんど意味がありませんが、あなたにはとても借りがあります。さあ、それを受け入れて、これ以上話すのはやめましょう。
+qstr_{playername}_what_a_|{playername}、あなたはなんと愛しい{man/woman}ですが、これを拒否することは許しません。私はあなたに言い表せないほど多くの借りがあります。そして、あなたはこのお金を私よりもはるかに有効に活用できると確信しています。
+qstr_{s11}_asked_you_to_r|{s11}は、服を着替えて刑務所にいる{s17}、{s13}を{s14}から救出してほしいと頼んできました。
+qstr_{s11}_asked_you_to_d|{s11}は、{s14}に投獄されている{s13}にメッセージを届けるように依頼しました。
+qstr_You_agreed_to_challe|あなたは、{s11}の名誉を守るために、{s13}に挑戦することに同意しました。
+qstr_{s5}__Persuasion_str|{s5}(説得力:{reg5})
+qstr_Persuasion_Attempt|説得の試み
+qstr_A_villager_from_{s7}|{s7}の村人が、避難してきた山賊から村を守ってほしいと懇願しました。
+qstr_You_chose_well_{sir/|よく選んだね、{sir/madam}。私の若者たちは約束を守り、給料を稼ぐ方法を知っています。
+qstr_Well_done_{sir/madam|よくやった、{sir/madam}。お金とワインを私たちに届け続けてください。大阪には恐れる必要のない敵はいません。
+qstr_We_are_at_your_servi|{sir/madam}様、どうぞよろしくお願いいたします。傷つける必要がある人々の方向に私たちを教えてください。そうすれば、残りは私たちがやります。
+qstr_You_will_not_be_diss|がっかりすることはありません{sir/madam}。大阪全域でこれ以上の戦士は見つかりません。
+qstr_The_bouncer_of_{s13}|{s13}の用心棒から、周辺地域の略奪者に対処するよう依頼されました。
+qstr_{s9}_of_{s3}_asked_y|{s3}の{s9}は、{s6}の{reg5}単位を{s4}の酒場に7日間で届けるように依頼しました。
+qstr_Escort_the_merchant_|商人のキャラバンを{s8}の町まで護衛します。
+qstr_Merchant_{s9}_of_{s4|{s4}の商人{s9}から、町の近くにいる厄介な山賊を狩ってほしいと頼まれました。
+qstr_Guildmaster_of_{s4}_|{s4}のギルドマスターは、山賊に誘拐された少女の身代金として{reg12}円をあなたに渡しました。あなたは{s3}付近で山賊と会い、身代金を支払わなければなりません。その後、女の子を{s4}に連れて帰ります。
+qstr_Guildmaster_of_{s4}_p|{s4}のギルドマスターは、{s12}と{s13}が{s15}と{s14}の間の和平解決に脅威を与えないようにすることができたら、{reg12}円を約束しました。そのためには、彼らを説得するか、彼らを捕虜にして和平協定が結ばれるまで捕虜のままにしておく必要があります。
+qstr_The_Guildmaster_of_{|{s14}のギルドマスターは、{s14}の通りを恐怖に陥れている山賊のグループに対処するようあなたに依頼しました。彼らは夜にしか現れず、路上で一人旅をしている人だけを襲います。
+qstr_Guildmaster_of_{s10}|{s10}のギルドマスターから、牛の群れを{s13}に移動するよう依頼されました。代わりに{reg8}円を獲得できます。
+qstr_He_is_not_commanding|彼は今のところ誰の部下も指揮していません。
+qstr_He_currently_command|彼は現在、{reg0}人の男性{reg1?, of which around {reg1}が負傷していると命令しています:}。
+qstr_The_elder_of_the_vil|{s3}の村の長老から、小麦{reg5}パック持ってくるように頼まれました。
+qstr_The_elder_of_the_vill|{s13}の村の長老は、地元の山賊と戦うために{reg5}の農民を訓練するようにあなたに依頼しました。
+qstr_The_elder_of_the_villa|{s3}の村の長老から、牛を{reg5}頭持ってきてほしいと頼まれました。
+qstr_{s16}_and_{s15}|{s16}と{s15}
+qstr_{s16}_{s15}|{s16}, {s15}
+qstr_I_can_smell_a_fat_po|1マイル離れたところでも脂肪の匂いがわかります。君はちょっと蹴っても大丈夫だと思うけどね？
+qstr_Gie_s_money_for_a_te|ギーのテナーバッグのお金を出さないと、顎を引き裂いてしまうよ。
+qstr_Where_ye_fae?_Whit_t|どこにいるの？どのチームをサポートしますか?ああ、ニヴィルの心、とにかくお前らを蹴散らすつもりだ。
+qstr_There_s_a_toll_for_p|この通りを通るのには料金がかかります、おい。ああ、審議官の労働者、みたいな。  それで、それを渡してください。
+qstr_Another_fool_come_to|また愚か者が私の武器に{him/her}自分を投げに来ますね？フナールフナール！
+qstr_We_re_not_afraid_of_|私たちはあなたを恐れていません。いくつかの動きを無効にする時が来ました!
+qstr_That_was_a_mistake._|それは間違いでした。今からあなたを押さえつけて頭の上でおならをします。
+qstr_You_re_fyckin__dead!|死んでるよ！
+qstr_A_{s5}?_Well..._Yes_|あ{s5}?うーん…そうですね、そうだと思います。なんて奇妙な質問でしょう。
+qstr_Eh?_No_it_most_certa|え？いいえ、それは間違いなく{s5}ではありません。私があなただったら、自分の視力を疑い始めるでしょう。
+qstr_You_might_be_polis.|あなたはポリスかもしれません。
+qstr_Sweet.|甘い。
+qstr_{s3}_and_{s5}|{s3}と{s5}
+qstr_{s3}_{s5}|{s3}, {s5}
+qstr_Fuck.__All.|くそ。  全て。

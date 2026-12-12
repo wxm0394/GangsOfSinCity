@@ -1,0 +1,84 @@
+skl_trade|貿易
+skl_trade_desc|このスキルの各レベルは、取引ペナルティを 5%% 軽減します。 (パーティスキル)
+skl_leadership|リーダーシップ
+skl_leadership_desc|ポイントごとに、指揮できる軍隊の最大数が 5 増加し、パーティーの士気が増加し、軍隊の賃金が 5%% 減少します。 (リーダースキル)
+skl_prisoner_management|囚人の管理
+skl_prisoner_management_desc|このスキルのレベルごとに、最大捕虜数が %d ずつ増加します。 (リーダースキル)
+skl_reserved_1|予約スキル1
+skl_reserved_1_desc|これは予約されたスキルです。
+skl_reserved_2|予約スキル2
+skl_reserved_2_desc|これは予約されたスキルです。
+skl_reserved_3|予約スキル3
+skl_reserved_3_desc|これは予約されたスキルです。
+skl_reserved_4|予約スキル4
+skl_reserved_4_desc|これは予約されたスキルです。
+skl_persuasion|説得
+skl_persuasion_desc|このスキルは、他の人にあなたの視点を受け入れてもらうのに役立ちます。 (個人技)
+skl_engineer|エンジニア
+skl_engineer_desc|このスキルを使用すると、攻城兵器や領地の改良をより効率的に構築できるようになります。 (パーティスキル)
+skl_first_aid|応急処置
+skl_first_aid_desc|ヒーローは、ミッション中に失われたヒット ポイントをスキル レベルごとに 5%% 回復します。 (パーティスキル)
+skl_surgery|手術
+skl_surgery_desc|このスキルの各ポイントは、致命傷を負ったパーティメンバーが死亡するのではなく負傷する確率を 4%% 与えます。 (パーティスキル)
+skl_wound_treatment|創傷の治療
+skl_wound_treatment_desc|このスキルのレベルごとにパーティの回復速度が 20%% 増加します。 (パーティスキル)
+skl_inventory_management|在庫管理
+skl_inventory_management_desc|スキルレベルごとに在庫容量が +6 増加します。 (リーダースキル)
+skl_spotting|スポッティング
+skl_spotting_desc|パーティの視認範囲はスキルレベルごとに 10%% 増加します。 (パーティスキル)
+skl_pathfinding|経路探索
+skl_pathfinding_desc|パーティーマップの速度はスキルレベルごとに 3%% 増加します。 (パーティスキル)
+skl_tactics|戦術
+skl_tactics_desc|このスキルの 2 レベルごとに、開始時の戦闘アドバンテージが 1 増加します。 (パーティ スキル)
+skl_tracking|追跡
+skl_tracking_desc|トラックの情報がさらに豊富になります。 (パーティスキル)
+skl_trainer|トレーナー
+skl_trainer_desc|毎日、このスキルを持つ各ヒーローは、自分よりレベルが低いパーティーの他のメンバーに経験値を追加します。得られる経験値は次のようになります:{0,4,10,16,23,30,38,46,55,65,80}。 (個人技)
+skl_reserved_5|予約スキル5
+skl_reserved_5_desc|これは予約されたスキルです。
+skl_reserved_6|予約スキル6
+skl_reserved_6_desc|これは予約されたスキルです。
+skl_reserved_7|予約スキル7
+skl_reserved_7_desc|これは予約されたスキルです。
+skl_reserved_8|予約スキル8
+skl_reserved_8_desc|これは予約されたスキルです。
+skl_looting|略奪
+skl_looting_desc|このスキルは、スキルレベルごとに獲得できる戦利品の量を 10%% 増加させます。 (パーティスキル)
+skl_horse_archery|ホースアーチェリー
+skl_horse_archery_desc|アーチェリーと馬上からの投擲によるダメージと精度のペナルティを軽減します。 (個人技)
+skl_riding|乗馬
+skl_riding_desc|より高い難易度の馬に乗れるようになり、乗馬速度と操作性が向上します。 (個人技)
+skl_athletics|陸上競技
+skl_athletics_desc|走行速度が向上します。 (個人技)
+skl_shield|シールド
+skl_shield_desc|シールドへのダメージを軽減し(スキルレベルごとに8%%)、シールドの速度と適用範囲を向上させます。 (個人技)
+skl_weapon_master|ウェポンマスター
+skl_weapon_master_desc|武器の熟練度を習得しやすくなり、熟練度の上限が増加します。制限は60、100、140、180、220、260、300、340、380、420です。（個人のスキル）
+skl_reserved_9|予約スキル9
+skl_reserved_9_desc|これは予約されたスキルです。
+skl_reserved_10|予約スキル10
+skl_reserved_10_desc|これは予約されたスキルです。
+skl_reserved_11|予約スキル11
+skl_reserved_11_desc|これは予約されたスキルです。
+skl_reserved_12|予約スキル12
+skl_reserved_12_desc|これは予約されたスキルです。
+skl_reserved_13|予約スキル13
+skl_reserved_13_desc|これは予約されたスキルです。
+skl_power_draw|消費電力
+skl_power_draw_desc|キャラクターがより強力な弓を使用できるようになります。このスキルの各ポイント (最大 4 プラス弓のパワードロー要件) により、弓のダメージが 14%% 増加します。 (個人技)
+skl_power_throw|パワースロー
+skl_power_throw_desc|このスキルのポイントごとに、投擲ダメージが 10%% 増加します。 (個人技)
+skl_power_strike|パワーストライク
+skl_power_strike_desc|このスキルの各ポイントは近接ダメージを 8%% 増加させます。 (個人技)
+skl_ironflesh|アイアンフレッシュ
+skl_ironflesh_desc|このスキルがポイントになるごとに、ヒット ポイントが +2 増加します。 (個人技)
+skl_reserved_14|予約スキル14
+skl_reserved_14_desc|これは予約されたスキルです。
+skl_reserved_15|予約スキル15
+skl_reserved_15_desc|これは予約されたスキルです。
+skl_reserved_16|予約スキル16
+skl_reserved_16_desc|これは予約されたスキルです。
+skl_reserved_17|予約スキル17
+skl_reserved_17_desc|これは予約されたスキルです。
+skl_reserved_18|予約スキル18
+skl_reserved_18_desc|これは予約されたスキルです。
