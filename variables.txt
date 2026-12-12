@@ -497,5 +497,9 @@ qst_scout_waypoints_wp_1_visited
 qst_scout_waypoints_wp_2_visited
 qst_scout_waypoints_wp_3_visited
 qst_train_peasants_against_bandits_num_hours_trained
+g_cb_initialized
+g_cb_player_fac
+g_cb_enemy_fac
+g_cb_size_tier
 g_dmod_camera_active
 g_dmod_battle_cont

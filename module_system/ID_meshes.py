@@ -399,5 +399,7 @@ mesh_banners_default_b = 397
 mesh_banners_default_c = 398
 mesh_banners_default_d = 399
 mesh_banners_default_e = 400
+mesh_main_menu_background = 401
+mesh_loading_background = 402
 
 
