@@ -131,7 +131,7 @@ items = [
   ['bodkin_arrows', 'Bodkin Arrows', [('piercing_arrow', 0), ('flying_missile', 2305843009213693952), ('quiver_c', 3458764513820540928)], 5, 1610612736, 350, weight(3)|abundance(50)|weapon_length(91)|max_ammo(29)|thrust_damage(3, pierce), 4398046511112],
   ['bolts', 'Bolts', [('bolt', 0), ('flying_missile', 2305843009213693952), ('bolt_bag', 3458764513820540928), ('bolt_bag_b', 3458768911867052032)], 6, 1879048192, 64, weight(2.25)|abundance(90)|weapon_length(55)|max_ammo(25)|thrust_damage(1, pierce), 4398046511112],
   ['steel_bolts', 'Steel Bolts', [('bolt', 0), ('flying_missile', 2305843009213693952), ('bolt_bag_c', 3458764513820540928)], 6, 1879048192, 210, weight(2.5)|abundance(20)|weapon_length(55)|max_ammo(25)|thrust_damage(2, pierce), 4398046511112],
-  ['cartridges', 'Projectiles', [('cartridge_a', 0)], 65554, 0, 41, weight(2.25)|abundance(90)|weapon_length(3)|max_ammo(40)|thrust_damage(1, pierce), 4398046511112],
+  ['cartridges', 'Projectiles', [('cartridge_a', 0)], 65554, 0, 41, weight(2.25)|abundance(90)|weapon_length(3)|max_ammo(90)|thrust_damage(1, pierce), 4398046511112],
   ['pilgrim_disguise', 'Workie Disguise', [('arena_tunicR', 0)], 553648141, 0, 25, weight(2)|abundance(100)|body_armor(19)|leg_armor(8), 123731968],
   ['pilgrim_hood', 'Hoodie', [('pilgrim_hood', 0)], 536870924, 0, 35, weight(1.25)|abundance(100)|head_armor(14), 123731968],
   ['leather_gloves', 'Leather Gloves', [('lthr_glove_L', 0)], 65551, 0, 130, weight(0.25)|abundance(120)|body_armor(2), 123731968],
@@ -622,7 +622,7 @@ items = [
   ['balaclava', 'Padded Balaclava', [('balaclava', 0)], 65548, 0, 480, weight(2.75)|abundance(100)|head_armor(16), 704643238],
   ['gang_shield', 'Large Road Sign', [('gang_shield', 0)], 268763143, 6442450944, 310, weight(4.5)|abundance(100)|body_armor(2)|hit_points(660)|spd_rtng(81)|weapon_length(84), 167772194],
   ['deadmensboots', 'Dead Mens Pointy Boots', [('deadmensboots', 0)], 71303178, 196608, 241, weight(5)|abundance(100)|spd_rtng(99)|shoot_speed(20)|weapon_length(15)|max_ammo(6)|thrust_damage(48, cut), 4398046781448],
-  ['pistol', 'Modified Flare Gun', [('pistol', 0)], 4259856, 481036795904, 280, weight(1.5)|abundance(100)|leg_armor(55)|spd_rtng(20)|shoot_speed(60)|max_ammo(3)|thrust_damage(21, pierce), 0, [
+  ['pistol', 'Modified Flare Gun', [('pistol', 0)], 4259856, 481036795904, 280, weight(1.5)|abundance(100)|leg_armor(55)|spd_rtng(45)|shoot_speed(60)|max_ammo(3)|thrust_damage(21, pierce), 0, [
     (ti_on_weapon_attack, [
         (play_sound, 'snd_tutorial_1'),
         (position_move_x, 1, 27),
@@ -630,7 +630,7 @@ items = [
         (particle_system_burst, 'psys_torch_fire', 1, 15),
       ]),
   ]],
-  ['walther', 'Walther P99', [('walther', 0)], 4259856, 481036795904, 330, weight(1.5)|abundance(100)|leg_armor(70)|spd_rtng(54)|shoot_speed(90)|max_ammo(7)|thrust_damage(31, pierce), 0, [
+  ['walther', 'Walther P99', [('walther', 0)], 4259856, 481036795904, 330, weight(1.5)|abundance(100)|leg_armor(82)|spd_rtng(72)|shoot_speed(90)|max_ammo(12)|thrust_damage(31, pierce), 0, [
     (ti_on_weapon_attack, [
         (play_sound, 'snd_tutorial_2'),
         (position_move_x, 1, 27),
@@ -638,7 +638,7 @@ items = [
         (particle_system_burst, 'psys_food_steam', 1, 15),
       ]),
   ]],
-  ['sniperrifle', 'Police Riot Shotgun', [('sniperrifle', 0)], 6291473, 555930353664, 1000, weight(1.5)|abundance(100)|leg_armor(80)|spd_rtng(60)|shoot_speed(120)|max_ammo(4)|thrust_damage(51, pierce), 0, [
+  ['sniperrifle', 'Police Riot Shotgun', [('sniperrifle', 0)], 6291473, 555930353664, 1000, weight(1.5)|abundance(100)|leg_armor(80)|spd_rtng(68)|shoot_speed(120)|max_ammo(6)|thrust_damage(51, pierce), 0, [
     (ti_on_weapon_attack, [
         (play_sound, 'snd_quest_failed'),
         (position_move_x, 1, 27),
@@ -654,7 +654,7 @@ items = [
         (particle_system_burst, 'psys_pistol_smoke', 1, 15),
       ]),
   ]],
-  ['rifle', 'Police Tactical Assault Rifle', [('rifle', 0)], 6291473, 555930353664, 2800, weight(1.5)|abundance(100)|leg_armor(130)|spd_rtng(75)|shoot_speed(250)|max_ammo(8)|thrust_damage(71, pierce), 0, [
+  ['rifle', 'Police Tactical Assault Rifle', [('rifle', 0)], 6291473, 555930353664, 2800, weight(1.5)|abundance(100)|leg_armor(96)|spd_rtng(82)|shoot_speed(250)|max_ammo(20)|thrust_damage(71, pierce), 0, [
     (ti_on_weapon_attack, [
         (play_sound, 'snd_quest_cancelled'),
         (position_move_x, 1, 27),
@@ -662,7 +662,7 @@ items = [
         (particle_system_burst, 'psys_food_steam', 1, 15),
       ]),
   ]],
-  ['ak47', 'AK-47', [('ak47', 0)], 6291473, 555930353664, 2000, weight(1.5)|abundance(100)|leg_armor(100)|spd_rtng(30)|shoot_speed(200)|max_ammo(15)|thrust_damage(61, pierce), 0, [
+  ['ak47', 'AK-47', [('ak47', 0)], 6291473, 555930353664, 2000, weight(1.5)|abundance(100)|leg_armor(92)|spd_rtng(85)|shoot_speed(200)|max_ammo(30)|thrust_damage(61, pierce), 0, [
     (ti_on_weapon_attack, [
         (play_sound, 'snd_tutorial_2'),
         (position_move_x, 1, 27),

@@ -129,20 +129,38 @@ def check_troops():
     n_facs = int(open(os.path.join(ROOT, "factions.txt"), "r", encoding="latin1").read().splitlines()[1].strip())
     n_items = int(open(os.path.join(ROOT, "item_kinds1.txt"), "r", encoding="latin1").read().splitlines()[1].strip())
 
+    is_v2 = trp_lines[0].strip().endswith("2")
+    expected_len = 10 if is_v2 else 9
+    # Collect firearm item indices (itp_type_pistol=16, itp_type_musket=17)
+    itm_lines = open(os.path.join(ROOT, "item_kinds1.txt"), "r", encoding="latin1").read().splitlines()
+    firearm_ids = set()
+    idx_i = 0
+    for l in itm_lines[2:]:
+        s = l.strip()
+        if s.startswith("itm_"):
+            p = s.split()
+            n_m = int(p[3])
+            flags = int(p[4 + n_m * 2])
+            if (flags & 0xFF) in (16, 17):
+                firearm_ids.add(idx_i)
+            idx_i += 1
+
     i, count = 2, 0
     bad = 0
+    low_fwp = []
     while i < len(trp_lines) and count < n_trps:
         line = trp_lines[i].strip()
         if not line:
             i += 1
             continue
         parts = line.split()
-        if len(parts) != 9 or not parts[0].startswith("trp_"):
-            err(f"troops.txt line {i+1}: malformed header {parts[:3]}")
+        if len(parts) != expected_len or not parts[0].startswith("trp_"):
+            err(f"troops.txt line {i+1}: malformed header {parts[:3]} (len={len(parts)})")
             bad += 1
         else:
             tid = parts[0]
-            fac, up1, up2 = int(parts[6]), int(parts[7]), int(parts[8])
+            off = 1 if is_v2 else 0
+            fac, up1, up2 = int(parts[6 + off]), int(parts[7 + off]), int(parts[8 + off])
             if not (0 <= fac < n_facs):
                 err(f"troops.txt {tid}: invalid faction {fac}")
                 bad += 1
@@ -150,16 +168,24 @@ def check_troops():
                 err(f"troops.txt {tid}: invalid upgrades ({up1}, {up2})")
                 bad += 1
             inv = trp_lines[i + 1].strip().split()
+            has_gun = False
             for k in range(0, len(inv), 2):
                 iid = int(inv[k])
                 if iid >= n_items:
                     err(f"troops.txt {tid}: OOB item {iid}")
                     bad += 1
+                if iid in firearm_ids:
+                    has_gun = True
+            wps = [int(x) for x in trp_lines[i + 3].strip().split()]
+            if has_gun and (len(wps) < 7 or wps[6] < 20):
+                low_fwp.append((tid, wps[6] if len(wps) >= 7 else -1))
         count += 1
         i += 6
 
-    if bad == 0 and count == n_trps:
-        ok(f"troops.txt: {count}/{n_trps} troops verified (upgrades, factions, items)")
+    if low_fwp:
+        err(f"troops.txt firearm-equipped troops with firearm WP < 20: {low_fwp}")
+    if bad == 0 and not low_fwp and count == n_trps:
+        ok(f"troops.txt (v{'2' if is_v2 else '1'}): {count}/{n_trps} troops verified (upgrades, factions, items, firearm WP)")
 
 
 def check_script_blocks():

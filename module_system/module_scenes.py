@@ -421,4 +421,7 @@ scenes = [
   ('field_3', 256, 'none', 'none', (0, 0), (100, 100), -100, '0x30054da28004050000005a76800022aa00002e3b', [], [], 'outer_terrain_steppe'),
   ('field_4', 256, 'none', 'none', (0, 0), (100, 100), -100, '0x30054da28004050000005a76800022aa00002e3b', [], [], 'outer_terrain_steppe'),
   ('field_5', 256, 'none', 'none', (0, 0), (100, 100), -100, '0x30054da28004050000005a76800022aa00002e3b', [], [], 'outer_terrain_steppe'),
+  ('town_19_castle', 1, 'interior_castle_y', 'bo_interior_castle_y', (-100, -100), (100, 100), -100, '0', ['exit'], []),
+  ('town_19_arena', 256, 'none', 'none', (0, 0), (100, 100), -100, '0x0000000430000500400816080000000100000eb200000001', [], [], 'outer_terrain_plain'),
+  ('town_19_prison', 1, 'interior_prison_a', 'bo_interior_prison_a', (-100, -100), (100, 100), -100, '0', ['exit'], []),
 ]
