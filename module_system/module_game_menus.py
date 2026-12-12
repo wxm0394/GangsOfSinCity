@@ -4321,6 +4321,14 @@ game_menus = [
             (change_screen_mission),
           (try_end),
         ], 'Door to the pub carpark.'),
+      ('village_talk_elder', [
+          (neg|party_slot_eq, '$current_town', 2, 1),
+          (neg|party_slot_eq, '$current_town', 2, 2),
+        ], 'Speak with the Local Boss (Village Elder).', [
+          (party_get_slot, ':elder', '$current_town', 25),
+          (assign, '$talk_context', 0),
+          (change_screen_map_conversation, ':elder'),
+        ]),
       ('village_buy_food', [
           (party_slot_eq, '$current_town', 35, 0),
           (neg|party_slot_ge, '$current_town', 39, 1),
@@ -5351,6 +5359,26 @@ game_menus = [
             (change_screen_mission),
           (try_end),
         ], 'Door to the pub.'),
+      ('town_talk_mayor', [
+          (party_slot_eq, '$current_town', 0, 3),
+          (eq, '$all_doors_locked', 0),
+          (this_or_next|eq, '$entry_to_town_forbidden', 0),
+          (eq, '$sneaked_into_town', 1),
+        ], 'Speak with the Town Boss (Guild Master).', [
+          (party_get_slot, ':mayor', '$current_town', 25),
+          (assign, '$talk_context', 0),
+          (change_screen_map_conversation, ':mayor'),
+        ]),
+      ('town_talk_tavernkeeper', [
+          (party_slot_eq, '$current_town', 0, 3),
+          (eq, '$all_doors_locked', 0),
+          (this_or_next|eq, '$entry_to_town_forbidden', 0),
+          (eq, '$sneaked_into_town', 1),
+        ], 'Speak with the Pub Landlord (Tavernkeeper).', [
+          (party_get_slot, ':keeper', '$current_town', 20),
+          (assign, '$talk_context', 0),
+          (change_screen_map_conversation, ':keeper'),
+        ]),
       ('town_merchant', [
           (party_slot_eq, '$current_town', 0, 3),
           (eq, 1, 0),
