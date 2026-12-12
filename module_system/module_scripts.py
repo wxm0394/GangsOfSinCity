@@ -8929,7 +8929,7 @@ scripts = [
       (assign, reg2, ':var_2'),
       (troop_set_slot, ':var_0', 21, ':var_2'),
       (str_store_troop_name_link, 1, ':var_0'),
-      (display_message, '@You now owe {reg2} denars to {s1}.'),
+      (display_message, '@You now owe {reg2} pence to {s1}.'),
     ]),
 
   ('abort_quest', [

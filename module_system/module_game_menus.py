@@ -1624,7 +1624,7 @@ game_menus = [
         (assign, '$g_player_debt_to_party_members', ':var_2'),
         (call_script, 'script_objectionable_action', 2, 'str_men_unpaid'),
       (try_end),
-      (str_store_string, 1, "@This week's wages: {reg6} denars^Earlier debts: {reg2} denars^Total payment: {reg3} denars^Current wealth: {reg4} denars^^{s1}"),
+      (str_store_string, 1, "@This week's wages: {reg6} pence^Earlier debts: {reg2} pence^Total payment: {reg3} pence^Current wealth: {reg4} pence^^{s1}"),
     ],
     [
       ('continue', [], 'Continue...', [
@@ -3840,7 +3840,7 @@ game_menus = [
         ]),
     ]),
 
-  ('requested_castle_granted_to_another', 4096, "You receive a message from your monarch, {s3}.^^ 'I was most pleased to hear of your valiant efforts in the capture of {s2}. Your victory has gladdened all our hearts. You also requested me to give you ownership of the castle, but that is a favour which I fear I cannot grant, as you already hold significant estates in my realm. Instead I have sent you {reg6} denars to cover the expenses of your campaign, but {s2} I give to {s5}.' ", 'none', [
+  ('requested_castle_granted_to_another', 4096, "You receive a message from your monarch, {s3}.^^ 'I was most pleased to hear of your valiant efforts in the capture of {s2}. Your victory has gladdened all our hearts. You also requested me to give you ownership of the castle, but that is a favour which I fear I cannot grant, as you already hold significant estates in my realm. Instead I have sent you {reg6} pence to cover the expenses of your campaign, but {s2} I give to {s5}.' ", 'none', [
       (set_background_mesh, 'mesh_pic_messenger'),
       (faction_get_slot, ':var_0', '$players_kingdom', 10),
       (str_store_troop_name, 3, ':var_0'),
@@ -4468,7 +4468,7 @@ game_menus = [
         ]),
       ('recruit_them', [
           (gt, reg5, 0),
-        ], 'Recruit them ({reg6} denars).', [
+        ], 'Recruit them ({reg6} pence).', [
           (call_script, 'script_village_recruit_volunteers_recruit'),
           (jump_to_menu, 'mnu_village'),
         ]),
@@ -5485,7 +5485,7 @@ game_menus = [
             (party_get_num_companions, ':var_1', 'p_main_party'),
             (store_div, reg1, ':var_1', 4),
             (val_add, reg1, 1),
-            (str_store_string, 1, '@ ({reg1} denars per night)'),
+            (str_store_string, 1, '@ ({reg1} pence per night)'),
             (store_troop_gold, ':var_2', 'trp_player'),
             (neg|ge, ':var_2', reg1),
             (assign, ':var_0', 0),
@@ -5602,7 +5602,7 @@ game_menus = [
         ]),
     ]),
 
-  ('town_tournament_won', 512, 'You have won the tournament of {s3}! You are filled with pride as the crowd cheers your name. In addition to honour, fame and glory, you earn a prize of {reg9} denars. {s8}', 'none', [
+  ('town_tournament_won', 512, 'You have won the tournament of {s3}! You are filled with pride as the crowd cheers your name. In addition to honour, fame and glory, you earn a prize of {reg9} pence. {s8}', 'none', [
       (str_store_party_name, 3, '$current_town'),
       (call_script, 'script_change_troop_renown', 'trp_player', 20),
       (call_script, 'script_change_player_relation_with_center', '$current_town', 1),
@@ -5614,7 +5614,7 @@ game_menus = [
       (try_begin),
         (gt, '$g_tournament_bet_win_amount', 0),
         (assign, reg8, ':var_0'),
-        (str_store_string, 8, '@Moreover, you earn {reg8} denars from the clever bets you placed on yourself...'),
+        (str_store_string, 8, '@Moreover, you earn {reg8} pence from the clever bets you placed on yourself...'),
       (try_end),
       (troop_add_gold, 'trp_player', ':var_0'),
       (assign, ':var_1', 0),
@@ -5823,7 +5823,7 @@ game_menus = [
         ]),
     ]),
 
-  ('tournament_bet', 0, 'The odds against you are {reg5} to {reg6}.{reg1? You have already bet {reg1} denars on yourself, and if you win, you will earn {reg2} denars.:} How much do you want to bet?', 'none', [
+  ('tournament_bet', 0, 'The odds against you are {reg5} to {reg6}.{reg1? You have already bet {reg1} pence on yourself, and if you win, you will earn {reg2} pence.:} How much do you want to bet?', 'none', [
       (assign, reg1, '$g_tournament_bet_placed'),
       (store_add, reg2, '$g_tournament_bet_win_amount', '$g_tournament_bet_placed'),
       (call_script, 'script_get_win_amount_for_tournament_bet'),
@@ -5850,35 +5850,35 @@ game_menus = [
       ('bet_100_denars', [
           (store_troop_gold, ':var_0', 'trp_player'),
           (ge, ':var_0', 100),
-        ], '100 denars.', [
+        ], '100 pence.', [
           (assign, '$temp', 100),
           (jump_to_menu, 'mnu_tournament_bet_confirm'),
         ]),
       ('bet_50_denars', [
           (store_troop_gold, ':var_0', 'trp_player'),
           (ge, ':var_0', 50),
-        ], '50 denars.', [
+        ], '50 pence.', [
           (assign, '$temp', 50),
           (jump_to_menu, 'mnu_tournament_bet_confirm'),
         ]),
       ('bet_20_denars', [
           (store_troop_gold, ':var_0', 'trp_player'),
           (ge, ':var_0', 20),
-        ], '20 denars.', [
+        ], '20 pence.', [
           (assign, '$temp', 20),
           (jump_to_menu, 'mnu_tournament_bet_confirm'),
         ]),
       ('bet_10_denars', [
           (store_troop_gold, ':var_0', 'trp_player'),
           (ge, ':var_0', 10),
-        ], '10 denars.', [
+        ], '10 pence.', [
           (assign, '$temp', 10),
           (jump_to_menu, 'mnu_tournament_bet_confirm'),
         ]),
       ('bet_5_denars', [
           (store_troop_gold, ':var_0', 'trp_player'),
           (ge, ':var_0', 5),
-        ], '5 denars.', [
+        ], '5 pence.', [
           (assign, '$temp', 5),
           (jump_to_menu, 'mnu_tournament_bet_confirm'),
         ]),
@@ -5887,7 +5887,7 @@ game_menus = [
         ]),
     ]),
 
-  ('tournament_bet_confirm', 0, 'If you bet {reg1} denars, you will earn {reg2} denars if you win the tournament. Is that all right?', 'none', [
+  ('tournament_bet_confirm', 0, 'If you bet {reg1} pence, you will earn {reg2} pence if you win the tournament. Is that all right?', 'none', [
       (call_script, 'script_get_win_amount_for_tournament_bet'),
       (assign, ':var_0', reg0),
       (val_mul, ':var_0', '$temp'),
@@ -5996,7 +5996,7 @@ game_menus = [
         ]),
     ]),
 
-  ('collect_taxes_complete', 512, "You've collected {reg3} denars in taxes from {s3}. {s19} will be expecting you to take the money to him.", 'none', [
+  ('collect_taxes_complete', 512, "You've collected {reg3} pence in taxes from {s3}. {s19} will be expecting you to take the money to him.", 'none', [
       (str_store_party_name, 3, '$current_town'),
       (quest_get_slot, ':var_0', 'qst_collect_taxes', 6),
       (str_store_troop_name, 19, ':var_0'),
@@ -6020,7 +6020,7 @@ game_menus = [
         ]),
     ]),
 
-  ('collect_taxes_failed', 512, "You could collect only {reg3} denars as tax from {s3} before the revolt broke out. {s1} won't be happy, but some silver will placate him better than nothing at all...", 'none', [
+  ('collect_taxes_failed', 512, "You could collect only {reg3} pence as tax from {s3} before the revolt broke out. {s1} won't be happy, but some silver will placate him better than nothing at all...", 'none', [
       (str_store_party_name, 3, '$current_town'),
       (quest_get_slot, ':var_0', 'qst_collect_taxes', 6),
       (str_store_troop_name, 1, ':var_0'),
@@ -6304,7 +6304,7 @@ game_menus = [
         ]),
     ]),
 
-  ('center_reports', 0, 'Town Name: {s1}^Rent Income: {reg1} denars^Tariff Income: {reg2} denars^Food Stock: for {reg3} days', 'none', [
+  ('center_reports', 0, 'Town Name: {s1}^Rent Income: {reg1} pence^Tariff Income: {reg2} pence^Food Stock: for {reg3} days', 'none', [
       (party_get_slot, ':var_0', '$g_encountered_party', 53),
       (call_script, 'script_center_get_food_consumption', '$g_encountered_party'),
       (assign, ':var_1', reg0),
@@ -6505,21 +6505,21 @@ game_menus = [
           (assign, reg6, ':var_11'),
           (str_store_item_name, 4, ':var_9'),
           (str_store_party_name, 5, ':var_10'),
-          (str_store_string, 3, '@^Buying {s4} here and selling it at {s5} would bring a profit of {reg6} denars per item.{s3}'),
+          (str_store_string, 3, '@^Buying {s4} here and selling it at {s5} would bring a profit of {reg6} pence per item.{s3}'),
         (try_end),
         (try_begin),
           (ge, ':var_6', 0),
           (assign, reg6, ':var_8'),
           (str_store_item_name, 4, ':var_6'),
           (str_store_party_name, 5, ':var_7'),
-          (str_store_string, 3, '@^Buying {s4} here and selling it at {s5} would bring a profit of {reg6} denars per item.{s3}'),
+          (str_store_string, 3, '@^Buying {s4} here and selling it at {s5} would bring a profit of {reg6} pence per item.{s3}'),
         (try_end),
         (try_begin),
           (ge, ':var_3', 0),
           (assign, reg6, ':var_5'),
           (str_store_item_name, 4, ':var_3'),
           (str_store_party_name, 5, ':var_4'),
-          (str_store_string, 3, '@^Buying {s4} here and selling it at {s5} would bring a profit of {reg6} denars per item.{s3}'),
+          (str_store_string, 3, '@^Buying {s4} here and selling it at {s5} would bring a profit of {reg6} pence per item.{s3}'),
         (try_end),
         (str_store_string, 2, '@{reg3?You find:{s1} finds} out the following:^{s3}'),
       (try_end),
@@ -6599,7 +6599,7 @@ game_menus = [
         ]),
     ]),
 
-  ('enemy_offer_ransom_for_prisoner', 0, '{s2} offers you a sum of {reg12} denars in silver if you are willing to sell him {s1}.', 'none', [
+  ('enemy_offer_ransom_for_prisoner', 0, '{s2} offers you a sum of {reg12} pence in silver if you are willing to sell him {s1}.', 'none', [
       (call_script, 'script_calculate_ransom_amount_for_troop', '$g_ransom_offer_troop'),
       (assign, reg12, reg0),
       (str_store_troop_name, 1, '$g_ransom_offer_troop'),
@@ -7522,7 +7522,7 @@ game_menus = [
         ]),
     ]),
 
-  ('notification_one_faction_left', 0, 'Calradia Conquered by One Kingdom^^{s1} has defeated all rivals and stands as the sole kingdom.', 'none', [
+  ('notification_one_faction_left', 0, 'Glasgow Conquered by One Faction^^{s1} has defeated all rivals and stands as the sole kingdom.', 'none', [
       (str_store_faction_name, 1, '$g_notification_menu_var1'),
       (set_fixed_point_multiplier, 100),
       (position_set_x, 0, 65),
