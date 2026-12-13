@@ -497,6 +497,10 @@ qst_scout_waypoints_wp_1_visited
 qst_scout_waypoints_wp_2_visited
 qst_scout_waypoints_wp_3_visited
 qst_train_peasants_against_bandits_num_hours_trained
+g_yamikin_debt
+g_yamikin_days_elapsed
+g_yamikin_overdue
+g_yamikin_collector_party
 g_cb_initialized
 g_cb_player_fac
 g_cb_enemy_fac

@@ -1,5 +1,5 @@
 partytemplatesfile version 1
-48
+49
 pt_none none 2 0 1 7 -1 -1 -1 -1 -1 -1 
 pt_rescued_prisoners Rescued_Prisoners 2 0 1 7 -1 -1 -1 -1 -1 -1 
 pt_enemy Enemy 2 0 27 7 -1 -1 -1 -1 -1 -1 
@@ -48,3 +48,4 @@ pt_kingdom_4_reinforcements_c kingdom_4_reinforcements_c 0 0 1 0 75 3 6 0 -1 -1 
 pt_kingdom_5_reinforcements_a kingdom_5_reinforcements_a 0 0 1 0 86 3 7 0 85 3 6 0 -1 -1 -1 -1 
 pt_kingdom_5_reinforcements_b kingdom_5_reinforcements_b 0 0 1 0 91 2 6 0 90 4 7 0 -1 -1 -1 -1 
 pt_kingdom_5_reinforcements_c kingdom_5_reinforcements_c 0 0 1 0 89 3 6 0 -1 -1 -1 -1 -1 
+pt_yamikin_collectors Yami-kin_Debt_Collectors 562949953421321 0 2 312 87 4 8 0 53 3 6 0 91 2 4 0 -1 -1 -1 

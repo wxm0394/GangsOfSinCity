@@ -1,5 +1,5 @@
 itemsfile version 3
-457
+465
  itm_no_item INVALID_ITEM INVALID_ITEM 1  practice_sword 0  12582914 9223388529554358287 3 0 1.500000 100 0 0 0 0 16384 103 0 90 0 522 528
  0
 0
@@ -152,7 +152,7 @@ itemsfile version 3
  0
 0
 
- itm_arena_armor_blue Police_Riot_Gear Police_Riot_Gear 1  arena_armorB 0  16777229 0 1050 704643236 11.000000 100 0 60 15 0 0 0 0 0 0 0 0
+ itm_arena_armor_blue Kidotai_Riot_Armor Kidotai_Riot_Armor 1  arena_armorB 0  16777229 0 1050 704643236 11.000000 100 0 60 15 0 0 0 0 0 0 0 0
  0
 0
 
@@ -172,7 +172,7 @@ itemsfile version 3
  0
 0
 
- itm_arena_tunic_blue Police_Officers_Uniform Police_Officers_Uniform 1  arena_tunicB 0  16777229 0 470 123731968 2.000000 100 0 35 13 0 0 0 0 0 0 0 0
+ itm_arena_tunic_blue 1990s_Osaka_Police_Uniform 1990s_Osaka_Police_Uniform 1  arena_tunicB 0  16777229 0 470 123731968 2.000000 100 0 35 13 0 0 0 0 0 0 0 0
  0
 0
 
@@ -180,7 +180,7 @@ itemsfile version 3
  0
 0
 
- itm_arena_tunic_yellow Police_Uniform Police_Uniform 1  arena_tunicY 0  16777229 0 400 123731968 2.000000 100 0 30 10 0 0 0 0 0 0 0 0
+ itm_arena_tunic_yellow Koban_Patrol_Uniform Koban_Patrol_Uniform 1  arena_tunicY 0  16777229 0 400 123731968 2.000000 100 0 30 10 0 0 0 0 0 0 0 0
  0
 0
 
@@ -280,31 +280,31 @@ itemsfile version 3
  0
 0
 
- itm_smoked_fish Osaka_Sake Osaka_Sake 1  smoked_fish 0  34144267 0 50 0 15.000000 110 50 0 0 0 0 0 0 0 50 0 0
+ itm_smoked_fish One_Cup_Ozeki_(Cup_Sake) One_Cup_Ozeki_(Cup_Sake) 1  smoked_fish 0  34144267 0 50 0 15.000000 110 50 0 0 0 0 0 0 0 50 0 0
  0
 0
 
- itm_dried_meat Kushikatsu Kushikatsu 1  smoked_meat 0  34078731 0 72 0 15.000000 100 70 0 0 0 0 0 0 0 50 0 0
+ itm_dried_meat Shinsekai_Kushikatsu Shinsekai_Kushikatsu 1  smoked_meat 0  34078731 0 72 0 15.000000 100 70 0 0 0 0 0 0 0 50 0 0
  0
 0
 
- itm_cattle_meat Beef Beef 1  raw_meat 0  34078731 0 103 0 20.000000 100 80 0 0 0 0 0 0 0 70 0 0
+ itm_cattle_meat Kobe_Wagyu_Beef Kobe_Wagyu_Beef 1  raw_meat 0  34078731 0 103 0 20.000000 100 80 0 0 0 0 0 0 0 70 0 0
  0
 0
 
- itm_pork Pork Pork 1  fried_pig 0  34078731 0 85 0 15.000000 100 70 0 0 0 0 0 0 0 50 0 0
+ itm_pork Osaka_Pork_Buns_(551) Osaka_Pork_Buns_(551) 1  fried_pig 0  34078731 0 85 0 15.000000 100 70 0 0 0 0 0 0 0 50 0 0
  0
 0
 
- itm_bread Takoyaki Takoyaki 1  bread_a 0  34144267 0 30 0 20.000000 110 40 0 0 0 0 0 0 0 50 0 0
+ itm_bread Dotonbori_Takoyaki Dotonbori_Takoyaki 1  bread_a 0  34144267 0 30 0 20.000000 110 40 0 0 0 0 0 0 0 50 0 0
  0
 0
 
- itm_apples Apples Apples 1  apple_basket 0  34078731 0 44 0 20.000000 110 40 0 0 0 0 0 0 0 50 0 0
+ itm_apples Lipovitan_D_(Energy_Tonic) Lipovitan_D_(Energy_Tonic) 1  apple_basket 0  34078731 0 44 0 20.000000 110 40 0 0 0 0 0 0 0 50 0 0
  0
 0
 
- itm_cheese Cheese Cheese 1  cheese_b 0  34078731 0 95 0 6.000000 110 40 0 0 0 0 0 0 0 30 0 0
+ itm_cheese Cup_Noodles_(Instant_Ramen) Cup_Noodles_(Instant_Ramen) 1  cheese_b 0  34078731 0 95 0 6.000000 110 40 0 0 0 0 0 0 0 30 0 0
  0
 0
 
@@ -312,11 +312,11 @@ itemsfile version 3
  0
 0
 
- itm_honey Honey Honey 1  honey_pot 0  34078731 0 136 0 5.000000 110 40 0 0 0 0 0 0 0 30 0 0
+ itm_honey Seven_Stars_Cigarettes Seven_Stars_Cigarettes 1  honey_pot 0  34078731 0 136 0 5.000000 110 40 0 0 0 0 0 0 0 30 0 0
  0
 0
 
- itm_sausages Yakitori Yakitori 1  sausages 0  34078731 0 60 0 10.000000 110 40 0 0 0 0 0 0 0 40 0 0
+ itm_sausages Alleyway_Yakitori Alleyway_Yakitori 1  sausages 0  34078731 0 60 0 10.000000 110 40 0 0 0 0 0 0 0 40 0 0
  0
 0
 
@@ -324,63 +324,63 @@ itemsfile version 3
  0
 0
 
- itm_butter Butter Butter 1  butter_pot 0  34078731 0 150 0 6.000000 110 40 0 0 0 0 0 0 0 30 0 0
+ itm_butter Convenience_Store_Bento Convenience_Store_Bento 1  butter_pot 0  34078731 0 150 0 6.000000 110 40 0 0 0 0 0 0 0 30 0 0
  0
 0
 
- itm_wine Wine Wine 1  amphora_slim 0  33554443 0 141 0 30.000000 60 0 0 0 0 0 0 0 0 50 0 0
+ itm_wine Bubble-Era_Suntory_Whisky Bubble-Era_Suntory_Whisky 1  amphora_slim 0  33554443 0 141 0 30.000000 60 0 0 0 0 0 0 0 0 50 0 0
  0
 0
 
- itm_ale Ale Ale 1  ale_barrel 0  33554443 0 84 0 30.000000 70 0 0 0 0 0 0 0 0 50 0 0
+ itm_ale Asahi_Draft_Beer Asahi_Draft_Beer 1  ale_barrel 0  33554443 0 84 0 30.000000 70 0 0 0 0 0 0 0 0 50 0 0
  0
 0
 
- itm_spice Spice Spice 1  spice_sack 0  11 0 880 0 40.000000 25 0 0 0 0 0 0 0 0 0 0 0
+ itm_spice Speculative_Rolex_&_Art Speculative_Rolex_&_Art 1  spice_sack 0  11 0 880 0 40.000000 25 0 0 0 0 0 0 0 0 0 0 0
  0
 0
 
- itm_salt Coke Coke 1  salt_sack 0  65547 0 255 0 50.000000 120 100 0 0 0 0 0 0 0 0 0 0
+ itm_salt Smuggled_Stimulants_(Shabu) Smuggled_Stimulants_(Shabu) 1  salt_sack 0  65547 0 255 0 50.000000 120 100 0 0 0 0 0 0 0 0 0 0
  0
 0
 
- itm_grain Wheat Wheat 1  wheat_sack 0  33554443 0 77 0 50.000000 110 40 0 0 0 0 0 0 0 50 0 0
+ itm_grain Koshihikari_Rice Koshihikari_Rice 1  wheat_sack 0  33554443 0 77 0 50.000000 110 40 0 0 0 0 0 0 0 50 0 0
  0
 0
 
- itm_flour Bag_Of_Smack Bag_Of_Smack 1  salt_sack 0  33619979 0 91 0 50.000000 100 194 0 0 0 0 0 0 0 50 0 0
+ itm_flour Forged_Promissory_Notes Forged_Promissory_Notes 1  salt_sack 0  33619979 0 91 0 50.000000 100 194 0 0 0 0 0 0 0 50 0 0
  0
 0
 
- itm_iron Bar_Of_Hash Bar_Of_Hash 1  iron 0  65547 0 164 0 60.000000 88 88 0 0 0 0 0 0 0 0 0 0
+ itm_iron Stalled-Tower_Scrap_Rebar Stalled-Tower_Scrap_Rebar 1  iron 0  65547 0 164 0 60.000000 88 88 0 0 0 0 0 0 0 0 0 0
  0
 0
 
- itm_oil Oil Oil 1  oil 0  11 0 484 0 50.000000 60 0 0 0 0 0 0 0 0 0 0 0
+ itm_oil Kerosene_&_Generator_Fuel Kerosene_&_Generator_Fuel 1  oil 0  11 0 484 0 50.000000 60 0 0 0 0 0 0 0 0 0 0 0
  0
 0
 
- itm_pottery Pottery Pottery 1  jug 0  11 0 126 0 50.000000 90 0 0 0 0 0 0 0 0 0 0 0
+ itm_pottery Pachinko_Prize_Tokens Pachinko_Prize_Tokens 1  jug 0  11 0 126 0 50.000000 90 0 0 0 0 0 0 0 0 0 0 0
  0
 0
 
- itm_linen Linen Linen 1  linen 0  11 0 250 0 40.000000 90 0 0 0 0 0 0 0 0 0 0 0
+ itm_linen Secondhand_Office_Suits Secondhand_Office_Suits 1  linen 0  11 0 250 0 40.000000 90 0 0 0 0 0 0 0 0 0 0 0
  0
 0
 
- itm_furs Furs Furs 1  fur_pack 0  11 0 391 0 40.000000 90 0 0 0 0 0 0 0 0 0 0 0
+ itm_furs Seized_Bubble_Fur_Coats Seized_Bubble_Fur_Coats 1  fur_pack 0  11 0 391 0 40.000000 90 0 0 0 0 0 0 0 0 0 0 0
  0
 0
 
- itm_wool Wool Wool 1  wool_sack 0  11 0 130 0 40.000000 90 0 0 0 0 0 0 0 0 0 0 0
+ itm_wool Import_Cashmere_Fabric Import_Cashmere_Fabric 1  wool_sack 0  11 0 130 0 40.000000 90 0 0 0 0 0 0 0 0 0 0 0
  0
 0
 
- itm_velvet Velvet Velvet 1  velvet 0  11 0 1025 0 40.000000 30 0 0 0 0 0 0 0 0 0 0 0
+ itm_velvet Golf_Club_Memberships Golf_Club_Memberships 1  velvet 0  11 0 1025 0 40.000000 30 0 0 0 0 0 0 0 0 0 0 0
  0
 0
 
- itm_tools Tools Tools 1  iron_hammer 0  11 0 410 0 50.000000 90 0 0 0 0 0 0 0 0 0 0 0
+ itm_tools Demolition_&_Lockpick_Tools Demolition_&_Lockpick_Tools 1  iron_hammer 0  11 0 410 0 50.000000 90 0 0 0 0 0 0 0 0 0 0 0
  0
 0
 
@@ -612,7 +612,7 @@ itemsfile version 3
  0
 0
 
- itm_khergit_armor Bosozoku_Jacket Bosozoku_Jacket 1  armor_nomad_b 0  65549 0 38 123731968 2.000000 100 0 15 0 0 0 0 0 0 0 0 0
+ itm_khergit_armor Bosozoku_Biker_Jacket Bosozoku_Biker_Jacket 1  armor_nomad_b 0  65549 0 38 123731968 2.000000 100 0 15 0 0 0 0 0 0 0 0 0
  0
 0
 
@@ -620,7 +620,7 @@ itemsfile version 3
  0
 0
 
- itm_rawhide_coat Worn_Bomber_Jacket Worn_Bomber_Jacket 1  tunic_fur 0  553713677 0 52 123731968 5.000000 100 0 12 0 0 0 0 0 0 0 0 0
+ itm_rawhide_coat Kamagasaki_Work_Bomber Kamagasaki_Work_Bomber 1  tunic_fur 0  553713677 0 52 123731968 5.000000 100 0 12 0 0 0 0 0 0 0 0 0
  0
 0
 
@@ -728,7 +728,7 @@ itemsfile version 3
  0
 0
 
- itm_shirt Yakuza_Tailored_Suit Yakuza_Tailored_Suit 1  shirt 0  553713677 0 420 123731968 4.000000 100 0 30 0 0 0 0 0 0 0 0 0
+ itm_shirt Bubble-Era_Yakuza_Suit Bubble-Era_Yakuza_Suit 1  shirt 0  553713677 0 420 123731968 4.000000 100 0 30 0 0 0 0 0 0 0 0 0
  0
 0
 
@@ -756,7 +756,7 @@ itemsfile version 3
  0
 0
 
- itm_leather_vest Cheap_Salaryman_Suit Cheap_Salaryman_Suit 1  leather_vest 0  553713677 0 46 123731968 4.000000 100 0 15 7 0 0 0 0 0 0 0 0
+ itm_leather_vest Worn_Salaryman_Suit Worn_Salaryman_Suit 1  leather_vest 0  553713677 0 46 123731968 4.000000 100 0 15 7 0 0 0 0 0 0 0 0
  0
 0
 
@@ -784,7 +784,7 @@ itemsfile version 3
  0
 0
 
- itm_nomad_vest Suit Suit 1  nomad_vest_a 0  553713677 0 360 123731968 7.000000 50 0 20 8 0 0 0 0 0 0 0 0
+ itm_nomad_vest Dark_Corporate_Suit Dark_Corporate_Suit 1  nomad_vest_a 0  553713677 0 360 123731968 7.000000 50 0 20 8 0 0 0 0 0 0 0 0
  0
 0
 
@@ -1046,7 +1046,7 @@ itemsfile version 3
  0
 0
 
- itm_club Club Club 1  club 0  4653058 9223388529554358286 11 0 2.500000 100 0 0 0 0 15360 95 0 95 0 256 527
+ itm_club Kendo_Bokuto_(Wooden_Sword) Kendo_Bokuto_(Wooden_Sword) 1  club 0  4653058 9223388529554358286 11 0 2.500000 100 0 0 0 0 15360 95 0 95 0 256 527
  0
 0
 
@@ -1346,7 +1346,7 @@ itemsfile version 3
  0
 0
 
- itm_iron_staff Steel_Pipe Steel_Pipe 1  iron_staff 0  138510340 4222129415393024 202 8202 2.000000 100 0 0 0 0 25600 97 0 140 0 538 537
+ itm_iron_staff Kamagasaki_Steel_Pipe Kamagasaki_Steel_Pipe 1  iron_staff 0  138510340 4222129415393024 202 8202 2.000000 100 0 0 0 0 25600 97 0 140 0 538 537
  0
 0
 
@@ -1756,7 +1756,7 @@ itemsfile version 3
  0
 0
 
- itm_riot_shield Riot_Shield Riot_Shield 1  riot_shield 0  268697607 6442450944 210 167772194 4.500000 100 0 2 0 0 760 81 0 84 0 0 0
+ itm_riot_shield Kidotai_Duralumin_Shield Kidotai_Duralumin_Shield 1  riot_shield 0  268697607 6442450944 210 167772194 4.500000 100 0 2 0 0 760 81 0 84 0 0 0
  0
 0
 
@@ -1768,27 +1768,27 @@ itemsfile version 3
  0
 0
 
- itm_buckie_bottle Sake_Bottles Sake_Bottles 1  buckie_bottle 0  71368714 196608 241 4398046781448 5.000000 100 0 0 0 0 0 90 20 15 4 28 0
+ itm_buckie_bottle Molotov_Sake_Bottles Molotov_Sake_Bottles 1  buckie_bottle 0  71368714 196608 241 4398046781448 5.000000 100 0 0 0 0 0 90 20 15 4 28 0
  0
 0
 
- itm_riot_helmet Riot_Helmet Riot_Helmet 1  riot_helmet 0  12 0 980 704643238 2.750000 100 45 2 0 10 0 0 0 0 0 0 0
+ itm_riot_helmet Kidotai_Riot_Helmet Kidotai_Riot_Helmet 1  riot_helmet 0  12 0 980 704643238 2.750000 100 45 2 0 10 0 0 0 0 0 0 0
  0
 0
 
- itm_mini_baseball_bat Baseball_Bat Baseball_Bat 1  base_bat 0  4653058 9223388529554358286 170 0 2.500000 100 0 0 0 0 19456 99 0 70 0 256 531
+ itm_mini_baseball_bat Aluminum_Baseball_Bat Aluminum_Baseball_Bat 1  base_bat 0  4653058 9223388529554358286 170 0 2.500000 100 0 0 0 0 19456 99 0 70 0 256 531
  0
 0
 
- itm_steel_bat Steel_Bat Steel_Bat 1  steel_bat 0  6750211 9223635925844623584 290 270356 7.000000 100 0 0 0 12 33792 82 0 70 0 256 545
+ itm_steel_bat Weighted_Steel_Bat Weighted_Steel_Bat 1  steel_bat 0  6750211 9223635925844623584 290 270356 7.000000 100 0 0 0 12 33792 82 0 70 0 256 545
  0
 0
 
- itm_police_hat Police_Hat Police_Hat 1  police_hat 0  12 0 240 704643238 2.750000 100 25 0 0 10 0 0 0 0 0 0 0
+ itm_police_hat 1990s_Osaka_Police_Cap 1990s_Osaka_Police_Cap 1  police_hat 0  12 0 240 704643238 2.750000 100 25 0 0 10 0 0 0 0 0 0 0
  0
 0
 
- itm_ziggyhammer Sledgehammer_of_Ziggy_Sawdust Sledgehammer_of_Ziggy_Sawdust 1  appthammer 0  6684675 9223635925844623584 3090 270356 9.000000 100 0 0 0 14 40960 75 0 82 0 256 552
+ itm_ziggyhammer Jiageya_Demolition_Sledge Jiageya_Demolition_Sledge 1  appthammer 0  6684675 9223635925844623584 3090 270356 9.000000 100 0 0 0 14 40960 75 0 82 0 256 552
  0
 0
 
@@ -1796,7 +1796,7 @@ itemsfile version 3
  0
 0
 
- itm_workmanhelmet Bosozoku_Helmet Bosozoku_Helmet 1  workmanhelmet 0  65548 0 680 704643238 2.750000 100 20 0 0 0 0 0 0 0 0 0 0
+ itm_workmanhelmet Bosozoku_Vintage_Helmet Bosozoku_Vintage_Helmet 1  workmanhelmet 0  65548 0 680 704643238 2.750000 100 20 0 0 0 0 0 0 0 0 0 0
  0
 0
 
@@ -1804,7 +1804,7 @@ itemsfile version 3
  0
 0
 
- itm_gang_shield Large_Road_Sign Large_Road_Sign 1  gang_shield 0  268763143 6442450944 310 167772194 4.500000 100 0 2 0 0 660 81 0 84 0 0 0
+ itm_gang_shield Rusted_Construction_Sign Rusted_Construction_Sign 1  gang_shield 0  268763143 6442450944 310 167772194 4.500000 100 0 2 0 0 660 81 0 84 0 0 0
  0
 0
 
@@ -1812,32 +1812,32 @@ itemsfile version 3
  0
 0
 
- itm_pistol Modified_Flare_Gun Modified_Flare_Gun 1  pistol 0  4259856 481036795904 280 0 1.500000 100 0 0 55 0 0 45 60 0 3 277 0
+ itm_pistol New_Nambu_M60_(.38_Revolver) New_Nambu_M60_(.38_Revolver) 1  pistol 0  4259856 481036795904 310 0 1.500000 100 0 0 68 0 0 62 85 0 5 284 0
  0
 1
 -51.000000  4 600 1 1152921504606846977 720 2 1 27 721 2 1 36 1969 3 1008806316530991114 1 15 
 
- itm_walther Walther_P99 Walther_P99 1  walther 0  4259856 481036795904 330 0 1.500000 100 0 0 82 0 0 72 90 0 12 287 0
+ itm_walther Tokarev_TT-33 Tokarev_TT-33 1  walther 0  4259856 481036795904 380 0 1.500000 100 0 0 84 0 0 76 95 0 8 291 0
  0
 1
 -51.000000  4 600 1 1152921504606846978 720 2 1 27 721 2 1 36 1969 3 1008806316530991127 1 15 
 
- itm_sniperrifle Police_Riot_Shotgun Police_Riot_Shotgun 1  sniperrifle 0  6291473 555930353664 1000 0 1.500000 100 0 0 80 0 0 68 120 0 6 307 0
+ itm_sniperrifle Kidotai_Riot_Shotgun Kidotai_Riot_Shotgun 1  sniperrifle 0  6291473 555930353664 1000 0 1.500000 100 0 0 80 0 0 68 120 0 6 307 0
  0
 1
 -51.000000  4 600 1 1152921504606846984 720 2 1 27 721 2 1 36 1969 3 1008806316530991131 1 15 
 
- itm_sawshot Shotgun Shotgun 1  sawshot 0  6291473 555930353664 390 0 1.500000 100 0 0 60 0 0 99 70 0 2 287 0
+ itm_sawshot Sawed-Off_Trench_Shotgun Sawed-Off_Trench_Shotgun 1  sawshot 0  6291473 555930353664 390 0 1.500000 100 0 0 60 0 0 99 70 0 2 287 0
  0
 1
 -51.000000  4 600 1 1152921504606846984 720 2 1 27 721 2 1 36 1969 3 1008806316530991123 1 15 
 
- itm_rifle Police_Tactical_Assault_Rifle Police_Tactical_Assault_Rifle 1  rifle 0  6291473 555930353664 2800 0 1.500000 100 0 0 96 0 0 82 250 0 20 327 0
+ itm_rifle Type_89_Police_Tactical_Rifle Type_89_Police_Tactical_Rifle 1  rifle 0  6291473 555930353664 2800 0 1.500000 100 0 0 96 0 0 82 250 0 20 327 0
  0
 1
 -51.000000  4 600 1 1152921504606846985 720 2 1 27 721 2 1 36 1969 3 1008806316530991127 1 15 
 
- itm_ak47 AK-47 AK-47 1  ak47 0  6291473 555930353664 2000 0 1.500000 100 0 0 92 0 0 85 200 0 30 317 0
+ itm_ak47 Smuggled_Type_56_Assault_Rifle Smuggled_Type_56_Assault_Rifle 1  ak47 0  6291473 555930353664 2000 0 1.500000 100 0 0 92 0 0 85 200 0 30 317 0
  0
 1
 -51.000000  4 600 1 1152921504606846978 720 2 1 27 721 2 1 36 1969 3 1008806316530991127 1 15 
@@ -1860,6 +1860,38 @@ itemsfile version 3
 0
 
  itm_shovel Shovel Shovel 1  shovel 0  6750211 9223635925844623584 350 270356 7.000000 100 0 0 0 0 38912 89 0 80 0 278 38
+ 0
+0
+
+ itm_shoulder_phone Bubble-Era_Shoulder_Phone Bubble-Era_Shoulder_Phone 1  brick 0  4653058 9223388529554358286 480 0 3.000000 80 0 0 0 0 25600 96 0 55 0 256 537
+ 0
+0
+
+ itm_shikomizue Shikomizue_(Cane_Sword) Shikomizue_(Cane_Sword) 2  wakizashi 0  wakizashi_scabbard 3458764513820540928  4259842 9223388573040902159 540 24596 1.250000 65 0 0 0 0 31744 110 0 78 0 278 31
+ 0
+0
+
+ itm_koban_baton Police_Telescopic_Baton Police_Telescopic_Baton 1  club 0  4653058 9223388529554358286 180 0 1.000000 100 0 0 0 0 31744 106 0 68 0 256 543
+ 0
+0
+
+ itm_bubble_double_suit Bubble-Era_Double-Breasted_Suit Bubble-Era_Double-Breasted_Suit 1  shirt 0  553713677 0 720 123731968 4.000000 90 0 34 10 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_dokajan_jacket Nishinari_Dokajan_(Work_Jacket) Nishinari_Dokajan_(Work_Jacket) 1  tunic_fur 0  553713677 0 260 123731968 4.500000 100 0 24 8 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_tokko_fuku Heisei_Tokko-fuku_(Bosozoku_Coat) Heisei_Tokko-fuku_(Bosozoku_Coat) 1  armor_nomad_b 0  553713677 0 520 123731968 3.500000 85 0 28 10 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_armani_fixer_suit Armani_Liquidator_Suit Armani_Liquidator_Suit 1  nomad_vest_a 0  553713677 0 960 123731968 4.500000 75 0 38 12 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_marubo_trench Marubo_Detective_Trenchcoat Marubo_Detective_Trenchcoat 1  nobleman_outf 0  553713677 0 640 123731968 5.000000 85 0 32 12 0 0 0 0 0 0 0 0
  0
 0
 
